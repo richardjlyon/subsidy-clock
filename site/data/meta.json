@@ -1,35 +1,35 @@
 {
- "generated_at": "2026-11-29T14:28:58.905106+00:00",
+ "generated_at": "2026-11-30T17:18:45.960869+00:00",
  "freshness": {
   "cfd": {
-   "retrieved_at": "2026-11-29T06:22:37.217483+00:00",
+   "retrieved_at": "2026-11-30T06:50:36.259762+00:00",
    "source_date": null,
    "source_url": "https://dp.lowcarboncontracts.uk/dataset/actual-cfd-generation-and-avoided-ghg-emissions",
    "row_count": 122370
   },
   "constraints": {
-   "retrieved_at": "2026-11-29T06:23:02.907161+00:00",
-   "source_date": "2026-11-28",
+   "retrieved_at": "2026-11-30T06:51:03.998970+00:00",
+   "source_date": "2026-11-29",
    "source_url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/stack/all/bid",
-   "row_count": 30
+   "row_count": 55
   },
   "capacity_market": {
-   "retrieved_at": "2026-11-29T06:23:09.885037+00:00",
+   "retrieved_at": "2026-11-30T06:51:12.016616+00:00",
    "source_date": null,
    "source_url": "https://dp.lowcarboncontracts.uk/dataset/capacity-obligation-by-auction",
    "row_count": 818
   },
   "bsuos": {
-   "retrieved_at": "2026-11-29T06:23:53.850476+00:00",
+   "retrieved_at": "2026-11-30T06:51:57.566998+00:00",
    "source_date": "2026-2027",
    "source_url": "https://www.neso.energy/data-portal/current-balancing-services-use-of-system-bsuos-data",
    "row_count": 233
   },
   "constraint_turnup": {
-   "retrieved_at": "2026-11-29T06:23:08.922869+00:00",
-   "source_date": "2026-11-28",
+   "retrieved_at": "2026-11-30T06:51:11.023261+00:00",
+   "source_date": "2026-11-29",
    "source_url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/stack/all/offer",
-   "row_count": 8
+   "row_count": 4
   }
  },
  "context": {
@@ -76,9 +76,9 @@
   "verified": true
  },
  "headline": {
-  "combined_real": 268908413603.496,
-  "combined_real_running": 298118537490.54694,
-  "running_at": "2026-11-29T14:28:58.905106+00:00"
+  "combined_real": 268908291367.97543,
+  "combined_real_running": 298185423660.039,
+  "running_at": "2026-11-30T17:18:45.960869+00:00"
  },
  "factoids": [
   {
