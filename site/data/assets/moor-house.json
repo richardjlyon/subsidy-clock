@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 6403297.41,
+ "hero_gbp": 6396493.85,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -50,7 +50,7 @@
   {
    "q": "2020-Q2",
    "payment_gbp": 563207.1699999999,
-   "generation_mwh": 7624.192000000001
+   "generation_mwh": 7624.192000000002
   },
   {
    "q": "2020-Q3",
@@ -94,8 +94,8 @@
   },
   {
    "q": "2022-Q3",
-   "payment_gbp": -1015557.7099999998,
-   "generation_mwh": 5959.671
+   "payment_gbp": -1015557.7100000001,
+   "generation_mwh": 5959.671000000001
   },
   {
    "q": "2022-Q4",
@@ -134,8 +134,8 @@
   },
   {
    "q": "2024-Q3",
-   "payment_gbp": 377534.8,
-   "generation_mwh": 6597.689
+   "payment_gbp": 377534.79999999993,
+   "generation_mwh": 6597.688999999999
   },
   {
    "q": "2024-Q4",
@@ -159,8 +159,8 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 601358.4199999996,
-   "generation_mwh": 11223.312
+   "payment_gbp": 601358.7799999996,
+   "generation_mwh": 11223.321
   },
   {
    "q": "2026-Q1",
@@ -169,18 +169,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 329267.8999999999,
-   "generation_mwh": 7871.416999999999
+   "payment_gbp": 329267.61999999994,
+   "generation_mwh": 7871.401999999999
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 110660.49000000003,
-   "generation_mwh": 6841.6669999999995
+   "payment_gbp": 110660.28000000003,
+   "generation_mwh": 6841.663999999999
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -55973.86999999999,
-   "generation_mwh": 4453.0459999999985
+   "payment_gbp": -62777.29999999999,
+   "generation_mwh": 4561.499999999999
   }
  ],
  "contracts": [
@@ -189,7 +189,7 @@
    "unit_name": "Moor House Wind Farm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 6403297.41,
+   "cumulative_gbp": 6396493.85,
    "first_settlement": "2018-04-03",
    "latest_strike_gbp_mwh": 121.79
   }
@@ -200,11 +200,11 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-11-18"
+  "data_to": "2026-11-19"
  },
  "tiles": {
-  "generation_mwh": 291553.21499999997,
-  "rate_gbp_per_mwh": 21.962705539021414,
+  "generation_mwh": 291661.66,
+  "rate_gbp_per_mwh": 21.93121252207095,
   "rate_label": "payment per subsidised MWh"
  }
 }

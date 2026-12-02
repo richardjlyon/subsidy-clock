@@ -1,35 +1,35 @@
 {
- "generated_at": "2026-11-30T17:18:45.960869+00:00",
+ "generated_at": "2026-12-02T03:11:19.256766+00:00",
  "freshness": {
   "cfd": {
-   "retrieved_at": "2026-11-30T06:50:36.259762+00:00",
+   "retrieved_at": "2026-12-01T07:45:32.399770+00:00",
    "source_date": null,
    "source_url": "https://dp.lowcarboncontracts.uk/dataset/actual-cfd-generation-and-avoided-ghg-emissions",
-   "row_count": 122370
+   "row_count": 122461
   },
   "constraints": {
-   "retrieved_at": "2026-11-30T06:51:03.998970+00:00",
-   "source_date": "2026-11-29",
+   "retrieved_at": "2026-12-01T07:45:54.558007+00:00",
+   "source_date": "2026-11-30",
    "source_url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/stack/all/bid",
-   "row_count": 55
+   "row_count": 74
   },
   "capacity_market": {
-   "retrieved_at": "2026-11-30T06:51:12.016616+00:00",
+   "retrieved_at": "2026-12-01T07:46:07.321480+00:00",
    "source_date": null,
    "source_url": "https://dp.lowcarboncontracts.uk/dataset/capacity-obligation-by-auction",
    "row_count": 818
   },
   "bsuos": {
-   "retrieved_at": "2026-11-30T06:51:57.566998+00:00",
+   "retrieved_at": "2026-12-01T07:55:01.089459+00:00",
    "source_date": "2026-2027",
    "source_url": "https://www.neso.energy/data-portal/current-balancing-services-use-of-system-bsuos-data",
-   "row_count": 233
+   "row_count": 236
   },
   "constraint_turnup": {
-   "retrieved_at": "2026-11-30T06:51:11.023261+00:00",
-   "source_date": "2026-11-29",
+   "retrieved_at": "2026-12-01T07:46:06.553474+00:00",
+   "source_date": "2026-11-30",
    "source_url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/stack/all/offer",
-   "row_count": 4
+   "row_count": 10
   }
  },
  "context": {
@@ -76,18 +76,18 @@
   "verified": true
  },
  "headline": {
-  "combined_real": 268908291367.97543,
-  "combined_real_running": 298185423660.039,
-  "running_at": "2026-11-30T17:18:45.960869+00:00"
+  "combined_real": 268913058190.7124,
+  "combined_real_running": 298243259257.7545,
+  "running_at": "2026-12-02T03:11:19.256766+00:00"
  },
  "factoids": [
   {
    "slug": "nurses",
-   "figure": "282,000",
+   "figure": "281,000",
    "basis": "runrate",
    "figure_label": "NHS nurses",
    "frame": "a year of this subsidy pays",
-   "sentence": "A year of direct UK renewable subsidy pays the salaries of 282,000 NHS nurses, in today's money.",
+   "sentence": "A year of direct UK renewable subsidy pays the salaries of 281,000 NHS nurses, in today's money.",
    "label": "NHS nurses' annual salaries paid by one year of direct renewable subsidy, in today's money",
    "source_name": "NHS Employers, Agenda for Change pay scales 2026/27",
    "source_url": "https://www.nhsemployers.org/articles/pay-scales-202627"
@@ -182,11 +182,11 @@
   },
   {
    "slug": "police",
-   "figure": "219,000",
+   "figure": "218,000",
    "basis": "runrate",
    "figure_label": "police officers",
    "frame": "a year of this subsidy pays",
-   "sentence": "A year of UK renewable subsidy pays the salaries of 219,000 police officers, in today's money.",
+   "sentence": "A year of UK renewable subsidy pays the salaries of 218,000 police officers, in today's money.",
    "label": "police officers' annual salaries paid by one year of UK renewable subsidy, in today's money",
    "source_name": "Police Federation of England & Wales, constable pay scales (top of scale, from 1 September 2025)",
    "source_url": "https://polfed.org/resources/pay-scales/constable-pay-scales/"
