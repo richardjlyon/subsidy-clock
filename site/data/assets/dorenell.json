@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 63564001.27,
+ "hero_gbp": 63419987.67,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -50,7 +50,7 @@
   {
    "q": "2020-Q4",
    "payment_gbp": 4743051.770000001,
-   "generation_mwh": 94281.44799999999
+   "generation_mwh": 94281.448
   },
   {
    "q": "2021-Q1",
@@ -124,13 +124,13 @@
   },
   {
    "q": "2024-Q3",
-   "payment_gbp": 2727240.4700000007,
-   "generation_mwh": 52999.38699999995
+   "payment_gbp": 2727240.4800000004,
+   "generation_mwh": 52999.385999999955
   },
   {
    "q": "2024-Q4",
    "payment_gbp": 1376151.4999999995,
-   "generation_mwh": 50397.278
+   "generation_mwh": 50397.278000000006
   },
   {
    "q": "2025-Q1",
@@ -149,8 +149,8 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 4056460.4,
-   "generation_mwh": 79411.16800000002
+   "payment_gbp": 4056482.4500000007,
+   "generation_mwh": 79411.70100000002
   },
   {
    "q": "2026-Q1",
@@ -159,18 +159,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 2725735.629999999,
-   "generation_mwh": 67368.38799999998
+   "payment_gbp": 2725736.869999999,
+   "generation_mwh": 67368.42999999998
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 1071004.44,
-   "generation_mwh": 84308.10699999999
+   "payment_gbp": 1071027.63,
+   "generation_mwh": 84308.80899999998
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -432221.14,
-   "generation_mwh": 33123.16099999999
+   "payment_gbp": -576281.23,
+   "generation_mwh": 34837.700999999994
   }
  ],
  "contracts": [
@@ -179,7 +179,7 @@
    "unit_name": "Dorenell Wind Farm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 63564001.27,
+   "cumulative_gbp": 63419987.67,
    "first_settlement": "2018-12-20",
    "latest_strike_gbp_mwh": 120.28
   }
@@ -190,7 +190,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-11-19"
+  "data_to": "2026-11-23"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -210,8 +210,8 @@
   ]
  },
  "tiles": {
-  "generation_mwh": 2763043.051,
-  "rate_gbp_per_mwh": 23.0050708934828,
+  "generation_mwh": 2764758.8669999996,
+  "rate_gbp_per_mwh": 22.938704863913188,
   "rate_label": "payment per subsidised MWh"
  }
 }

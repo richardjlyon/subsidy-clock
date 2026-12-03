@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 13886757.23,
+ "hero_gbp": 13852868.83,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -90,7 +90,7 @@
   {
    "q": "2023-Q1",
    "payment_gbp": -631802.3500000001,
-   "generation_mwh": 32452.029000000006
+   "generation_mwh": 32452.028999999995
   },
   {
    "q": "2023-Q2",
@@ -124,7 +124,7 @@
   },
   {
    "q": "2024-Q4",
-   "payment_gbp": 1079597.3,
+   "payment_gbp": 1079597.2999999998,
    "generation_mwh": 30662.967000000004
   },
   {
@@ -144,8 +144,8 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 1437279.7899999998,
-   "generation_mwh": 31100.316
+   "payment_gbp": 1437278.7999999998,
+   "generation_mwh": 31100.283000000003
   },
   {
    "q": "2026-Q1",
@@ -154,18 +154,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 877121.82,
-   "generation_mwh": 27122.686999999998
+   "payment_gbp": 877114.12,
+   "generation_mwh": 27122.250999999997
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 71039.10999999997,
-   "generation_mwh": 17879.032000000007
+   "payment_gbp": 71037.56999999996,
+   "generation_mwh": 17879.00900000001
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -280238.61000000004,
-   "generation_mwh": 12650.157
+   "payment_gbp": -314116.78,
+   "generation_mwh": 13285.748000000001
   }
  ],
  "contracts": [
@@ -174,7 +174,7 @@
    "unit_name": "Brenig Wind Farm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 13886757.23,
+   "cumulative_gbp": 13852868.83,
    "first_settlement": "2019-03-29",
    "latest_strike_gbp_mwh": 116.96
   }
@@ -185,11 +185,11 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-11-19"
+  "data_to": "2026-11-23"
  },
  "tiles": {
-  "generation_mwh": 794577.6080000001,
-  "rate_gbp_per_mwh": 17.476904823625482,
+  "generation_mwh": 795212.707,
+  "rate_gbp_per_mwh": 17.420331325263895,
   "rate_label": "payment per subsidised MWh"
  }
 }

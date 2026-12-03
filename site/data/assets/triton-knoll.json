@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Offshore Wind",
- "hero_gbp": 109432046.11,
+ "hero_gbp": 108338286.56,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -69,12 +69,12 @@
   },
   {
    "q": "2024-Q2",
-   "payment_gbp": 27402106.170000006,
-   "generation_mwh": 638288.7670000002
+   "payment_gbp": 27402106.169999994,
+   "generation_mwh": 638288.7670000003
   },
   {
    "q": "2024-Q3",
-   "payment_gbp": 23546104.779999986,
+   "payment_gbp": 23546104.819999985,
    "generation_mwh": 577647.138
   },
   {
@@ -94,13 +94,13 @@
   },
   {
    "q": "2025-Q3",
-   "payment_gbp": 22855425.550000004,
+   "payment_gbp": 22855425.55000001,
    "generation_mwh": 532060.9429999997
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 37841092.66999998,
-   "generation_mwh": 1051021.4400000009
+   "payment_gbp": 37841111.61999998,
+   "generation_mwh": 1051021.6780000008
   },
   {
    "q": "2026-Q1",
@@ -109,18 +109,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 10527905.969999997,
-   "generation_mwh": 583083.6890000006
+   "payment_gbp": 10527907.509999996,
+   "generation_mwh": 583082.6270000007
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": -2979263.8099999935,
-   "generation_mwh": 531786.5090000003
+   "payment_gbp": -2979282.239999994,
+   "generation_mwh": 531786.8710000003
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -14958778.23,
-   "generation_mwh": 438123.0449999995
+   "payment_gbp": -16052539.879999999,
+   "generation_mwh": 451050.1749999996
   }
  ],
  "contracts": [
@@ -129,7 +129,7 @@
    "unit_name": "Triton Knoll Offshore Wind Farm Phase 3",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 125539429.81,
+   "cumulative_gbp": 124982524.27,
    "first_settlement": "2023-03-31",
    "latest_strike_gbp_mwh": 108.2
   },
@@ -138,7 +138,7 @@
    "unit_name": "Triton Knoll Offshore Wind Farm Phase 2",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": -7119821.59,
+   "cumulative_gbp": -7372058.17,
    "first_settlement": "2021-07-06",
    "latest_strike_gbp_mwh": 108.2
   },
@@ -147,7 +147,7 @@
    "unit_name": "Triton Knoll Offshore Wind Farm Phase 1",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": -8987562.110000001,
+   "cumulative_gbp": -9272179.540000001,
    "first_settlement": "2021-05-17",
    "latest_strike_gbp_mwh": 108.2
   }
@@ -158,7 +158,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-11-19"
+  "data_to": "2026-11-23"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -232,8 +232,8 @@
   ]
  },
  "tiles": {
-  "generation_mwh": 12619965.388,
-  "rate_gbp_per_mwh": 8.671342808440356,
+  "generation_mwh": 12632892.056,
+  "rate_gbp_per_mwh": 8.575889517598203,
   "rate_label": "payment per subsidised MWh"
  }
 }

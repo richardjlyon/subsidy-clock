@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Dedicated Biomass",
- "hero_gbp": 333682200.06,
+ "hero_gbp": 335371281.02,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -29,8 +29,8 @@
   },
   {
    "q": "2024-Q3",
-   "payment_gbp": 34385679.46,
-   "generation_mwh": 371576.4199999998
+   "payment_gbp": 34385679.47,
+   "generation_mwh": 371576.41899999994
   },
   {
    "q": "2024-Q4",
@@ -45,7 +45,7 @@
   {
    "q": "2025-Q2",
    "payment_gbp": 39168625.09,
-   "generation_mwh": 413913.3990000001
+   "generation_mwh": 413913.39900000003
   },
   {
    "q": "2025-Q3",
@@ -60,22 +60,22 @@
   {
    "q": "2026-Q1",
    "payment_gbp": 39311080.98,
-   "generation_mwh": 420979.654
+   "generation_mwh": 420979.65400000004
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 16789032.659999996,
-   "generation_mwh": 155238.40899999999
+   "payment_gbp": 16788917.14,
+   "generation_mwh": 155237.336
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 47632882.62000002,
-   "generation_mwh": 440433.47900000017
+   "payment_gbp": 47632902.44000002,
+   "generation_mwh": 440433.6680000002
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": 19580565.090000004,
-   "generation_mwh": 283982.07699999993
+   "payment_gbp": 21269741.740000006,
+   "generation_mwh": 308480.6679999999
   }
  ],
  "contracts": [
@@ -84,7 +84,7 @@
    "unit_name": "Teesside Renewable Energy Project",
    "technology": "Dedicated Biomass",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 333682200.06,
+   "cumulative_gbp": 335371281.02,
    "first_settlement": "2023-09-30",
    "latest_strike_gbp_mwh": 183.45
   }
@@ -95,7 +95,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-11-19"
+  "data_to": "2026-11-23"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -846,15 +846,15 @@
    },
    {
     "start": "2026-11-26",
-    "end": "2026-12-04",
+    "end": "2026-12-02",
     "type": "Planned",
     "mw_lost": 285.0
    }
   ]
  },
  "tiles": {
-  "generation_mwh": 3786563.9369999995,
-  "rate_gbp_per_mwh": 88.1226900196932,
+  "generation_mwh": 3811061.643,
+  "rate_gbp_per_mwh": 87.99943754150397,
   "rate_label": "payment per subsidised MWh"
  }
 }
