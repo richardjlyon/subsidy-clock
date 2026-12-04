@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-03T07:58:12.387459+00:00",
+ "generated_at": "2026-12-04T06:45:41.222021+00:00",
  "window": {
   "from": "2015-11-06",
-  "to": "2026-12-02"
+  "to": "2026-12-03"
  },
- "gb_cost": 2539446548.61,
- "scotland_cost": 2373003201.12,
- "scotland_share": 0.9345,
- "scotland_mwh": 50150102,
- "gb_mwh": 51744587,
- "scotland_last12_cost": 308911333.66,
- "gb_last12_cost": 314996194.71,
- "scotland_per_mwh": 47.32,
+ "gb_cost": 2539171818.95,
+ "scotland_cost": 2372728471.46,
+ "scotland_share": 0.9344,
+ "scotland_mwh": 50151577,
+ "gb_mwh": 51746061,
+ "scotland_last12_cost": 308213834.87,
+ "gb_last12_cost": 314298642.71,
+ "scotland_per_mwh": 47.31,
  "unplaced_cost": 0.0,
  "n_farms_paid": 111,
  "farms": [
   {
    "farm": "Moray East",
-   "cost": 292993471.83,
-   "mwh": 7174432,
+   "cost": 292756947.75,
+   "mwh": 7175720,
    "units": [
     "T_MOWEO-1",
     "T_MOWEO-2",
@@ -49,8 +49,8 @@
   },
   {
    "farm": "Moray West",
-   "cost": 97398327.49,
-   "mwh": 3121669,
+   "cost": 97398538.57,
+   "mwh": 3121710,
    "units": [
     "T_MOWWO-1",
     "T_MOWWO-2",
@@ -70,8 +70,8 @@
   },
   {
    "farm": "Beatrice",
-   "cost": 84072489.63,
-   "mwh": 1235826,
+   "cost": 84034072.97,
+   "mwh": 1235973,
    "units": [
     "T_BEATO-1",
     "T_BEATO-2",
@@ -154,7 +154,7 @@
    ]
   }
  ],
- "top_farms_share": 0.5899,
+ "top_farms_share": 0.5898,
  "monthly": [
   {
    "month": "2015-11",
@@ -823,7 +823,7 @@
   },
   {
    "month": "2026-12",
-   "scotland": -1248924,
+   "scotland": -1523654,
    "rest": 49504
   }
  ],
@@ -831,14 +831,14 @@
   "scotland_consumption_twh": 21.6573,
   "gb_consumption_twh": 249.2477,
   "scotland_consumption_share": 0.0869,
-  "paid_in_scotland": 206191841.4,
-  "paid_elsewhere": 2166811359.72,
+  "paid_in_scotland": 206167969.95,
+  "paid_elsewhere": 2166560501.5,
   "source": "DESNZ, Subnational electricity consumption statistics, Electricity consumption by Region, 2005 to 2024",
   "source_url": "https://www.gov.uk/government/statistics/regional-and-local-authority-electricity-consumption-statistics"
  },
  "turnup_same_window": {
-  "cost": 6062959814.07,
-  "to": "2026-12-02",
+  "cost": 6063410032.37,
+  "to": "2026-12-03",
   "basis": "replacement_estimate (GB-wide)"
  },
  "zone_source": "reference/bmu_zone.csv (Elexon BM unit register: grid zone per unit)"

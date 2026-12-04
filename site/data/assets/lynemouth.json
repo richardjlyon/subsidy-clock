@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Biomass Conversion",
- "hero_gbp": 1010682076.39,
+ "hero_gbp": 1011012037.78,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -55,7 +55,7 @@
   {
    "q": "2020-Q3",
    "payment_gbp": 58182751.38000001,
-   "generation_mwh": 702520.5250000001
+   "generation_mwh": 702520.525
   },
   {
    "q": "2020-Q4",
@@ -95,7 +95,7 @@
   {
    "q": "2022-Q3",
    "payment_gbp": -8246381.959999999,
-   "generation_mwh": 230539.05999999997
+   "generation_mwh": 230539.06
   },
   {
    "q": "2022-Q4",
@@ -140,7 +140,7 @@
   {
    "q": "2024-Q4",
    "payment_gbp": 29966853.03,
-   "generation_mwh": 507912.74700000015
+   "generation_mwh": 507912.7470000001
   },
   {
    "q": "2025-Q1",
@@ -159,8 +159,8 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 45200441.15000002,
-   "generation_mwh": 700564.81
+   "payment_gbp": 45200476.96000002,
+   "generation_mwh": 700565.3650000002
   },
   {
    "q": "2026-Q1",
@@ -169,18 +169,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 56399658.66999999,
-   "generation_mwh": 719199.9699999997
+   "payment_gbp": 56399981.01999999,
+   "generation_mwh": 719204.0829999996
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 57047588.850000024,
-   "generation_mwh": 727462.2320000002
+   "payment_gbp": 57046050.950000025,
+   "generation_mwh": 727442.6230000003
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": 15520055.670000004,
-   "generation_mwh": 395717.92000000004
+   "payment_gbp": 15851196.8,
+   "generation_mwh": 404161.08300000004
   }
  ],
  "contracts": [
@@ -189,7 +189,7 @@
    "unit_name": "Lynemouth Power Station",
    "technology": "Biomass Conversion",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 1010682076.39,
+   "cumulative_gbp": 1011012037.78,
    "first_settlement": "2018-06-23",
    "latest_strike_gbp_mwh": 153.72
   }
@@ -200,7 +200,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-11-23"
+  "data_to": "2026-11-24"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -5392,8 +5392,8 @@
   ]
  },
  "tiles": {
-  "generation_mwh": 17442420.36,
-  "rate_gbp_per_mwh": 57.94391234302302,
+  "generation_mwh": 17450848.582000002,
+  "rate_gbp_per_mwh": 57.934835261984155,
   "rate_label": "payment per subsidised MWh"
  }
 }
