@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 13850165.38,
+ "hero_gbp": 13839698.87,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -144,8 +144,8 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 1437278.41,
-   "generation_mwh": 31100.270000000004
+   "payment_gbp": 1437278.4899999998,
+   "generation_mwh": 31100.266000000003
   },
   {
    "q": "2026-Q1",
@@ -154,18 +154,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 877094.8999999999,
-   "generation_mwh": 27121.595
+   "payment_gbp": 877088.8099999999,
+   "generation_mwh": 27121.061999999998
   },
   {
    "q": "2026-Q3",
    "payment_gbp": 71036.04999999997,
-   "generation_mwh": 17879.09500000001
+   "generation_mwh": 17879.100000000006
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -316799.1,
-   "generation_mwh": 13324.995
+   "payment_gbp": -327259.6,
+   "generation_mwh": 13455.965
   }
  ],
  "contracts": [
@@ -174,7 +174,7 @@
    "unit_name": "Brenig Wind Farm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 13850165.38,
+   "cumulative_gbp": 13839698.87,
    "first_settlement": "2019-03-29",
    "latest_strike_gbp_mwh": 116.96
   }
@@ -185,11 +185,11 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-11-24"
+  "data_to": "2026-11-25"
  },
  "tiles": {
-  "generation_mwh": 795251.3709999999,
-  "rate_gbp_per_mwh": 17.416084882172434,
+  "generation_mwh": 795381.8090000001,
+  "rate_gbp_per_mwh": 17.400069643785375,
   "rate_label": "payment per subsidised MWh"
  }
 }

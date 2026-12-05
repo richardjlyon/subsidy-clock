@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 9632557.99,
+ "hero_gbp": 9612416.09,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -144,8 +144,8 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 1698065.7900000005,
-   "generation_mwh": 35959.417
+   "payment_gbp": 1698065.7700000005,
+   "generation_mwh": 35959.414
   },
   {
    "q": "2026-Q1",
@@ -154,18 +154,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 892326.9799999999,
-   "generation_mwh": 27465.34599999999
+   "payment_gbp": 892323.0799999998,
+   "generation_mwh": 27465.110999999994
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 47838.67000000001,
-   "generation_mwh": 16602.974000000002
+   "payment_gbp": 47838.65000000002,
+   "generation_mwh": 16602.987
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -787745.94,
-   "generation_mwh": 19339.925
+   "payment_gbp": -807883.8999999999,
+   "generation_mwh": 19581.485
   }
  ],
  "contracts": [
@@ -174,7 +174,7 @@
    "unit_name": "Mynydd Y Gwair Wind Farm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 9632557.99,
+   "cumulative_gbp": 9612416.09,
    "first_settlement": "2019-03-20",
    "latest_strike_gbp_mwh": 118.08
   }
@@ -185,11 +185,11 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-11-24"
+  "data_to": "2026-11-25"
  },
  "tiles": {
-  "generation_mwh": 755737.529,
-  "rate_gbp_per_mwh": 12.745903994930494,
+  "generation_mwh": 755978.8640000001,
+  "rate_gbp_per_mwh": 12.71519158503881,
   "rate_label": "payment per subsidised MWh"
  }
 }
