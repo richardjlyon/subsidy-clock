@@ -1,435 +1,435 @@
 {
- "generated_at": "2026-12-05T14:38:24.467538+00:00",
+ "generated_at": "2026-12-06T14:38:01.626457+00:00",
  "perspectives": {
   "renewables": {
-   "cumulative": 108615782812.18188,
-   "runrate_per_year": 11852571594.118126,
-   "rate_per_sec": 375.58532949648026,
-   "per_household_per_year": 408.7,
-   "per_person_per_year": 171.03,
+   "cumulative": 108615397001.23856,
+   "runrate_per_year": 11850818950.435583,
+   "rate_per_sec": 375.52979156956116,
+   "per_household_per_year": 408.64,
+   "per_person_per_year": 171.0,
    "per_mwh_delivered": 43.28,
    "since_year": 2002,
    "real": {
-    "cumulative": 130661993825.26907,
-    "runrate_per_year": 10938935867.071522,
-    "rate_per_sec": 346.6339603477933,
-    "per_household_per_year": 377.2,
-    "per_person_per_year": 157.84,
-    "per_mwh_delivered": 39.95,
-    "published_cumulative": 130661993825.26907,
-    "estimated_since": 14675898745.750118,
-    "running_total": 145337892571.0192,
+    "cumulative": 130661632314.52148,
+    "runrate_per_year": 10937318323.006174,
+    "rate_per_sec": 346.5827034694075,
+    "per_household_per_year": 377.14,
+    "per_person_per_year": 157.82,
+    "per_mwh_delivered": 39.94,
+    "published_cumulative": 130661632314.52148,
+    "estimated_since": 14705050029.303085,
+    "running_total": 145366682343.8246,
     "carry_forward": [
      {
       "id": "cfd_renewable",
       "data_to": "2026-11-25",
       "from": "2026-11-26T00:00:00+00:00",
-      "rate_per_sec": 61.676323274105414,
-      "estimated_since": 51210126.75580765
+      "rate_per_sec": 61.67632327410541,
+      "estimated_since": 56537552.33279467
      },
      {
       "id": "constraints",
-      "data_to": "2026-12-04",
-      "from": "2026-12-05T00:00:00+00:00",
-      "rate_per_sec": 9.111954062437556,
-      "estimated_since": 480240.68709148734
+      "data_to": "2026-12-05",
+      "from": "2026-12-06T00:00:00+00:00",
+      "rate_per_sec": 9.060697184051755,
+      "estimated_since": 477332.2644902063
      },
      {
       "id": "ro",
       "data_to": "2025-03-31",
       "from": "2025-04-01T00:00:00+00:00",
       "rate_per_sec": 225.37557969395647,
-      "estimated_since": 11948490202.370794
+      "estimated_since": 11967957504.63448
      },
      {
       "id": "fit",
       "data_to": "2025-03-31",
       "from": "2025-04-01T00:00:00+00:00",
-      "rate_per_sec": 50.47010331729389,
-      "estimated_since": 2675718175.9364257
+      "rate_per_sec": 50.47010331729388,
+      "estimated_since": 2680077640.0713215
      }
     ]
    },
-   "published_cumulative": 108615782812.18188,
-   "estimated_since": 15901651011.196514,
-   "running_total": 124517433823.3784,
+   "published_cumulative": 108615397001.23856,
+   "estimated_since": 15933237052.066547,
+   "running_total": 124548634053.3051,
    "carry_forward": [
     {
      "id": "cfd_renewable",
      "data_to": "2026-11-25",
      "from": "2026-11-26T00:00:00+00:00",
      "rate_per_sec": 66.82761889745055,
-     "estimated_since": 55487270.52548006
+     "estimated_since": 61259650.38316352
     },
     {
      "id": "constraints",
-     "data_to": "2026-12-04",
-     "from": "2026-12-05T00:00:00+00:00",
-     "rate_per_sec": 9.872997629729179,
-     "estimated_since": 520351.0830788124
+     "data_to": "2026-12-05",
+     "from": "2026-12-06T00:00:00+00:00",
+     "rate_per_sec": 9.817459702810027,
+     "estimated_since": 517199.7448200881
     },
     {
      "id": "ro",
      "data_to": "2025-03-31",
      "from": "2025-04-01T00:00:00+00:00",
      "rate_per_sec": 244.1992737090273,
-     "estimated_since": 12946445365.999956
+     "estimated_since": 12967538605.473024
     },
     {
      "id": "fit",
      "data_to": "2025-03-31",
      "from": "2025-04-01T00:00:00+00:00",
      "rate_per_sec": 54.68543926027328,
-     "estimated_since": 2899198023.5880003
+     "estimated_since": 2903921596.46554
     }
    ]
   },
   "low_carbon": {
-   "cumulative": 108615782812.18188,
-   "runrate_per_year": 11852571594.118126,
-   "rate_per_sec": 375.58532949648026,
-   "per_household_per_year": 408.7,
-   "per_person_per_year": 171.03,
+   "cumulative": 108615397001.23856,
+   "runrate_per_year": 11850818950.435583,
+   "rate_per_sec": 375.52979156956116,
+   "per_household_per_year": 408.64,
+   "per_person_per_year": 171.0,
    "per_mwh_delivered": 43.28,
    "since_year": 2002,
    "real": {
-    "cumulative": 130661993825.26907,
-    "runrate_per_year": 10938935867.071522,
-    "rate_per_sec": 346.6339603477933,
-    "per_household_per_year": 377.2,
-    "per_person_per_year": 157.84,
-    "per_mwh_delivered": 39.95,
-    "published_cumulative": 130661993825.26907,
-    "estimated_since": 14675898745.750118,
-    "running_total": 145337892571.0192,
+    "cumulative": 130661632314.52148,
+    "runrate_per_year": 10937318323.006174,
+    "rate_per_sec": 346.5827034694075,
+    "per_household_per_year": 377.14,
+    "per_person_per_year": 157.82,
+    "per_mwh_delivered": 39.94,
+    "published_cumulative": 130661632314.52148,
+    "estimated_since": 14705050029.303085,
+    "running_total": 145366682343.8246,
     "carry_forward": [
      {
       "id": "cfd_renewable",
       "data_to": "2026-11-25",
       "from": "2026-11-26T00:00:00+00:00",
-      "rate_per_sec": 61.676323274105414,
-      "estimated_since": 51210126.75580765
+      "rate_per_sec": 61.67632327410541,
+      "estimated_since": 56537552.33279467
      },
      {
       "id": "constraints",
-      "data_to": "2026-12-04",
-      "from": "2026-12-05T00:00:00+00:00",
-      "rate_per_sec": 9.111954062437556,
-      "estimated_since": 480240.68709148734
+      "data_to": "2026-12-05",
+      "from": "2026-12-06T00:00:00+00:00",
+      "rate_per_sec": 9.060697184051755,
+      "estimated_since": 477332.2644902063
      },
      {
       "id": "ro",
       "data_to": "2025-03-31",
       "from": "2025-04-01T00:00:00+00:00",
       "rate_per_sec": 225.37557969395647,
-      "estimated_since": 11948490202.370794
+      "estimated_since": 11967957504.63448
      },
      {
       "id": "fit",
       "data_to": "2025-03-31",
       "from": "2025-04-01T00:00:00+00:00",
-      "rate_per_sec": 50.47010331729389,
-      "estimated_since": 2675718175.9364257
+      "rate_per_sec": 50.47010331729388,
+      "estimated_since": 2680077640.0713215
      }
     ]
    },
-   "published_cumulative": 108615782812.18188,
-   "estimated_since": 15901651011.196514,
-   "running_total": 124517433823.3784,
+   "published_cumulative": 108615397001.23856,
+   "estimated_since": 15933237052.066547,
+   "running_total": 124548634053.3051,
    "carry_forward": [
     {
      "id": "cfd_renewable",
      "data_to": "2026-11-25",
      "from": "2026-11-26T00:00:00+00:00",
      "rate_per_sec": 66.82761889745055,
-     "estimated_since": 55487270.52548006
+     "estimated_since": 61259650.38316352
     },
     {
      "id": "constraints",
-     "data_to": "2026-12-04",
-     "from": "2026-12-05T00:00:00+00:00",
-     "rate_per_sec": 9.872997629729179,
-     "estimated_since": 520351.0830788124
+     "data_to": "2026-12-05",
+     "from": "2026-12-06T00:00:00+00:00",
+     "rate_per_sec": 9.817459702810027,
+     "estimated_since": 517199.7448200881
     },
     {
      "id": "ro",
      "data_to": "2025-03-31",
      "from": "2025-04-01T00:00:00+00:00",
      "rate_per_sec": 244.1992737090273,
-     "estimated_since": 12946445365.999956
+     "estimated_since": 12967538605.473024
     },
     {
      "id": "fit",
      "data_to": "2025-03-31",
      "from": "2025-04-01T00:00:00+00:00",
      "rate_per_sec": 54.68543926027328,
-     "estimated_since": 2899198023.5880003
+     "estimated_since": 2903921596.46554
     }
    ]
   }
  },
  "indirect": {
-  "cumulative": 112236462701.20328,
-  "runrate_per_year": 12138652609.82442,
-  "rate_per_sec": 384.65068984410794,
-  "per_household_per_year": 418.57,
-  "per_person_per_year": 175.16,
-  "per_mwh_delivered": 44.33,
+  "cumulative": 112236455651.31519,
+  "runrate_per_year": 12140405253.506964,
+  "rate_per_sec": 384.70622777102705,
+  "per_household_per_year": 418.63,
+  "per_person_per_year": 175.18,
+  "per_mwh_delivered": 44.34,
   "since_year": 2002,
   "real": {
-   "cumulative": 138336133790.11383,
-   "runrate_per_year": 11202964804.48379,
-   "rate_per_sec": 355.000532501958,
-   "per_household_per_year": 386.3,
-   "per_person_per_year": 161.65,
-   "per_mwh_delivered": 40.91,
-   "published_cumulative": 138336133790.11383,
-   "estimated_since": 14804082590.80165,
-   "running_total": 153140216380.91547,
+   "cumulative": 138336127184.261,
+   "runrate_per_year": 11204582348.549135,
+   "rate_per_sec": 355.05178938034373,
+   "per_household_per_year": 386.36,
+   "per_person_per_year": 161.68,
+   "per_mwh_delivered": 40.92,
+   "published_cumulative": 138336127184.261,
+   "estimated_since": 14834779937.921076,
+   "running_total": 153170907122.18207,
    "carry_forward": [
     {
      "id": "capacity_market",
      "data_to": "2026-09-30",
      "from": "2026-10-01T00:00:00+00:00",
      "rate_per_sec": 8.037075987602872,
-     "estimated_since": 45559808.55686679
+     "estimated_since": 46254028.34669203
     },
     {
      "id": "ccl",
      "data_to": "2024-12-31",
      "from": "2025-01-01T00:00:00+00:00",
-     "rate_per_sec": 23.594507467021284,
-     "estimated_since": 1434355043.8937702
+     "rate_per_sec": 23.59450746702128,
+     "estimated_since": 1436393070.4148643
     },
     {
      "id": "carbon",
      "data_to": "2024-12-31",
      "from": "2025-01-01T00:00:00+00:00",
-     "rate_per_sec": 163.18545616724367,
-     "estimated_since": 9920354661.810686
+     "rate_per_sec": 163.18545616724364,
+     "estimated_since": 9934450157.891314
     },
     {
      "id": "tnuos",
      "data_to": "2024-12-31",
      "from": "2025-01-01T00:00:00+00:00",
-     "rate_per_sec": 41.812233291798655,
-     "estimated_since": 2541845291.8494353
+     "rate_per_sec": 41.81223329179865,
+     "estimated_since": 2545456913.769239
     },
     {
      "id": "constraint_turnup",
      "data_to": "2026-11-25",
      "from": "2026-11-26T00:00:00+00:00",
-     "rate_per_sec": 56.506755380857136,
-     "estimated_since": 46917811.43880261
+     "rate_per_sec": 56.50675538085713,
+     "estimated_since": 51798704.428331956
     },
     {
      "id": "bsuos",
      "data_to": "2026-11-25",
      "from": "2026-11-26T00:00:00+00:00",
-     "rate_per_sec": 40.18074298546628,
-     "estimated_since": 33362250.40982881
+     "rate_per_sec": 40.231999863852074,
+     "estimated_since": 36879935.07081372
     },
     {
      "id": "vat:cfd_renewable",
      "data_to": "2026-11-25",
      "from": "2026-11-26T00:00:00+00:00",
-     "rate_per_sec": 1.1270058160506016,
-     "estimated_since": 935757.9640081238
+     "rate_per_sec": 1.1270058160506014,
+     "estimated_since": 1033105.5244837636
     },
     {
      "id": "vat:constraints",
-     "data_to": "2026-12-04",
-     "from": "2026-12-05T00:00:00+00:00",
-     "rate_per_sec": 0.1665019034664884,
-     "estimated_since": 8775.394166264747
+     "data_to": "2026-12-05",
+     "from": "2026-12-06T00:00:00+00:00",
+     "rate_per_sec": 0.16556529121421995,
+     "estimated_since": 8722.248825991961
     },
     {
      "id": "vat:capacity_market",
      "data_to": "2026-09-30",
      "from": "2026-10-01T00:00:00+00:00",
-     "rate_per_sec": 0.14686075468237206,
-     "estimated_since": 832510.2161739647
+     "rate_per_sec": 0.14686075468237203,
+     "estimated_since": 845195.6309201281
     },
     {
      "id": "vat:ro",
      "data_to": "2025-03-31",
      "from": "2025-04-01T00:00:00+00:00",
      "rate_per_sec": 4.118267361399372,
-     "estimated_since": 218333669.00372893
+     "estimated_since": 218689393.2380754
     },
     {
      "id": "vat:fit",
      "data_to": "2025-03-31",
      "from": "2025-04-01T00:00:00+00:00",
-     "rate_per_sec": 0.9222355833773555,
-     "estimated_since": 48893153.58489805
+     "rate_per_sec": 0.9222355833773553,
+     "estimated_since": 48972813.67444418
     },
     {
      "id": "vat:carbon",
      "data_to": "2024-12-31",
      "from": "2025-01-01T00:00:00+00:00",
-     "rate_per_sec": 2.981872920310223,
-     "estimated_since": 181273733.70583764
+     "rate_per_sec": 2.9818729203102228,
+     "estimated_since": 181531299.41695154
     },
     {
      "id": "vat:tnuos",
      "data_to": "2024-12-31",
      "from": "2025-01-01T00:00:00+00:00",
      "rate_per_sec": 0.7640311160004885,
-     "estimated_since": 46446906.61412814
+     "estimated_since": 46512901.45125397
     },
     {
      "id": "vat:constraint_turnup",
      "data_to": "2026-11-25",
      "from": "2026-11-26T00:00:00+00:00",
      "rate_per_sec": 1.03254277459681,
-     "estimated_since": 857324.8786718136
+     "estimated_since": 946512.9900038274
     },
     {
      "id": "vat:bsuos",
      "data_to": "2026-11-25",
      "from": "2026-11-26T00:00:00+00:00",
-     "rate_per_sec": 0.7342190428019112,
-     "estimated_since": 609625.3513899008
+     "rate_per_sec": 0.7351556550541795,
+     "estimated_since": 673903.6815741265
     },
     {
      "id": "vat:generators_share",
      "data_to": "2025-12-31",
      "from": "2026-01-01T00:00:00+00:00",
-     "rate_per_sec": 0.17389108042340987,
-     "estimated_since": 5087340.836624246
+     "rate_per_sec": 0.17389108042340984,
+     "estimated_since": 5102361.054112575
     },
     {
      "id": "generators_share",
      "data_to": "2025-12-31",
      "from": "2026-01-01T00:00:00+00:00",
-     "rate_per_sec": 9.516332868859081,
-     "estimated_since": 278408925.29263306
+     "rate_per_sec": 9.51633286885908,
+     "estimated_since": 279230919.08917254
     }
    ]
   },
-  "published_cumulative": 112236462701.20328,
-  "estimated_since": 16040540956.173342,
-  "running_total": 128277003657.37662,
+  "published_cumulative": 112236455651.31519,
+  "estimated_since": 16073802190.072496,
+  "running_total": 128310257841.38768,
   "carry_forward": [
    {
     "id": "capacity_market",
     "data_to": "2026-09-30",
     "from": "2026-10-01T00:00:00+00:00",
     "rate_per_sec": 8.708344185213043,
-    "estimated_since": 49365029.58757574
+    "estimated_since": 50117231.61718324
    },
    {
     "id": "ccl",
     "data_to": "2024-12-31",
     "from": "2025-01-01T00:00:00+00:00",
     "rate_per_sec": 25.565154817539987,
-    "estimated_since": 1554154449.36571
+    "estimated_since": 1556362694.8061733
    },
    {
     "id": "carbon",
     "data_to": "2024-12-31",
     "from": "2025-01-01T00:00:00+00:00",
     "rate_per_sec": 176.81494121958679,
-    "estimated_since": 10748917015.054466
+    "estimated_since": 10764189787.331446
    },
    {
     "id": "tnuos",
     "data_to": "2024-12-31",
     "from": "2025-01-01T00:00:00+00:00",
     "rate_per_sec": 45.3044514222649,
-    "estimated_since": 2754143882.8165436
+    "estimated_since": 2758057152.6167827
    },
    {
     "id": "constraint_turnup",
     "data_to": "2026-11-25",
     "from": "2026-11-26T00:00:00+00:00",
     "rate_per_sec": 61.22628122530795,
-    "estimated_since": 50836454.832111165
+    "estimated_since": 56125007.055528976
    },
    {
     "id": "bsuos",
     "data_to": "2026-11-25",
     "from": "2026-11-26T00:00:00+00:00",
-    "rate_per_sec": 43.53669668854133,
-    "estimated_since": 36148713.76234272
+    "rate_per_sec": 43.592234615460484,
+    "estimated_since": 39960200.528195456
    },
    {
     "id": "vat:cfd_renewable",
     "data_to": "2026-11-25",
     "from": "2026-11-26T00:00:00+00:00",
     "rate_per_sec": 1.2211349699871075,
-    "estimated_since": 1013913.8210471768
+    "estimated_since": 1119391.9904113014
    },
    {
     "id": "vat:constraints",
-    "data_to": "2026-12-04",
-    "from": "2026-12-05T00:00:00+00:00",
-    "rate_per_sec": 0.18040838298852013,
-    "estimated_since": 9508.32776480153
+    "data_to": "2026-12-05",
+    "from": "2026-12-06T00:00:00+00:00",
+    "rate_per_sec": 0.17939354352782297,
+    "estimated_since": 9450.74364893034
    },
    {
     "id": "vat:capacity_market",
     "data_to": "2026-09-30",
     "from": "2026-10-01T00:00:00+00:00",
     "rate_per_sec": 0.15912677708247985,
-    "estimated_since": 902042.672152377
+    "estimated_since": 915787.5910646985
    },
    {
     "id": "vat:ro",
     "data_to": "2025-03-31",
     "from": "2025-04-01T00:00:00+00:00",
     "rate_per_sec": 4.462231001064782,
-    "estimated_since": 236569212.46453694
+    "estimated_since": 236954647.3008492
    },
    {
     "id": "vat:fit",
     "data_to": "2025-03-31",
     "from": "2025-04-01T00:00:00+00:00",
     "rate_per_sec": 0.9992620316504075,
-    "estimated_since": 52976780.40801594
+    "estimated_since": 53063093.82332552
    },
    {
     "id": "vat:carbon",
     "data_to": "2024-12-31",
     "from": "2025-01-01T00:00:00+00:00",
     "rate_per_sec": 3.2309232545122053,
-    "estimated_since": 196413977.83025295
+    "estimated_since": 196693055.80166304
    },
    {
     "id": "vat:tnuos",
     "data_to": "2024-12-31",
     "from": "2025-01-01T00:00:00+00:00",
     "rate_per_sec": 0.8278440986009806,
-    "estimated_since": 50326219.35616592
+    "estimated_since": 50397726.177430935
    },
    {
     "id": "vat:constraint_turnup",
     "data_to": "2026-11-25",
     "from": "2026-11-26T00:00:00+00:00",
     "rate_per_sec": 1.1187822388407873,
-    "estimated_since": 928929.8911116715
+    "estimated_since": 1025567.1223517768
    },
    {
     "id": "vat:bsuos",
     "data_to": "2026-11-25",
     "from": "2026-11-26T00:00:00+00:00",
-    "rate_per_sec": 0.7955420779794973,
-    "estimated_since": 660542.1414608405
+    "rate_per_sec": 0.7965569174401944,
+    "estimated_since": 730189.0906446517
    },
    {
     "id": "vat:generators_share",
     "data_to": "2025-12-31",
     "from": "2026-01-01T00:00:00+00:00",
     "rate_per_sec": 0.1884147146799926,
-    "estimated_since": 5512242.892956292
+    "estimated_since": 5528517.620708885
    },
    {
     "id": "generators_share",
     "data_to": "2025-12-31",
     "from": "2026-01-01T00:00:00+00:00",
     "rate_per_sec": 10.311150738267173,
-    "estimated_since": 301662040.9491283
+    "estimated_since": 302552688.8550854
    }
   ]
  }
