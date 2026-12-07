@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-06T14:38:01.626457+00:00",
+ "generated_at": "2026-12-07T02:53:22.293268+00:00",
  "window": {
   "from": "2015-11-06",
-  "to": "2026-12-05"
+  "to": "2026-12-06"
  },
- "gb_cost": 2536262804.16,
- "scotland_cost": 2369819456.67,
+ "gb_cost": 2536201348.87,
+ "scotland_cost": 2369758001.38,
  "scotland_share": 0.9344,
- "scotland_mwh": 50192794,
- "gb_mwh": 51787278,
- "scotland_last12_cost": 303521582.82,
- "gb_last12_cost": 309603409.19,
+ "scotland_mwh": 50194002,
+ "gb_mwh": 51788486,
+ "scotland_last12_cost": 302411767.22,
+ "gb_last12_cost": 308493593.59,
  "scotland_per_mwh": 47.21,
  "unplaced_cost": 0.0,
  "n_farms_paid": 111,
  "farms": [
   {
    "farm": "Moray East",
-   "cost": 290614047.23,
-   "mwh": 7192472,
+   "cost": 290543990.95,
+   "mwh": 7193074,
    "units": [
     "T_MOWEO-1",
     "T_MOWEO-2",
@@ -27,8 +27,8 @@
   },
   {
    "farm": "Seagreen",
-   "cost": 165423185.79,
-   "mwh": 9892610,
+   "cost": 165431786.78,
+   "mwh": 9893216,
    "units": [
     "T_SGRWO-1",
     "T_SGRWO-2",
@@ -823,7 +823,7 @@
   },
   {
    "month": "2026-12",
-   "scotland": -4432669,
+   "scotland": -4494124,
    "rest": 49504
   }
  ],
@@ -831,14 +831,14 @@
   "scotland_consumption_twh": 21.6573,
   "gb_consumption_twh": 249.2477,
   "scotland_consumption_share": 0.0869,
-  "paid_in_scotland": 205915203.71,
-  "paid_elsewhere": 2163904252.96,
+  "paid_in_scotland": 205909863.82,
+  "paid_elsewhere": 2163848137.56,
   "source": "DESNZ, Subnational electricity consumption statistics, Electricity consumption by Region, 2005 to 2024",
   "source_url": "https://www.gov.uk/government/statistics/regional-and-local-authority-electricity-consumption-statistics"
  },
  "turnup_same_window": {
-  "cost": 6076196567.05,
-  "to": "2026-12-05",
+  "cost": 6076475517.25,
+  "to": "2026-12-06",
   "basis": "replacement_estimate (GB-wide)"
  },
  "zone_source": "reference/bmu_zone.csv (Elexon BM unit register: grid zone per unit)"
