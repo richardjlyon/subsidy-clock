@@ -24,3 +24,15 @@ def test_about_page_names_report_no_2_and_its_series():
     assert "richardlyon.net/research/price-of-climate-policy/" in html
     assert "Report No.&nbsp;2" in html
     assert "richardlyon.net/programmes/affordable-energy/" in html
+
+
+@pytest.mark.parametrize("page", PAGES, ids=lambda p: p.name)
+def test_no_page_names_ref_as_a_source(page):
+    """REF left the model at 1.5.0 and the Clock at 1.7.0 (22 Nov 2026):
+    wind constraint payments are National Grid's record for 2010-2015 and
+    Elexon's from 2016 (Richard, 7 Dec 2026: "deploy REF fix")."""
+    import re
+    html = page.read_text(encoding="utf-8")
+    assert "ref.org.uk" not in html
+    assert "Renewable Energy Foundation" not in html
+    assert not re.search(r"\bREF\b", html)

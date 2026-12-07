@@ -73,10 +73,10 @@
   <p class="caveat">The recipient table covers the CfD schemes (from LCCC per-generator payments) and the Renewables Obligation (named generating stations from David Turver’s ROC reconstruction, valued at buy-out); the other schemes are held as totals in version 1. CfD rows group a station’s separate per-phase contracts into one physical asset, expandable to the individual contracts. RO per-station figures are buy-out value only — the directly-sourced per-generator basis — so they understate the full cost by the recycle element that the RO scheme total includes; the bottom-up RO buy-out reconstruction (≈£59.9bn) reconciles with our recycle-inclusive scheme total (£74.6bn), the difference being recycle value plus the 2002–07 years the reconstruction does not cover.</p>
 
   <h2>Constraint payments (paid to switch off)</h2>
-  <p class="scheme-meta">Source: <a href="https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/stack/all/bid">Elexon BMRS, balancing settlement bid stacks</a> · cadence: daily · history: <a id="ref-history-link" href="https://www.ref.org.uk/constraints/index.php?tab=yr">REF published annual totals</a></p>
+  <p class="scheme-meta">Source: <a href="https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/stack/all/bid">Elexon BMRS, balancing settlement bid stacks</a> · cadence: daily · history: <a href="https://www.neso.energy/document/60821/download">National Grid’s Monthly Balancing Services Summary</a>, 2010 to 2015</p>
   <p><strong>Formula in words:</strong> for each settlement period, the accepted balancing-mechanism bids of wind units are summed: the cost is the bid volume multiplied by the bid price, and the curtailed volume is the energy the unit was instructed not to generate.</p>
-  <blockquote>All accepted bids from wind BM units are counted, regardless of soFlag. The soFlag governs imbalance-price tagging, not whether the unit is paid. Constraint costs for 2010 to <span class="ref-last-year">2023</span> use the Renewable Energy Foundation’s published annual totals.</blockquote>
-  <p>Constraint costs for 2010 to <span class="ref-last-year">2023</span> come from the Renewable Energy Foundation’s <a href="https://www.ref.org.uk/constraints/index.php?tab=yr">published annual constraint totals</a>; from 1 January <span class="elexon-first-year">2024</span> they are measured bottom-up from Elexon settlement data<span id="splice-date"></span>. Bilateral trades agreed outside the balancing mechanism are <em>excluded</em>, so the constraint figures are a <strong>lower bound</strong> on what is actually paid for curtailment.</p>
+  <blockquote>All accepted bids from wind BM units are counted, regardless of soFlag. The soFlag governs imbalance-price tagging, not whether the unit is paid.</blockquote>
+  <p>Constraint costs for 2010 to 2015 come from <a href="https://www.neso.energy/document/60821/download">National Grid’s Monthly Balancing Services Summary</a>, section “Payments to Wind Powered Generation”, which counts every payment to a wind farm whatever the reason. National Grid printed only yearly totals, April to March, before April 2013, so 2010 to 2013 are spread across calendar years by rule: the totals are National Grid’s, and only their split between years is estimated. From 2016 to <span class="ref-last-year">2023</span> they are the yearly sums of Elexon’s settlement records; from 1 January <span class="elexon-first-year">2024</span> they are measured bottom-up from Elexon settlement data<span id="splice-date"></span>. Bilateral trades agreed outside the balancing mechanism are <em>excluded</em>, so the constraint figures are a <strong>lower bound</strong> on what is actually paid for curtailment.</p>
 
   <h2>Renewables Obligation (RO)</h2>
   <p class="scheme-meta" id="ro-meta"></p>
@@ -228,10 +228,6 @@
   <p>Most figures come straight from official statistics (LCCC, Ofgem, Elexon, NESO, DESNZ, ONS).
   These do not:</p>
   <ul>
-    <li><strong>Constraint payments for 2010 to <span class="ref-last-year">2023</span></strong> are the Renewable
-    Energy Foundation&rsquo;s <a href="https://www.ref.org.uk/constraints/index.php?tab=yr">published
-    annual totals</a>. REF builds them from Elexon data, but they are REF&rsquo;s figures. From
-    1 January <span class="elexon-first-year">2024</span> the Clock measures them bottom-up from Elexon settlement data.</li>
     <li><strong>Renewables Obligation payments to named stations</strong> (the largest-recipients
     table and the map) come from David Turver&rsquo;s reconstruction of certificates (ROCs) issued
     to each station, valued at the buy-out price. The RO total is Ofgem&rsquo;s own figure.</li>
@@ -404,7 +400,7 @@
   (function () {
     var con = null;
     bd.schemes.forEach(function (s) { if (s.id === 'constraints') con = s; });
-    // the REF / Elexon year split: the pin, elexon_first_year in breakdown.json.
+    // the yearly / bottom-up Elexon split: the pin, elexon_first_year in breakdown.json.
     // Accept it only as an integer from 2010 to next year; otherwise the
     // markup's fallback text stays
     var pin = bd.elexon_first_year;
