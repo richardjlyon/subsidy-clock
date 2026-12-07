@@ -357,8 +357,8 @@ var SCShare = (function () {
   }
 
   function reportMailto(info) {
-    var u = 'richlyon';
-    var d = ['fastmail', 'com'].join('.');
+    var u = 'richard';
+    var d = ['richardlyon', 'net'].join('.');
     var subject = 'Subsidy Clock — possible error' + (info.label ? ': ' + info.label : '');
     var body = 'What looks wrong:\n[describe the error here]\n\n' +
       'Your evidence or source (optional):\n\n\n' +

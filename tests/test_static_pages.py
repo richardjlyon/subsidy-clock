@@ -36,3 +36,19 @@ def test_no_page_names_ref_as_a_source(page):
     assert "ref.org.uk" not in html
     assert "Renewable Energy Foundation" not in html
     assert not re.search(r"\bREF\b", html)
+
+
+CONTACT_FILES = sorted(SITE.glob("*.html")) + sorted(SITE.glob("*.js"))
+
+
+@pytest.mark.parametrize("path", CONTACT_FILES, ids=lambda p: p.name)
+def test_no_page_gives_the_old_fastmail_address(path):
+    # Richard, 7 Dec 2026: every contact address is richard@richardlyon.net.
+    assert "fastmail" not in path.read_text(encoding="utf-8")
+
+
+def test_contact_and_error_reports_use_richardlyon_net():
+    for name in ("about.html", "share.js"):
+        text = (SITE / name).read_text(encoding="utf-8")
+        assert "var u = 'richard';" in text
+        assert "['richardlyon', 'net'].join('.')" in text
