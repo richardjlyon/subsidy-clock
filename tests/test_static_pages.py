@@ -52,3 +52,13 @@ def test_contact_and_error_reports_use_richardlyon_net():
         text = (SITE / name).read_text(encoding="utf-8")
         assert "var u = 'richard';" in text
         assert "['richardlyon', 'net'].join('.')" in text
+
+
+def test_turver_thanks_names_only_what_the_clock_still_uses():
+    # Richard, 7 Dec 2026: grid charges come from Ofgem and NESO since 1 Nov 2026;
+    # Turver's data gives the named RO stations and the CfD station groupings.
+    html = (SITE / "about.html").read_text(encoding="utf-8")
+    assert "transmission-charge series" not in html
+    assert ("The named-station Renewables Obligation figures and the grouping of contract "
+            "phases into stations build on public datasets he reconstructed; each is cited "
+            "where it is used.") in html
