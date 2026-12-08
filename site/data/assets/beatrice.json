@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Offshore Wind",
- "hero_gbp": 1454832217.8200002,
+ "hero_gbp": 1454828753.27,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -55,7 +55,7 @@
   {
    "q": "2021-Q1",
    "payment_gbp": 66449067.04999999,
-   "generation_mwh": 647126.0850000002
+   "generation_mwh": 647126.085
   },
   {
    "q": "2021-Q2",
@@ -129,8 +129,8 @@
   },
   {
    "q": "2024-Q4",
-   "payment_gbp": 70823123.15,
-   "generation_mwh": 626972.6540000001
+   "payment_gbp": 70823123.14999999,
+   "generation_mwh": 626972.654
   },
   {
    "q": "2025-Q1",
@@ -149,7 +149,7 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 79179631.88,
+   "payment_gbp": 79179631.89999999,
    "generation_mwh": 610423.066
   },
   {
@@ -159,18 +159,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 54161202.88000003,
-   "generation_mwh": 459827.8050000002
+   "payment_gbp": 54158881.97000003,
+   "generation_mwh": 459803.9590000002
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 36147611.00000001,
-   "generation_mwh": 385183.39000000013
+   "payment_gbp": 36146393.36000001,
+   "generation_mwh": 385166.4770000002
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": 11696749.780000005,
-   "generation_mwh": 189353.287
+   "payment_gbp": 11696823.760000005,
+   "generation_mwh": 189331.959
   }
  ],
  "contracts": [
@@ -179,7 +179,7 @@
    "unit_name": "Beatrice Offshore Wind Farm Limited (Phase 2)",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 805124598.36,
+   "cumulative_gbp": 805122417.14,
    "first_settlement": "2019-04-28",
    "latest_strike_gbp_mwh": 205.7
   },
@@ -188,7 +188,7 @@
    "unit_name": "Beatrice Offshore Wind Farm Limited (Phase 1)",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 649707619.46,
+   "cumulative_gbp": 649706336.13,
    "first_settlement": "2018-11-06",
    "latest_strike_gbp_mwh": 205.7
   }
@@ -199,7 +199,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-11-25"
+  "data_to": "2026-11-26"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -621,8 +621,8 @@
   ]
  },
  "tiles": {
-  "generation_mwh": 15412019.61,
-  "rate_gbp_per_mwh": 94.39594904719955,
+  "generation_mwh": 15411957.523,
+  "rate_gbp_per_mwh": 94.39610452461277,
   "rate_label": "payment per subsidised MWh"
  }
 }

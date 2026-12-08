@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 29825158.83,
+ "hero_gbp": 29799056.04,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -79,7 +79,7 @@
   },
   {
    "q": "2023-Q2",
-   "payment_gbp": 686377.7300000001,
+   "payment_gbp": 686377.73,
    "generation_mwh": 32150.340000000004
   },
   {
@@ -104,7 +104,7 @@
   },
   {
    "q": "2024-Q3",
-   "payment_gbp": 2853131.0200000005,
+   "payment_gbp": 2853131.0300000007,
    "generation_mwh": 50173.867000000006
   },
   {
@@ -129,8 +129,8 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 3876425.9299999997,
-   "generation_mwh": 74893.90199999999
+   "payment_gbp": 3876425.77,
+   "generation_mwh": 74893.877
   },
   {
    "q": "2026-Q1",
@@ -139,18 +139,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 2152453.9900000007,
-   "generation_mwh": 55462.24799999997
+   "payment_gbp": 2152477.9100000006,
+   "generation_mwh": 55463.48999999997
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 253492.9500000001,
-   "generation_mwh": 10988.635999999999
+   "payment_gbp": 251309.7000000001,
+   "generation_mwh": 11188.399999999998
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": 57510.54000000001,
-   "generation_mwh": 21490.977
+   "payment_gbp": 33567.230000000025,
+   "generation_mwh": 22403.484999999997
   }
  ],
  "contracts": [
@@ -159,7 +159,7 @@
    "unit_name": "Clocaenog Forest Wind Farm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 29825158.83,
+   "cumulative_gbp": 29799056.04,
    "first_settlement": "2019-10-31",
    "latest_strike_gbp_mwh": 121.79
   }
@@ -170,11 +170,11 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-11-25"
+  "data_to": "2026-11-26"
  },
  "tiles": {
-  "generation_mwh": 1570878.693,
-  "rate_gbp_per_mwh": 18.986290260924687,
+  "generation_mwh": 1571992.1819999998,
+  "rate_gbp_per_mwh": 18.956236793803598,
   "rate_label": "payment per subsidised MWh"
  }
 }

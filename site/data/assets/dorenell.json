@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 63416060.97,
+ "hero_gbp": 63417863.08,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -130,7 +130,7 @@
   {
    "q": "2024-Q4",
    "payment_gbp": 1376151.4999999995,
-   "generation_mwh": 50397.27799999999
+   "generation_mwh": 50397.278000000006
   },
   {
    "q": "2025-Q1",
@@ -159,18 +159,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 2725774.3199999994,
-   "generation_mwh": 67369.29699999998
+   "payment_gbp": 2725702.0699999994,
+   "generation_mwh": 67365.12099999997
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 1071023.2399999998,
-   "generation_mwh": 84307.41799999998
+   "payment_gbp": 1071304.0199999998,
+   "generation_mwh": 84289.31199999998
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -580241.0,
-   "generation_mwh": 34897.15299999999
+   "payment_gbp": -578647.4199999999,
+   "generation_mwh": 34888.30299999999
   }
  ],
  "contracts": [
@@ -179,7 +179,7 @@
    "unit_name": "Dorenell Wind Farm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 63416060.97,
+   "cumulative_gbp": 63417863.08,
    "first_settlement": "2018-12-20",
    "latest_strike_gbp_mwh": 120.28
   }
@@ -190,7 +190,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-11-25"
+  "data_to": "2026-11-26"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -210,8 +210,8 @@
   ]
  },
  "tiles": {
-  "generation_mwh": 2764817.7939999998,
-  "rate_gbp_per_mwh": 22.936795729404224,
+  "generation_mwh": 2764786.662,
+  "rate_gbp_per_mwh": 22.93770580986693,
   "rate_label": "payment per subsidised MWh"
  }
 }
