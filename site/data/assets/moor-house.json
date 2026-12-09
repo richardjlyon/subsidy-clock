@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 6376562.48,
+ "hero_gbp": 6348325.51,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -49,7 +49,7 @@
   },
   {
    "q": "2020-Q2",
-   "payment_gbp": 563207.17,
+   "payment_gbp": 563207.1699999999,
    "generation_mwh": 7624.192000000003
   },
   {
@@ -95,7 +95,7 @@
   {
    "q": "2022-Q3",
    "payment_gbp": -1015557.71,
-   "generation_mwh": 5959.671000000001
+   "generation_mwh": 5959.671
   },
   {
    "q": "2022-Q4",
@@ -134,8 +134,8 @@
   },
   {
    "q": "2024-Q3",
-   "payment_gbp": 377534.8099999999,
-   "generation_mwh": 6597.6889999999985
+   "payment_gbp": 377534.80999999994,
+   "generation_mwh": 6597.688999999999
   },
   {
    "q": "2024-Q4",
@@ -169,18 +169,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 329284.0299999999,
-   "generation_mwh": 7872.081999999999
+   "payment_gbp": 329284.2299999999,
+   "generation_mwh": 7872.093
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 110648.18000000005,
-   "generation_mwh": 6842.923999999999
+   "payment_gbp": 110647.87000000005,
+   "generation_mwh": 6842.937
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -82715.60999999997,
-   "generation_mwh": 4843.366999999999
+   "payment_gbp": -110952.46999999996,
+   "generation_mwh": 5351.953
   }
  ],
  "contracts": [
@@ -189,7 +189,7 @@
    "unit_name": "Moor House Wind Farm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 6376562.48,
+   "cumulative_gbp": 6348325.51,
    "first_settlement": "2018-04-03",
    "latest_strike_gbp_mwh": 121.79
   }
@@ -200,11 +200,11 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-11-26"
+  "data_to": "2026-11-29"
  },
  "tiles": {
-  "generation_mwh": 291945.528,
-  "rate_gbp_per_mwh": 21.84161724854371,
+  "generation_mwh": 292454.13800000004,
+  "rate_gbp_per_mwh": 21.707080479059588,
   "rate_label": "payment per subsidised MWh"
  }
 }

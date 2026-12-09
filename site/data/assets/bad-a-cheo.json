@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 13676417.45,
+ "hero_gbp": 13635562.05,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -90,7 +90,7 @@
   {
    "q": "2023-Q1",
    "payment_gbp": -267803.51,
-   "generation_mwh": 13502.007000000001
+   "generation_mwh": 13502.006999999998
   },
   {
    "q": "2023-Q2",
@@ -119,7 +119,7 @@
   },
   {
    "q": "2024-Q3",
-   "payment_gbp": 801969.84,
+   "payment_gbp": 801969.83,
    "generation_mwh": 14784.367999999999
   },
   {
@@ -154,18 +154,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 569548.3999999997,
-   "generation_mwh": 15210.072999999997
+   "payment_gbp": 569548.5599999997,
+   "generation_mwh": 15210.081999999997
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 193048.93999999997,
-   "generation_mwh": 15175.487
+   "payment_gbp": 193048.97,
+   "generation_mwh": 15175.485
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -172891.80000000002,
-   "generation_mwh": 6428.380999999999
+   "payment_gbp": -213747.38,
+   "generation_mwh": 7078.888999999998
   }
  ],
  "contracts": [
@@ -174,7 +174,7 @@
    "unit_name": "Bad A Cheo Wind Farm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 13676417.45,
+   "cumulative_gbp": 13635562.05,
    "first_settlement": "2019-03-31",
    "latest_strike_gbp_mwh": 120.46
   }
@@ -185,7 +185,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-11-26"
+  "data_to": "2026-11-29"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -211,8 +211,8 @@
   ]
  },
  "tiles": {
-  "generation_mwh": 497984.395,
-  "rate_gbp_per_mwh": 27.463546222166258,
+  "generation_mwh": 498634.91000000003,
+  "rate_gbp_per_mwh": 27.345783009857854,
   "rate_label": "payment per subsidised MWh"
  }
 }

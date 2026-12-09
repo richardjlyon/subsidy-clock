@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Dedicated Biomass",
- "hero_gbp": 335770548.34,
+ "hero_gbp": 335749925.0,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -29,8 +29,8 @@
   },
   {
    "q": "2024-Q3",
-   "payment_gbp": 34385679.48,
-   "generation_mwh": 371576.41999999987
+   "payment_gbp": 34385679.51,
+   "generation_mwh": 371576.4189999998
   },
   {
    "q": "2024-Q4",
@@ -45,7 +45,7 @@
   {
    "q": "2025-Q2",
    "payment_gbp": 39168625.09,
-   "generation_mwh": 413913.39900000003
+   "generation_mwh": 413913.399
   },
   {
    "q": "2025-Q3",
@@ -59,23 +59,23 @@
   },
   {
    "q": "2026-Q1",
-   "payment_gbp": 39311080.98,
+   "payment_gbp": 39311080.980000004,
    "generation_mwh": 420979.65400000004
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 16783810.68,
-   "generation_mwh": 155190.11900000004
+   "payment_gbp": 16783811.840000004,
+   "generation_mwh": 155190.13100000002
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 47621934.210000016,
-   "generation_mwh": 440332.2600000001
+   "payment_gbp": 47621929.030000016,
+   "generation_mwh": 440332.2120000002
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": 21685083.740000002,
-   "generation_mwh": 314504.48099999985
+   "payment_gbp": 21664464.390000004,
+   "generation_mwh": 314205.4359999998
   }
  ],
  "contracts": [
@@ -84,7 +84,7 @@
    "unit_name": "Teesside Renewable Energy Project",
    "technology": "Dedicated Biomass",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 335770548.34,
+   "cumulative_gbp": 335749925.0,
    "first_settlement": "2023-09-30",
    "latest_strike_gbp_mwh": 183.45
   }
@@ -95,7 +95,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-11-26"
+  "data_to": "2026-11-29"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -859,8 +859,8 @@
   ]
  },
  "tiles": {
-  "generation_mwh": 3816936.832,
-  "rate_gbp_per_mwh": 87.96858924282034,
+  "generation_mwh": 3816637.75,
+  "rate_gbp_per_mwh": 87.97007916195348,
   "rate_label": "payment per subsidised MWh"
  }
 }

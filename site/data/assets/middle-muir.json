@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 18785681.75,
+ "hero_gbp": 18720397.59,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -45,7 +45,7 @@
   {
    "q": "2020-Q4",
    "payment_gbp": 1427266.6200000003,
-   "generation_mwh": 27390.189999999995
+   "generation_mwh": 27390.18999999999
   },
   {
    "q": "2021-Q1",
@@ -84,7 +84,7 @@
   },
   {
    "q": "2022-Q4",
-   "payment_gbp": -800324.75,
+   "payment_gbp": -800324.7499999999,
    "generation_mwh": 28644.341
   },
   {
@@ -119,13 +119,13 @@
   },
   {
    "q": "2024-Q3",
-   "payment_gbp": 489716.23000000004,
+   "payment_gbp": 489716.22000000003,
    "generation_mwh": 9767.255000000001
   },
   {
    "q": "2024-Q4",
    "payment_gbp": 1185182.3200000003,
-   "generation_mwh": 31032.778000000013
+   "generation_mwh": 31032.778000000006
   },
   {
    "q": "2025-Q1",
@@ -154,18 +154,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 981300.6000000001,
-   "generation_mwh": 24897.543
+   "payment_gbp": 981300.7300000001,
+   "generation_mwh": 24897.551000000003
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 378953.55999999994,
-   "generation_mwh": 21001.115999999998
+   "payment_gbp": 378953.82999999996,
+   "generation_mwh": 21001.101999999995
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -285246.35,
-   "generation_mwh": 11808.808000000003
+   "payment_gbp": -350530.89999999997,
+   "generation_mwh": 12866.093000000003
   }
  ],
  "contracts": [
@@ -174,7 +174,7 @@
    "unit_name": "Middle Muir Wind Farm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 18785681.75,
+   "cumulative_gbp": 18720397.59,
    "first_settlement": "2019-01-09",
    "latest_strike_gbp_mwh": 120.28
   }
@@ -185,15 +185,15 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-11-26"
+  "data_to": "2026-11-29"
  },
  "outages": {
   "coverage_from": "2016-01-01",
   "windows": []
  },
  "tiles": {
-  "generation_mwh": 799587.897,
-  "rate_gbp_per_mwh": 23.49420472781368,
+  "generation_mwh": 800645.176,
+  "rate_gbp_per_mwh": 23.381640395969864,
   "rate_label": "payment per subsidised MWh"
  }
 }

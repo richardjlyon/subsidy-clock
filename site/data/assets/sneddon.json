@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 7564179.81,
+ "hero_gbp": 7520420.82,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -49,18 +49,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 640129.78,
+   "payment_gbp": 640129.77,
    "generation_mwh": 16798.509
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 230445.47,
-   "generation_mwh": 18635.39
+   "payment_gbp": 230445.31,
+   "generation_mwh": 18635.393
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -202961.39,
-   "generation_mwh": 10153.714
+   "payment_gbp": -246720.21,
+   "generation_mwh": 10902.521
   }
  ],
  "contracts": [
@@ -69,7 +69,7 @@
    "unit_name": "Sneddon Law Community Wind Farm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 7564179.81,
+   "cumulative_gbp": 7520420.82,
    "first_settlement": "2024-04-04",
    "latest_strike_gbp_mwh": 118.08
   }
@@ -80,11 +80,11 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-11-26"
+  "data_to": "2026-11-29"
  },
  "tiles": {
-  "generation_mwh": 200720.711,
-  "rate_gbp_per_mwh": 37.68509872406739,
+  "generation_mwh": 201469.521,
+  "rate_gbp_per_mwh": 37.327833920844036,
   "rate_label": "payment per subsidised MWh"
  }
 }
