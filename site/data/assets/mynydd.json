@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 9564727.24,
+ "hero_gbp": 9572352.86,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -89,7 +89,7 @@
   },
   {
    "q": "2023-Q1",
-   "payment_gbp": -576974.1700000002,
+   "payment_gbp": -576974.17,
    "generation_mwh": 32368.403000000006
   },
   {
@@ -124,7 +124,7 @@
   },
   {
    "q": "2024-Q4",
-   "payment_gbp": 909094.0500000003,
+   "payment_gbp": 909094.0500000002,
    "generation_mwh": 26784.77
   },
   {
@@ -144,8 +144,8 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 1698065.6000000006,
-   "generation_mwh": 35959.398
+   "payment_gbp": 1698135.2100000004,
+   "generation_mwh": 35960.778
   },
   {
    "q": "2026-Q1",
@@ -154,18 +154,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 892337.6599999999,
-   "generation_mwh": 27466.17999999999
+   "payment_gbp": 892337.2099999998,
+   "generation_mwh": 27466.15199999999
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 47799.31000000003,
-   "generation_mwh": 16605.826
+   "payment_gbp": 47793.48000000004,
+   "generation_mwh": 16606.019
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -855547.8200000002,
-   "generation_mwh": 20300.845
+   "payment_gbp": -847985.53,
+   "generation_mwh": 20240.417
   }
  ],
  "contracts": [
@@ -174,7 +174,7 @@
    "unit_name": "Mynydd Y Gwair Wind Farm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 9564727.24,
+   "cumulative_gbp": 9572352.86,
    "first_settlement": "2019-03-20",
    "latest_strike_gbp_mwh": 118.08
   }
@@ -185,11 +185,11 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-11-29"
+  "data_to": "2026-11-30"
  },
  "tiles": {
-  "generation_mwh": 756702.116,
-  "rate_gbp_per_mwh": 12.640016510803571,
+  "generation_mwh": 756643.2330000001,
+  "rate_gbp_per_mwh": 12.65107839800108,
   "rate_label": "payment per subsidised MWh"
  }
 }

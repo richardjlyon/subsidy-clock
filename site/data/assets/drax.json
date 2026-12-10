@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Biomass Conversion",
- "hero_gbp": 2053296782.12,
+ "hero_gbp": 2053771351.12,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -189,8 +189,8 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 75596417.64999998,
-   "generation_mwh": 1314949.0130000003
+   "payment_gbp": 75596417.68999997,
+   "generation_mwh": 1314949.0110000002
   },
   {
    "q": "2026-Q1",
@@ -199,18 +199,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 40793539.67000001,
-   "generation_mwh": 572862.52
+   "payment_gbp": 40793860.89000001,
+   "generation_mwh": 572867.023
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 49762272.25000001,
-   "generation_mwh": 698810.1519999998
+   "payment_gbp": 49761113.760000005,
+   "generation_mwh": 698793.8879999997
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": 26185761.869999994,
-   "generation_mwh": 818049.3799999999
+   "payment_gbp": 26661168.099999994,
+   "generation_mwh": 832901.1919999999
   }
  ],
  "contracts": [
@@ -219,7 +219,7 @@
    "unit_name": "Drax 3rd conversion unit (unit 1)",
    "technology": "Biomass Conversion",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 2053296782.12,
+   "cumulative_gbp": 2053771351.12,
    "first_settlement": "2016-12-21",
    "latest_strike_gbp_mwh": 146.51
   }
@@ -230,7 +230,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-11-29"
+  "data_to": "2026-11-30"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -1414,8 +1414,8 @@
   ]
  },
  "tiles": {
-  "generation_mwh": 38161743.539,
-  "rate_gbp_per_mwh": 53.805109298048734,
+  "generation_mwh": 38176583.588,
+  "rate_gbp_per_mwh": 53.79662500144616,
   "rate_label": "payment per subsidised MWh"
  }
 }
