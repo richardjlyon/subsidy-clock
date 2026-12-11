@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 3555371.86,
+ "hero_gbp": 3554425.88,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -139,8 +139,8 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 343605.4399999999,
-   "generation_mwh": 7139.050999999999
+   "payment_gbp": 343615.2599999999,
+   "generation_mwh": 7139.2559999999985
   },
   {
    "q": "2026-Q1",
@@ -149,18 +149,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 225250.27000000002,
-   "generation_mwh": 5972.2580000000025
+   "payment_gbp": 225251.22000000003,
+   "generation_mwh": 5972.2890000000025
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 73694.1,
-   "generation_mwh": 6726.2069999999985
+   "payment_gbp": 73693.78000000003,
+   "generation_mwh": 6726.214999999998
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -41707.63,
-   "generation_mwh": 3007.3849999999993
+   "payment_gbp": -42664.06,
+   "generation_mwh": 3026.594
   }
  ],
  "contracts": [
@@ -169,7 +169,7 @@
    "unit_name": "Achlachan Wind Farm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 3555371.86,
+   "cumulative_gbp": 3554425.88,
    "first_settlement": "2019-04-08",
    "latest_strike_gbp_mwh": 121.79
   }
@@ -180,11 +180,11 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-11-30"
+  "data_to": "2026-12-01"
  },
  "tiles": {
-  "generation_mwh": 211054.44100000002,
-  "rate_gbp_per_mwh": 16.845757157036083,
+  "generation_mwh": 211073.894,
+  "rate_gbp_per_mwh": 16.839722869754798,
   "rate_label": "payment per subsidised MWh"
  }
 }

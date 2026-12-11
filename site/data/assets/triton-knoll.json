@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Offshore Wind",
- "hero_gbp": 99019598.33000001,
+ "hero_gbp": 97738159.22999999,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -109,18 +109,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 10528356.589999996,
-   "generation_mwh": 583067.8890000007
+   "payment_gbp": 10528163.489999996,
+   "generation_mwh": 583056.9550000007
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": -2975527.2199999955,
-   "generation_mwh": 531663.6030000002
+   "payment_gbp": -2975518.119999995,
+   "generation_mwh": 531663.4680000002
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -25375435.269999996,
-   "generation_mwh": 560359.1159999995
+   "payment_gbp": -26656690.369999997,
+   "generation_mwh": 580789.6639999994
   }
  ],
  "contracts": [
@@ -129,7 +129,7 @@
    "unit_name": "Triton Knoll Offshore Wind Farm Phase 3",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 120228853.04,
+   "cumulative_gbp": 119580872.08,
    "first_settlement": "2023-03-31",
    "latest_strike_gbp_mwh": 108.2
   },
@@ -138,7 +138,7 @@
    "unit_name": "Triton Knoll Offshore Wind Farm Phase 2",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": -9495807.41,
+   "cumulative_gbp": -9790441.84,
    "first_settlement": "2021-07-06",
    "latest_strike_gbp_mwh": 108.2
   },
@@ -147,7 +147,7 @@
    "unit_name": "Triton Knoll Offshore Wind Farm Phase 1",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": -11713447.3,
+   "cumulative_gbp": -12052271.010000002,
    "first_settlement": "2021-05-17",
    "latest_strike_gbp_mwh": 108.2
   }
@@ -158,7 +158,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-11-30"
+  "data_to": "2026-12-01"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -232,8 +232,8 @@
   ]
  },
  "tiles": {
-  "generation_mwh": 12742063.035000002,
-  "rate_gbp_per_mwh": 7.771080558777035,
+  "generation_mwh": 12762482.514,
+  "rate_gbp_per_mwh": 7.658240402898466,
   "rate_label": "payment per subsidised MWh"
  }
 }

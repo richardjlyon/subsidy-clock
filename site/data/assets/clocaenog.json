@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 29706894.39,
+ "hero_gbp": 29662984.97,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -44,8 +44,8 @@
   },
   {
    "q": "2021-Q3",
-   "payment_gbp": -761779.2199999997,
-   "generation_mwh": 27796.160999999996
+   "payment_gbp": -761779.22,
+   "generation_mwh": 27796.161
   },
   {
    "q": "2021-Q4",
@@ -80,7 +80,7 @@
   {
    "q": "2023-Q2",
    "payment_gbp": 686377.7300000001,
-   "generation_mwh": 32150.34
+   "generation_mwh": 32150.340000000004
   },
   {
    "q": "2023-Q3",
@@ -114,8 +114,8 @@
   },
   {
    "q": "2025-Q1",
-   "payment_gbp": 1169105.66,
-   "generation_mwh": 59986.366
+   "payment_gbp": 1169105.6600000001,
+   "generation_mwh": 59986.365999999995
   },
   {
    "q": "2025-Q2",
@@ -129,8 +129,8 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 3876377.9,
-   "generation_mwh": 74892.902
+   "payment_gbp": 3876377.2399999998,
+   "generation_mwh": 74892.87999999999
   },
   {
    "q": "2026-Q1",
@@ -139,18 +139,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 2152477.1500000004,
-   "generation_mwh": 55463.42199999997
+   "payment_gbp": 2152481.3900000006,
+   "generation_mwh": 55463.53099999997
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 240825.9900000001,
-   "generation_mwh": 11651.57
+   "payment_gbp": 229324.19000000012,
+   "generation_mwh": 11941.722
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -48062.09000000001,
-   "generation_mwh": 24007.319
+   "payment_gbp": -80473.29000000001,
+   "generation_mwh": 24404.737
   }
  ],
  "contracts": [
@@ -159,7 +159,7 @@
    "unit_name": "Clocaenog Forest Wind Farm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 29706894.39,
+   "cumulative_gbp": 29662984.97,
    "first_settlement": "2019-10-31",
    "latest_strike_gbp_mwh": 121.79
   }
@@ -170,11 +170,11 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-11-30"
+  "data_to": "2026-12-01"
  },
  "tiles": {
-  "generation_mwh": 1574058.143,
-  "rate_gbp_per_mwh": 18.872806269647437,
+  "generation_mwh": 1574745.8,
+  "rate_gbp_per_mwh": 18.836681431377684,
   "rate_label": "payment per subsidised MWh"
  }
 }

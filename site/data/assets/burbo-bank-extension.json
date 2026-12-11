@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Offshore Wind",
- "hero_gbp": 912422808.13,
+ "hero_gbp": 912681143.16,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -189,18 +189,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 25686443.629999995,
-   "generation_mwh": 188010.9789999999
+   "payment_gbp": 25686455.419999994,
+   "generation_mwh": 188011.0959999999
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 19530191.460000005,
-   "generation_mwh": 175192.81600000002
+   "payment_gbp": 19530189.67,
+   "generation_mwh": 175192.78800000003
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": 10356626.290000007,
-   "generation_mwh": 153335.73099999997
+   "payment_gbp": 10614951.320000006,
+   "generation_mwh": 158778.75899999996
   }
  ],
  "contracts": [
@@ -209,7 +209,7 @@
    "unit_name": "Burbo Bank Extension Offshore Wind Farm",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 912422808.13,
+   "cumulative_gbp": 912681143.16,
    "first_settlement": "2017-04-11",
    "latest_strike_gbp_mwh": 220.95
   }
@@ -220,7 +220,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-11-30"
+  "data_to": "2026-12-01"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -318,8 +318,8 @@
   ]
  },
  "tiles": {
-  "generation_mwh": 8404502.297,
-  "rate_gbp_per_mwh": 108.56357412808259,
+  "generation_mwh": 8409945.414,
+  "rate_gbp_per_mwh": 108.52402699792361,
   "rate_label": "payment per subsidised MWh"
  }
 }

@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Offshore Wind",
- "hero_gbp": 1106762741.2,
+ "hero_gbp": 1106918546.15,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -129,7 +129,7 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 97353711.55999993,
+   "payment_gbp": 97353711.60999992,
    "generation_mwh": 951174.8089999997
   },
   {
@@ -139,18 +139,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 54884520.14,
-   "generation_mwh": 609746.3150000006
+   "payment_gbp": 54925952.62,
+   "generation_mwh": 610231.6860000006
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 31238925.93999999,
-   "generation_mwh": 505041.8220000001
+   "payment_gbp": 31238924.41999999,
+   "generation_mwh": 505041.7650000001
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": 10042412.519999994,
-   "generation_mwh": 523203.4769999997
+   "payment_gbp": 10156786.459999997,
+   "generation_mwh": 537498.1989999998
   }
  ],
  "contracts": [
@@ -159,7 +159,7 @@
    "unit_name": "EA 1, Phase 2",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 437331911.06,
+   "cumulative_gbp": 437396580.36,
    "first_settlement": "2020-03-31",
    "latest_strike_gbp_mwh": 176.12
   },
@@ -168,7 +168,7 @@
    "unit_name": "EA 1, Phase 3",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 367654087.24,
+   "cumulative_gbp": 367709276.36,
    "first_settlement": "2020-05-30",
    "latest_strike_gbp_mwh": 176.12
   },
@@ -177,7 +177,7 @@
    "unit_name": "EA 1, Phase 1",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 301776742.9,
+   "cumulative_gbp": 301812689.43,
    "first_settlement": "2019-10-30",
    "latest_strike_gbp_mwh": 176.12
   }
@@ -188,7 +188,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-11-30"
+  "data_to": "2026-12-01"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -334,8 +334,8 @@
   ]
  },
  "tiles": {
-  "generation_mwh": 18350591.379000004,
-  "rate_gbp_per_mwh": 60.312102119311206,
+  "generation_mwh": 18365371.415,
+  "rate_gbp_per_mwh": 60.27204792852267,
   "rate_label": "payment per subsidised MWh"
  }
 }
