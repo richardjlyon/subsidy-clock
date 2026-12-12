@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 29662984.97,
+ "hero_gbp": 29602325.44,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -105,7 +105,7 @@
   {
    "q": "2024-Q3",
    "payment_gbp": 2853131.0400000005,
-   "generation_mwh": 50173.867000000006
+   "generation_mwh": 50173.868
   },
   {
    "q": "2024-Q4",
@@ -129,8 +129,8 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 3876377.2399999998,
-   "generation_mwh": 74892.87999999999
+   "payment_gbp": 3876372.5399999996,
+   "generation_mwh": 74892.76699999999
   },
   {
    "q": "2026-Q1",
@@ -139,18 +139,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 2152481.3900000006,
-   "generation_mwh": 55463.53099999997
+   "payment_gbp": 2152478.4500000007,
+   "generation_mwh": 55463.43699999997
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 229324.19000000012,
-   "generation_mwh": 11941.722
+   "payment_gbp": 222812.63000000012,
+   "generation_mwh": 12426.171999999999
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -80473.29000000001,
-   "generation_mwh": 24404.737
+   "payment_gbp": -134613.62,
+   "generation_mwh": 25504.684
   }
  ],
  "contracts": [
@@ -159,7 +159,7 @@
    "unit_name": "Clocaenog Forest Wind Farm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 29662984.97,
+   "cumulative_gbp": 29602325.44,
    "first_settlement": "2019-10-31",
    "latest_strike_gbp_mwh": 121.79
   }
@@ -170,11 +170,11 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-01"
+  "data_to": "2026-12-02"
  },
  "tiles": {
-  "generation_mwh": 1574745.8,
-  "rate_gbp_per_mwh": 18.836681431377684,
+  "generation_mwh": 1576329.991,
+  "rate_gbp_per_mwh": 18.7792693211532,
   "rate_label": "payment per subsidised MWh"
  }
 }

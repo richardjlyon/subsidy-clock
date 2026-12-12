@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Offshore Wind",
- "hero_gbp": 2666471215.73,
+ "hero_gbp": 2666762138.84,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -94,8 +94,8 @@
   },
   {
    "q": "2023-Q3",
-   "payment_gbp": 106650535.89999998,
-   "generation_mwh": 932998.7429999998
+   "payment_gbp": 106650535.89999999,
+   "generation_mwh": 932998.7429999999
   },
   {
    "q": "2023-Q4",
@@ -114,7 +114,7 @@
   },
   {
    "q": "2024-Q3",
-   "payment_gbp": 130333587.66999991,
+   "payment_gbp": 130333587.6799999,
    "generation_mwh": 999070.2239999998
   },
   {
@@ -130,7 +130,7 @@
   {
    "q": "2025-Q2",
    "payment_gbp": 125984362.49999988,
-   "generation_mwh": 943827.542
+   "generation_mwh": 943827.5419999999
   },
   {
    "q": "2025-Q3",
@@ -139,7 +139,7 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 222399736.4900001,
+   "payment_gbp": 222399736.5000001,
    "generation_mwh": 1735344.9240000008
   },
   {
@@ -149,18 +149,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 86794082.19,
-   "generation_mwh": 773554.1060000004
+   "payment_gbp": 86794297.7,
+   "generation_mwh": 773556.0080000004
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 89540285.77000001,
-   "generation_mwh": 954485.1920000004
+   "payment_gbp": 89539529.67000002,
+   "generation_mwh": 954472.4090000003
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": 46273324.70999997,
-   "generation_mwh": 964036.69
+   "payment_gbp": 46564788.38999998,
+   "generation_mwh": 977383.62
   }
  ],
  "contracts": [
@@ -169,7 +169,7 @@
    "unit_name": "Hornsea Offshore Wind Farm Phase 1",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 1106240756.84,
+   "cumulative_gbp": 1106340022.77,
    "first_settlement": "2019-05-02",
    "latest_strike_gbp_mwh": 206.06
   },
@@ -178,7 +178,7 @@
    "unit_name": "Hornsea Offshore Wind Farm Phase 2",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 886194979.37,
+   "cumulative_gbp": 886290458.06,
    "first_settlement": "2020-03-31",
    "latest_strike_gbp_mwh": 206.06
   },
@@ -187,7 +187,7 @@
    "unit_name": "Hornsea Offshore Wind Farm Phase 3",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 674035479.52,
+   "cumulative_gbp": 674131658.01,
    "first_settlement": "2021-03-31",
    "latest_strike_gbp_mwh": 206.06
   }
@@ -198,7 +198,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-01"
+  "data_to": "2026-12-02"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -578,8 +578,8 @@
   ]
  },
  "tiles": {
-  "generation_mwh": 31724980.424000002,
-  "rate_gbp_per_mwh": 84.04957796956779,
+  "generation_mwh": 31738316.473000005,
+  "rate_gbp_per_mwh": 84.02342767955673,
   "rate_label": "payment per subsidised MWh"
  }
 }
