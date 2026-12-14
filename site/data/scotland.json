@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-13T20:23:57.605358+00:00",
+ "generated_at": "2026-12-14T23:21:05.679084+00:00",
  "window": {
   "from": "2015-11-06",
-  "to": "2026-12-12"
+  "to": "2026-12-13"
  },
- "gb_cost": 2534740850.54,
- "scotland_cost": 2368264376.78,
+ "gb_cost": 2535236796.04,
+ "scotland_cost": 2368759833.43,
  "scotland_share": 0.9343,
- "scotland_mwh": 50369589,
- "gb_mwh": 51965777,
- "scotland_last12_cost": 292143076.93,
- "gb_last12_cost": 298257349.59,
- "scotland_per_mwh": 47.02,
+ "scotland_mwh": 50413569,
+ "gb_mwh": 52010257,
+ "scotland_last12_cost": 288565136.36,
+ "gb_last12_cost": 294679897.86,
+ "scotland_per_mwh": 46.99,
  "unplaced_cost": 0.0,
  "n_farms_paid": 111,
  "farms": [
   {
    "farm": "Moray East",
-   "cost": 287509537.84,
-   "mwh": 7242567,
+   "cost": 287370860.74,
+   "mwh": 7254035,
    "units": [
     "T_MOWEO-1",
     "T_MOWEO-2",
@@ -27,8 +27,8 @@
   },
   {
    "farm": "Seagreen",
-   "cost": 165937769.03,
-   "mwh": 9928066,
+   "cost": 166103345.16,
+   "mwh": 9939468,
    "units": [
     "T_SGRWO-1",
     "T_SGRWO-2",
@@ -49,8 +49,8 @@
   },
   {
    "farm": "Moray West",
-   "cost": 97876752.69,
-   "mwh": 3161513,
+   "cost": 98045701.16,
+   "mwh": 3171211,
    "units": [
     "T_MOWWO-1",
     "T_MOWWO-2",
@@ -60,8 +60,8 @@
   },
   {
    "farm": "Stronelairg",
-   "cost": 92678872.12,
-   "mwh": 1158463,
+   "cost": 92698069.74,
+   "mwh": 1158702,
    "units": [
     "T_STLGW-1",
     "T_STLGW-2",
@@ -70,8 +70,8 @@
   },
   {
    "farm": "Beatrice",
-   "cost": 83724902.38,
-   "mwh": 1250901,
+   "cost": 83728263.02,
+   "mwh": 1250940,
    "units": [
     "T_BEATO-1",
     "T_BEATO-2",
@@ -89,16 +89,16 @@
   },
   {
    "farm": "Bhlaraidh",
-   "cost": 67511060.44,
-   "mwh": 919463,
+   "cost": 67518222.93,
+   "mwh": 919552,
    "units": [
     "T_BHLAW-1"
    ]
   },
   {
    "farm": "Griffin",
-   "cost": 65163338.21,
-   "mwh": 870857,
+   "cost": 65186688.1,
+   "mwh": 871136,
    "units": [
     "T_GRIFW-1",
     "T_GRIFW-2"
@@ -122,8 +122,8 @@
   },
   {
    "farm": "Dorenell",
-   "cost": 55390345.38,
-   "mwh": 1751819,
+   "cost": 55392746.55,
+   "mwh": 1753147,
    "units": [
     "T_DOREW-1",
     "T_DOREW-2"
@@ -147,8 +147,8 @@
   },
   {
    "farm": "Strathy North",
-   "cost": 46610759.89,
-   "mwh": 664018,
+   "cost": 46619669.42,
+   "mwh": 664133,
    "units": [
     "T_STRNW-1"
    ]
@@ -823,22 +823,22 @@
   },
   {
    "month": "2026-12",
-   "scotland": -5987749,
-   "rest": 82630
+   "scotland": -5492292,
+   "rest": 83119
   }
  ],
  "who_pays": {
   "scotland_consumption_twh": 21.6573,
   "gb_consumption_twh": 249.2477,
   "scotland_consumption_share": 0.0869,
-  "paid_in_scotland": 205780081.77,
-  "paid_elsewhere": 2162484295.01,
+  "paid_in_scotland": 205823132.33,
+  "paid_elsewhere": 2162936701.1,
   "source": "DESNZ, Subnational electricity consumption statistics, Electricity consumption by Region, 2005 to 2024",
   "source_url": "https://www.gov.uk/government/statistics/regional-and-local-authority-electricity-consumption-statistics"
  },
  "turnup_same_window": {
-  "cost": 6128487292.22,
-  "to": "2026-12-12",
+  "cost": 6135816398.89,
+  "to": "2026-12-13",
   "basis": "replacement_estimate (GB-wide)"
  },
  "zone_source": "reference/bmu_zone.csv (Elexon BM unit register: grid zone per unit)"
