@@ -1,35 +1,35 @@
 {
- "generated_at": "2026-12-14T23:21:05.679084+00:00",
+ "generated_at": "2026-12-16T01:37:54.406012+00:00",
  "freshness": {
   "cfd": {
-   "retrieved_at": "2026-12-14T23:11:57.619839+00:00",
+   "retrieved_at": "2026-12-16T01:28:13.628112+00:00",
    "source_date": null,
    "source_url": "https://dp.lowcarboncontracts.uk/dataset/actual-cfd-generation-and-avoided-ghg-emissions",
-   "row_count": 123662
+   "row_count": 123754
   },
   "constraints": {
-   "retrieved_at": "2026-12-14T23:12:23.833062+00:00",
-   "source_date": "2026-12-13",
+   "retrieved_at": "2026-12-16T01:28:44.559578+00:00",
+   "source_date": "2026-12-15",
    "source_url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/stack/all/bid",
-   "row_count": 64
+   "row_count": 36
   },
   "capacity_market": {
-   "retrieved_at": "2026-12-14T23:12:30.193314+00:00",
+   "retrieved_at": "2026-12-16T01:28:53.271798+00:00",
    "source_date": null,
    "source_url": "https://dp.lowcarboncontracts.uk/dataset/capacity-obligation-by-auction",
    "row_count": 834
   },
   "bsuos": {
-   "retrieved_at": "2026-12-14T23:12:50.850198+00:00",
+   "retrieved_at": "2026-12-16T01:29:25.512728+00:00",
    "source_date": "2026-2027",
    "source_url": "https://www.neso.energy/data-portal/current-balancing-services-use-of-system-bsuos-data",
-   "row_count": 250
+   "row_count": 251
   },
   "constraint_turnup": {
-   "retrieved_at": "2026-12-14T23:12:29.243208+00:00",
-   "source_date": "2026-12-13",
+   "retrieved_at": "2026-12-16T01:28:52.282413+00:00",
+   "source_date": "2026-12-15",
    "source_url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/stack/all/offer",
-   "row_count": 8
+   "row_count": 14
   }
  },
  "context": {
@@ -76,18 +76,18 @@
   "verified": true
  },
  "headline": {
-  "combined_real": 269321184195.25934,
-  "combined_real_running": 299211826795.4252,
-  "running_at": "2026-12-14T23:21:05.679084+00:00"
+  "combined_real": 269330911089.93405,
+  "combined_real_running": 299272523707.5061,
+  "running_at": "2026-12-16T01:37:54.406012+00:00"
  },
  "factoids": [
   {
    "slug": "nurses",
-   "figure": "277,000",
+   "figure": "276,000",
    "basis": "runrate",
    "figure_label": "NHS nurses",
    "frame": "a year of this subsidy pays",
-   "sentence": "A year of direct UK renewable subsidy pays the salaries of 277,000 NHS nurses, in today's money.",
+   "sentence": "A year of direct UK renewable subsidy pays the salaries of 276,000 NHS nurses, in today's money.",
    "label": "NHS nurses' annual salaries paid by one year of direct renewable subsidy, in today's money",
    "source_name": "NHS Employers, Agenda for Change pay scales 2026/27",
    "source_url": "https://www.nhsemployers.org/articles/pay-scales-202627"
@@ -171,11 +171,11 @@
   },
   {
    "slug": "teachers",
-   "figure": "212,000",
+   "figure": "211,000",
    "basis": "runrate",
    "figure_label": "schoolteachers",
    "frame": "a year of this subsidy pays",
-   "sentence": "A year of UK renewable subsidy pays the salaries of 212,000 experienced schoolteachers, in today's money.",
+   "sentence": "A year of UK renewable subsidy pays the salaries of 211,000 experienced schoolteachers, in today's money.",
    "label": "experienced schoolteachers' annual salaries paid by one year of UK renewable subsidy, in today's money",
    "source_name": "STPCD 2025, Upper Pay Range UPS3, England excluding London (2025-26)",
    "source_url": "https://www.gov.uk/government/publications/school-teachers-pay-and-conditions"

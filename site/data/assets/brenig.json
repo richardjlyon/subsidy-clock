@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 13732421.66,
+ "hero_gbp": 13701882.72,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -119,7 +119,7 @@
   },
   {
    "q": "2024-Q3",
-   "payment_gbp": 1243281.5299999993,
+   "payment_gbp": 1243281.5399999993,
    "generation_mwh": 23811.047
   },
   {
@@ -129,7 +129,7 @@
   },
   {
    "q": "2025-Q1",
-   "payment_gbp": 437140.4300000001,
+   "payment_gbp": 437140.43000000005,
    "generation_mwh": 25586.310999999998
   },
   {
@@ -144,8 +144,8 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 1437252.99,
-   "generation_mwh": 31099.655
+   "payment_gbp": 1437252.88,
+   "generation_mwh": 31099.647000000004
   },
   {
    "q": "2026-Q1",
@@ -154,18 +154,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 877100.12,
-   "generation_mwh": 27121.829999999994
+   "payment_gbp": 877100.63,
+   "generation_mwh": 27121.854999999996
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 70984.40999999999,
-   "generation_mwh": 17881.764000000006
+   "payment_gbp": 70976.02,
+   "generation_mwh": 17882.014000000006
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -434470.9799999999,
-   "generation_mwh": 15393.790000000003
+   "payment_gbp": -465001.94,
+   "generation_mwh": 15505.432000000003
   }
  ],
  "contracts": [
@@ -174,7 +174,7 @@
    "unit_name": "Brenig Wind Farm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 13732421.66,
+   "cumulative_gbp": 13701882.72,
    "first_settlement": "2019-03-29",
    "latest_strike_gbp_mwh": 116.96
   }
@@ -185,11 +185,11 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-02"
+  "data_to": "2026-12-03"
  },
  "tiles": {
-  "generation_mwh": 797322.455,
-  "rate_gbp_per_mwh": 17.22317184707911,
+  "generation_mwh": 797434.3640000001,
+  "rate_gbp_per_mwh": 17.18245831703335,
   "rate_label": "payment per subsidised MWh"
  }
 }

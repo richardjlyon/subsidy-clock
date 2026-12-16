@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Offshore Wind",
- "hero_gbp": 97076336.85,
+ "hero_gbp": 95630514.22,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -74,8 +74,8 @@
   },
   {
    "q": "2024-Q3",
-   "payment_gbp": 23546104.859999985,
-   "generation_mwh": 577647.139
+   "payment_gbp": 23546104.839999985,
+   "generation_mwh": 577647.138
   },
   {
    "q": "2024-Q4",
@@ -99,7 +99,7 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 37841114.65999998,
+   "payment_gbp": 37841114.64999998,
    "generation_mwh": 1051021.7210000008
   },
   {
@@ -109,18 +109,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 10528176.589999996,
-   "generation_mwh": 583057.6760000006
+   "payment_gbp": 10528169.939999996,
+   "generation_mwh": 583057.3980000006
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": -2974869.559999995,
-   "generation_mwh": 531646.5620000003
+   "payment_gbp": -2974781.2099999953,
+   "generation_mwh": 531644.3110000002
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -27319174.43,
-   "generation_mwh": 589372.4369999996
+   "payment_gbp": -28765078.729999997,
+   "generation_mwh": 594839.4639999996
   }
  ],
  "contracts": [
@@ -129,7 +129,7 @@
    "unit_name": "Triton Knoll Offshore Wind Farm Phase 3",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 119246422.07,
+   "cumulative_gbp": 118515007.28,
    "first_settlement": "2023-03-31",
    "latest_strike_gbp_mwh": 108.2
   },
@@ -138,7 +138,7 @@
    "unit_name": "Triton Knoll Offshore Wind Farm Phase 2",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": -9942691.66,
+   "cumulative_gbp": -10265854.69,
    "first_settlement": "2021-07-06",
    "latest_strike_gbp_mwh": 108.2
   },
@@ -147,7 +147,7 @@
    "unit_name": "Triton Knoll Offshore Wind Farm Phase 1",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": -12227393.56,
+   "cumulative_gbp": -12618638.370000001,
    "first_settlement": "2021-05-17",
    "latest_strike_gbp_mwh": 108.2
   }
@@ -158,7 +158,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-02"
+  "data_to": "2026-12-03"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -232,8 +232,8 @@
   ]
  },
  "tiles": {
-  "generation_mwh": 12771049.102,
-  "rate_gbp_per_mwh": 7.601281310146825,
+  "generation_mwh": 12776513.599,
+  "rate_gbp_per_mwh": 7.48486772068124,
   "rate_label": "payment per subsidised MWh"
  }
 }
