@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 13584558.78,
+ "hero_gbp": 13521611.63,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -120,7 +120,7 @@
   {
    "q": "2024-Q3",
    "payment_gbp": 801969.83,
-   "generation_mwh": 14784.367999999999
+   "generation_mwh": 14784.366999999998
   },
   {
    "q": "2024-Q4",
@@ -129,8 +129,8 @@
   },
   {
    "q": "2025-Q1",
-   "payment_gbp": 453460.79,
-   "generation_mwh": 24382.669
+   "payment_gbp": 453460.79000000004,
+   "generation_mwh": 24382.669000000005
   },
   {
    "q": "2025-Q2",
@@ -144,7 +144,7 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 917912.2899999998,
+   "payment_gbp": 917912.2999999998,
    "generation_mwh": 19348.616000000005
   },
   {
@@ -154,18 +154,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 569550.5499999997,
-   "generation_mwh": 15210.189999999997
+   "payment_gbp": 569551.8399999996,
+   "generation_mwh": 15210.197999999999
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 193054.08,
-   "generation_mwh": 15175.172
+   "payment_gbp": 193056.33,
+   "generation_mwh": 15175.011
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -264757.75,
-   "generation_mwh": 7573.424
+   "payment_gbp": -327708.44999999995,
+   "generation_mwh": 8116.569
   }
  ],
  "contracts": [
@@ -174,7 +174,7 @@
    "unit_name": "Bad A Cheo Wind Farm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 13584558.78,
+   "cumulative_gbp": 13521611.63,
    "first_settlement": "2019-03-31",
    "latest_strike_gbp_mwh": 120.46
   }
@@ -185,7 +185,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-03"
+  "data_to": "2026-12-07"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -211,8 +211,8 @@
   ]
  },
  "tiles": {
-  "generation_mwh": 499129.24,
-  "rate_gbp_per_mwh": 27.216515666363286,
+  "generation_mwh": 499672.23099999997,
+  "rate_gbp_per_mwh": 27.06096274939882,
   "rate_label": "payment per subsidised MWh"
  }
 }

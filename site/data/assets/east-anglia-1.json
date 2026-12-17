@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Offshore Wind",
- "hero_gbp": 1105738614.79,
+ "hero_gbp": 1105414400.57,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -50,7 +50,7 @@
   {
    "q": "2021-Q4",
    "payment_gbp": -39969490.010000005,
-   "generation_mwh": 883097.0829999999
+   "generation_mwh": 883097.083
   },
   {
    "q": "2022-Q1",
@@ -84,7 +84,7 @@
   },
   {
    "q": "2023-Q3",
-   "payment_gbp": 52274118.32,
+   "payment_gbp": 52274118.32000001,
    "generation_mwh": 579914.959
   },
   {
@@ -104,8 +104,8 @@
   },
   {
    "q": "2024-Q3",
-   "payment_gbp": 42085410.21999998,
-   "generation_mwh": 416229.45400000014
+   "payment_gbp": 42085410.26999997,
+   "generation_mwh": 416229.45500000013
   },
   {
    "q": "2024-Q4",
@@ -114,8 +114,8 @@
   },
   {
    "q": "2025-Q1",
-   "payment_gbp": 45953990.21000001,
-   "generation_mwh": 651254.897
+   "payment_gbp": 45953990.21,
+   "generation_mwh": 651254.8970000001
   },
   {
    "q": "2025-Q2",
@@ -129,8 +129,8 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 97353711.61999993,
-   "generation_mwh": 951174.8079999997
+   "payment_gbp": 97353711.51999994,
+   "generation_mwh": 951174.8119999997
   },
   {
    "q": "2026-Q1",
@@ -139,18 +139,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 54926001.26,
-   "generation_mwh": 610232.2810000005
+   "payment_gbp": 54926150.74999999,
+   "generation_mwh": 610234.0810000006
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 31238689.69999999,
-   "generation_mwh": 505035.58300000004
+   "payment_gbp": 31238651.189999994,
+   "generation_mwh": 505035.22500000003
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": 8977041.179999994,
-   "generation_mwh": 556958.498
+   "payment_gbp": 8652716.029999992,
+   "generation_mwh": 559544.436
   }
  ],
  "contracts": [
@@ -159,7 +159,7 @@
    "unit_name": "EA 1, Phase 2",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 436914562.09,
+   "cumulative_gbp": 436778872.33,
    "first_settlement": "2020-03-31",
    "latest_strike_gbp_mwh": 176.12
   },
@@ -168,7 +168,7 @@
    "unit_name": "EA 1, Phase 3",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 367280630.65,
+   "cumulative_gbp": 367164797.64,
    "first_settlement": "2020-05-30",
    "latest_strike_gbp_mwh": 176.12
   },
@@ -177,7 +177,7 @@
    "unit_name": "EA 1, Phase 1",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 301543422.05,
+   "cumulative_gbp": 301470730.6,
    "first_settlement": "2019-10-30",
    "latest_strike_gbp_mwh": 176.12
   }
@@ -188,7 +188,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-03"
+  "data_to": "2026-12-07"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -334,8 +334,8 @@
   ]
  },
  "tiles": {
-  "generation_mwh": 18384826.127,
-  "rate_gbp_per_mwh": 60.14408878015493,
+  "generation_mwh": 18387413.512,
+  "rate_gbp_per_mwh": 60.11799320489443,
   "rate_label": "payment per subsidised MWh"
  }
 }

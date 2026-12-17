@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 7920740.63,
+ "hero_gbp": 7920742.05,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -49,8 +49,8 @@
   },
   {
    "q": "2021-Q2",
-   "payment_gbp": 293962.42000000004,
-   "generation_mwh": 10345.603
+   "payment_gbp": 293962.4200000001,
+   "generation_mwh": 10345.603000000001
   },
   {
    "q": "2021-Q3",
@@ -85,7 +85,7 @@
   {
    "q": "2023-Q1",
    "payment_gbp": -490353.0000000001,
-   "generation_mwh": 18275.134
+   "generation_mwh": 18275.134000000002
   },
   {
    "q": "2023-Q2",
@@ -114,7 +114,7 @@
   },
   {
    "q": "2024-Q3",
-   "payment_gbp": 758517.7099999994,
+   "payment_gbp": 758517.6999999994,
    "generation_mwh": 13641.813999999997
   },
   {
@@ -125,7 +125,7 @@
   {
    "q": "2025-Q1",
    "payment_gbp": 450903.07000000007,
-   "generation_mwh": 21079.677999999993
+   "generation_mwh": 21079.678000000004
   },
   {
    "q": "2025-Q2",
@@ -149,18 +149,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 416215.11999999994,
-   "generation_mwh": 12014.211999999994
+   "payment_gbp": 416215.48999999993,
+   "generation_mwh": 12014.199999999995
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 122015.39000000001,
-   "generation_mwh": 13021.855999999996
+   "payment_gbp": 122014.31,
+   "generation_mwh": 13021.893999999997
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": 9003.080000000002,
-   "generation_mwh": 2600.2470000000003
+   "payment_gbp": 9005.220000000001,
+   "generation_mwh": 2600.259
   }
  ],
  "contracts": [
@@ -169,7 +169,7 @@
    "unit_name": "Coire Na Cloiche Windfarm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 7920740.63,
+   "cumulative_gbp": 7920742.05,
    "first_settlement": "2019-06-25",
    "latest_strike_gbp_mwh": 121.79
   }
@@ -180,15 +180,15 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-03"
+  "data_to": "2026-12-07"
  },
  "outages": {
   "coverage_from": "2016-01-01",
   "windows": []
  },
  "tiles": {
-  "generation_mwh": 486871.27199999994,
-  "rate_gbp_per_mwh": 16.268654746176935,
+  "generation_mwh": 486871.30999999994,
+  "rate_gbp_per_mwh": 16.268656393000445,
   "rate_label": "payment per subsidised MWh"
  }
 }

@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 9410438.14,
+ "hero_gbp": 9326312.13,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -89,7 +89,7 @@
   },
   {
    "q": "2023-Q1",
-   "payment_gbp": -576974.17,
+   "payment_gbp": -576974.1700000002,
    "generation_mwh": 32368.403000000006
   },
   {
@@ -120,7 +120,7 @@
   {
    "q": "2024-Q3",
    "payment_gbp": 1176976.0200000005,
-   "generation_mwh": 23501.285000000003
+   "generation_mwh": 23501.284
   },
   {
    "q": "2024-Q4",
@@ -129,8 +129,8 @@
   },
   {
    "q": "2025-Q1",
-   "payment_gbp": 371208.77999999997,
-   "generation_mwh": 25694.706
+   "payment_gbp": 371208.7799999999,
+   "generation_mwh": 25694.706000000002
   },
   {
    "q": "2025-Q2",
@@ -144,8 +144,8 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 1698153.4500000004,
-   "generation_mwh": 35961.126
+   "payment_gbp": 1698298.0200000005,
+   "generation_mwh": 35963.034
   },
   {
    "q": "2026-Q1",
@@ -154,18 +154,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 892348.7299999999,
-   "generation_mwh": 27466.574999999993
+   "payment_gbp": 892346.0399999999,
+   "generation_mwh": 27466.54599999999
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 47768.000000000044,
-   "generation_mwh": 16606.842
+   "payment_gbp": 47764.41000000005,
+   "generation_mwh": 16607.032
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -1009904.5300000003,
-   "generation_mwh": 21843.541
+   "payment_gbp": -1094168.8300000003,
+   "generation_mwh": 22545.028000000002
   }
  ],
  "contracts": [
@@ -174,7 +174,7 @@
    "unit_name": "Mynydd Y Gwair Wind Farm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 9410438.14,
+   "cumulative_gbp": 9326312.13,
    "first_settlement": "2019-03-20",
    "latest_strike_gbp_mwh": 118.08
   }
@@ -185,11 +185,11 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-03"
+  "data_to": "2026-12-07"
  },
  "tiles": {
-  "generation_mwh": 758247.951,
-  "rate_gbp_per_mwh": 12.410766329917852,
+  "generation_mwh": 758951.506,
+  "rate_gbp_per_mwh": 12.288416395869172,
   "rate_label": "payment per subsidised MWh"
  }
 }

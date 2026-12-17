@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-16T16:14:41.112699+00:00",
+ "generated_at": "2026-12-17T12:01:44.990665+00:00",
  "window": {
   "from": "2015-11-06",
-  "to": "2026-12-15"
+  "to": "2026-12-16"
  },
- "gb_cost": 2533947534.21,
- "scotland_cost": 2367470571.6,
+ "gb_cost": 2533065378.45,
+ "scotland_cost": 2366588415.84,
  "scotland_share": 0.9343,
- "scotland_mwh": 50546464,
- "gb_mwh": 52143152,
- "scotland_last12_cost": 282708274.62,
- "gb_last12_cost": 288823036.12,
- "scotland_per_mwh": 46.84,
+ "scotland_mwh": 50582102,
+ "gb_mwh": 52178789,
+ "scotland_last12_cost": 281790248.67,
+ "gb_last12_cost": 287905010.17,
+ "scotland_per_mwh": 46.79,
  "unplaced_cost": 0.0,
  "n_farms_paid": 111,
  "farms": [
   {
    "farm": "Moray East",
-   "cost": 286252528.37,
-   "mwh": 7285633,
+   "cost": 285830014.82,
+   "mwh": 7299739,
    "units": [
     "T_MOWEO-1",
     "T_MOWEO-2",
@@ -27,8 +27,8 @@
   },
   {
    "farm": "Seagreen",
-   "cost": 166657580.32,
-   "mwh": 9980762,
+   "cost": 166715525.22,
+   "mwh": 9985564,
    "units": [
     "T_SGRWO-1",
     "T_SGRWO-2",
@@ -49,8 +49,8 @@
   },
   {
    "farm": "Moray West",
-   "cost": 96836978.06,
-   "mwh": 3200447,
+   "cost": 96345427.77,
+   "mwh": 3215434,
    "units": [
     "T_MOWWO-1",
     "T_MOWWO-2",
@@ -122,8 +122,8 @@
   },
   {
    "farm": "Dorenell",
-   "cost": 55299115.1,
-   "mwh": 1758351,
+   "cost": 55272765.3,
+   "mwh": 1760073,
    "units": [
     "T_DOREW-1",
     "T_DOREW-2"
@@ -154,7 +154,7 @@
    ]
   }
  ],
- "top_farms_share": 0.5883,
+ "top_farms_share": 0.5882,
  "monthly": [
   {
    "month": "2015-11",
@@ -823,7 +823,7 @@
   },
   {
    "month": "2026-12",
-   "scotland": -6781554,
+   "scotland": -7663710,
    "rest": 83119
   }
  ],
@@ -831,14 +831,14 @@
   "scotland_consumption_twh": 21.6573,
   "gb_consumption_twh": 249.2477,
   "scotland_consumption_share": 0.0869,
-  "paid_in_scotland": 205711107.51,
-  "paid_elsewhere": 2161759464.09,
+  "paid_in_scotland": 205634456.4,
+  "paid_elsewhere": 2160953959.44,
   "source": "DESNZ, Subnational electricity consumption statistics, Electricity consumption by Region, 2005 to 2024",
   "source_url": "https://www.gov.uk/government/statistics/regional-and-local-authority-electricity-consumption-statistics"
  },
  "turnup_same_window": {
-  "cost": 6161164156.41,
-  "to": "2026-12-15",
+  "cost": 6168357427.94,
+  "to": "2026-12-16",
   "basis": "replacement_estimate (GB-wide)"
  },
  "zone_source": "reference/bmu_zone.csv (Elexon BM unit register: grid zone per unit)"
