@@ -227,6 +227,12 @@
     // includes in BOTH states: naming just the four direct schemes while the
     // figure above is the combined total describes a £100bn-smaller number.
     // FT skin: the descriptive paragraph moved to the FAQ page (Richard, 2 Nov 2026)
+    var ftSubtitle = document.getElementById('ft-subtitle');
+    if (ftSubtitle) {
+      ftSubtitle.textContent = (state.combined && hasCombinedReal())
+        ? 'A live, sourced tally of direct subsidies, carbon charges, and estimated grid and balancing costs \u2014 measured, modelled and estimated.'
+        : 'A live, sourced tally of direct payments to renewable electricity generators \u2014 traced to the official registers.';
+    }
     var ftLead = document.getElementById('ft-lead');
     if (ftLead) { ftLead.innerHTML = ''; ftLead.hidden = true; }
   }

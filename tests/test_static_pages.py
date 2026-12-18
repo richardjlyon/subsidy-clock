@@ -80,3 +80,14 @@ def test_the_site_is_pinned_to_model_1_7_1_with_a_changelog_entry_for_the_ro_sta
     assert yaml.safe_load((root / "reference" / "results_pin.yaml").read_text())["version"] == "1.7.1"
     entries = [json.loads(line) for line in (root / "changelog.jsonl").read_text().splitlines() if line.strip()]
     assert any(e["date"] == "2026-12-07" and e["figure"] == "ro-recipients" for e in entries)
+
+
+def test_ft_subtitle_matches_combined_default_and_toggles_with_scope():
+    html = (SITE / "index.html").read_text(encoding="utf-8")
+    js = (SITE / "app.js").read_text(encoding="utf-8")
+    assert 'id="ft-subtitle"' in html
+    assert "direct subsidies, carbon charges, and estimated grid and balancing costs" in html
+    assert "traced to the official registers" not in html
+    assert "getElementById('ft-subtitle')" in js
+    assert "measured, modelled and estimated." in js
+    assert "traced to the official registers." in js
