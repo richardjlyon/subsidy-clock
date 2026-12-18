@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 7920742.05,
+ "hero_gbp": 7920738.71,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -49,8 +49,8 @@
   },
   {
    "q": "2021-Q2",
-   "payment_gbp": 293962.4200000001,
-   "generation_mwh": 10345.603000000001
+   "payment_gbp": 293962.42000000004,
+   "generation_mwh": 10345.603
   },
   {
    "q": "2021-Q3",
@@ -85,7 +85,7 @@
   {
    "q": "2023-Q1",
    "payment_gbp": -490353.0000000001,
-   "generation_mwh": 18275.134000000002
+   "generation_mwh": 18275.134
   },
   {
    "q": "2023-Q2",
@@ -124,8 +124,8 @@
   },
   {
    "q": "2025-Q1",
-   "payment_gbp": 450903.07000000007,
-   "generation_mwh": 21079.678000000004
+   "payment_gbp": 450903.0699999999,
+   "generation_mwh": 21079.678
   },
   {
    "q": "2025-Q2",
@@ -149,13 +149,13 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 416215.48999999993,
-   "generation_mwh": 12014.199999999995
+   "payment_gbp": 416212.02999999997,
+   "generation_mwh": 12014.086999999994
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 122014.31,
-   "generation_mwh": 13021.893999999997
+   "payment_gbp": 122014.43,
+   "generation_mwh": 13021.861999999997
   },
   {
    "q": "2026-Q4",
@@ -169,7 +169,7 @@
    "unit_name": "Coire Na Cloiche Windfarm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 7920742.05,
+   "cumulative_gbp": 7920738.71,
    "first_settlement": "2019-06-25",
    "latest_strike_gbp_mwh": 121.79
   }
@@ -180,15 +180,15 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-07"
+  "data_to": "2026-12-08"
  },
  "outages": {
   "coverage_from": "2016-01-01",
   "windows": []
  },
  "tiles": {
-  "generation_mwh": 486871.30999999994,
-  "rate_gbp_per_mwh": 16.268656393000445,
+  "generation_mwh": 486871.165,
+  "rate_gbp_per_mwh": 16.26865437800162,
   "rate_label": "payment per subsidised MWh"
  }
 }

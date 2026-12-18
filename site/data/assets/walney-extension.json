@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Offshore Wind",
- "hero_gbp": 2359873834.34,
+ "hero_gbp": 2360018349.34,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -169,7 +169,7 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 109885970.64,
+   "payment_gbp": 109885970.58,
    "generation_mwh": 767045.9569999999
   },
   {
@@ -179,18 +179,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 76791107.50000006,
-   "generation_mwh": 598444.914
+   "payment_gbp": 76790268.23000005,
+   "generation_mwh": 598437.2660000001
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 56432428.47,
-   "generation_mwh": 537727.5129999998
+   "payment_gbp": 56432854.86,
+   "generation_mwh": 537732.5449999998
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": 28064847.490000002,
-   "generation_mwh": 477688.84900000034
+   "payment_gbp": 28209775.43,
+   "generation_mwh": 486232.33900000027
   }
  ],
  "contracts": [
@@ -199,7 +199,7 @@
    "unit_name": "Walney Extension Offshore Wind Farm Phase 1",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 1185035443.39,
+   "cumulative_gbp": 1185103812.79,
    "first_settlement": "2017-12-19",
    "latest_strike_gbp_mwh": 220.95
   },
@@ -208,7 +208,7 @@
    "unit_name": "Walney Extension Offshore Wind Farm Phase 2",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 1174838390.95,
+   "cumulative_gbp": 1174914536.55,
    "first_settlement": "2018-04-13",
    "latest_strike_gbp_mwh": 220.95
   }
@@ -219,7 +219,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-07"
+  "data_to": "2026-12-08"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -437,8 +437,8 @@
   ]
  },
  "tiles": {
-  "generation_mwh": 22415558.825,
-  "rate_gbp_per_mwh": 105.27838510579717,
+  "generation_mwh": 22424099.699,
+  "rate_gbp_per_mwh": 105.2447313835857,
   "rate_label": "payment per subsidised MWh"
  }
 }

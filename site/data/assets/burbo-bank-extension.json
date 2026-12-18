@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Offshore Wind",
- "hero_gbp": 912527574.18,
+ "hero_gbp": 912577067.0,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -54,7 +54,7 @@
   },
   {
    "q": "2019-Q3",
-   "payment_gbp": 28625444.839999996,
+   "payment_gbp": 28625444.84,
    "generation_mwh": 213374.729
   },
   {
@@ -104,7 +104,7 @@
   },
   {
    "q": "2022-Q1",
-   "payment_gbp": -2281148.12,
+   "payment_gbp": -2281148.1199999996,
    "generation_mwh": 265434.202
   },
   {
@@ -179,7 +179,7 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 38022328.43000002,
+   "payment_gbp": 38022328.39000002,
    "generation_mwh": 256447.448
   },
   {
@@ -189,18 +189,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 25686560.019999992,
-   "generation_mwh": 188011.7789999999
+   "payment_gbp": 25686493.339999992,
+   "generation_mwh": 188011.1709999999
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 19529589.08,
-   "generation_mwh": 175184.95200000005
+   "payment_gbp": 19529628.11,
+   "generation_mwh": 175185.34800000006
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": 10461878.260000007,
-   "generation_mwh": 163628.32199999996
+   "payment_gbp": 10511398.770000007,
+   "generation_mwh": 166589.56299999997
   }
  ],
  "contracts": [
@@ -209,7 +209,7 @@
    "unit_name": "Burbo Bank Extension Offshore Wind Farm",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 912527574.18,
+   "cumulative_gbp": 912577067.0,
    "first_settlement": "2017-04-11",
    "latest_strike_gbp_mwh": 220.95
   }
@@ -220,7 +220,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-07"
+  "data_to": "2026-12-08"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -318,8 +318,8 @@
   ]
  },
  "tiles": {
-  "generation_mwh": 8414787.826,
-  "rate_gbp_per_mwh": 108.44332537541511,
+  "generation_mwh": 8417748.855,
+  "rate_gbp_per_mwh": 108.411058908932,
   "rate_label": "payment per subsidised MWh"
  }
 }

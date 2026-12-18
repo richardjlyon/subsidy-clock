@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Dedicated Biomass",
- "hero_gbp": 337526948.22,
+ "hero_gbp": 337509835.46,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -64,18 +64,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 16784022.0,
+   "payment_gbp": 16784022.059999995,
    "generation_mwh": 155192.07400000002
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 47643894.30999999,
-   "generation_mwh": 440535.33
+   "payment_gbp": 47644154.55999999,
+   "generation_mwh": 440537.73699999996
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": 23419312.12,
-   "generation_mwh": 339656.449
+   "payment_gbp": 23401939.05,
+   "generation_mwh": 339404.48199999996
   }
  ],
  "contracts": [
@@ -84,7 +84,7 @@
    "unit_name": "Teesside Renewable Energy Project",
    "technology": "Dedicated Biomass",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 337526948.22,
+   "cumulative_gbp": 337509835.46,
    "first_settlement": "2023-09-30",
    "latest_strike_gbp_mwh": 183.45
   }
@@ -95,7 +95,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-07"
+  "data_to": "2026-12-08"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -859,8 +859,8 @@
   ]
  },
  "tiles": {
-  "generation_mwh": 3842293.8260000004,
-  "rate_gbp_per_mwh": 87.84516840852348,
+  "generation_mwh": 3842044.2660000003,
+  "rate_gbp_per_mwh": 87.84642031503338,
   "rate_label": "payment per subsidised MWh"
  }
 }
