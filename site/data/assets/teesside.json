@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Dedicated Biomass",
- "hero_gbp": 337526948.22,
+ "hero_gbp": 330822915.05,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -14,48 +14,48 @@
   },
   {
    "q": "2023-Q4",
-   "payment_gbp": 4201719.840000001,
-   "generation_mwh": 113071.04100000001
+   "payment_gbp": 4201719.84,
+   "generation_mwh": 113071.041
   },
   {
    "q": "2024-Q1",
-   "payment_gbp": 8287454.649999999,
-   "generation_mwh": 223020.8870000001
+   "payment_gbp": 8287454.6499999985,
+   "generation_mwh": 223020.887
   },
   {
    "q": "2024-Q2",
-   "payment_gbp": 21206157.049999993,
+   "payment_gbp": 21206157.049999997,
    "generation_mwh": 229156.653
   },
   {
    "q": "2024-Q3",
-   "payment_gbp": 34385679.56,
-   "generation_mwh": 371576.4209999999
+   "payment_gbp": 34385679.42,
+   "generation_mwh": 371576.417
   },
   {
    "q": "2024-Q4",
-   "payment_gbp": 23406316.95000001,
-   "generation_mwh": 268914.50999999995
+   "payment_gbp": 23406316.950000003,
+   "generation_mwh": 268914.51
   },
   {
    "q": "2025-Q1",
    "payment_gbp": 20129235.170000006,
-   "generation_mwh": 231264.18100000004
+   "generation_mwh": 231264.181
   },
   {
    "q": "2025-Q2",
-   "payment_gbp": 39168625.089999996,
+   "payment_gbp": 39168625.09,
    "generation_mwh": 413913.39900000003
   },
   {
    "q": "2025-Q3",
-   "payment_gbp": 42257618.38999999,
+   "payment_gbp": 42257618.39,
    "generation_mwh": 446556.245
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 17409046.909999996,
-   "generation_mwh": 186432.29
+   "payment_gbp": 17409055.28,
+   "generation_mwh": 186432.37699999998
   },
   {
    "q": "2026-Q1",
@@ -64,18 +64,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 16784022.0,
-   "generation_mwh": 155192.07400000002
+   "payment_gbp": 16790333.53,
+   "generation_mwh": 155250.44199999998
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 47643894.30999999,
-   "generation_mwh": 440535.33
+   "payment_gbp": 47635712.39,
+   "generation_mwh": 440459.6450000001
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": 23419312.12,
-   "generation_mwh": 339656.449
+   "payment_gbp": 16717141.110000005,
+   "generation_mwh": 242453.09699999995
   }
  ],
  "contracts": [
@@ -84,7 +84,7 @@
    "unit_name": "Teesside Renewable Energy Project",
    "technology": "Dedicated Biomass",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 337526948.22,
+   "cumulative_gbp": 330822915.05,
    "first_settlement": "2023-09-30",
    "latest_strike_gbp_mwh": 183.45
   }
@@ -95,7 +95,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-07"
+  "data_to": "2026-11-11"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -843,24 +843,12 @@
     "end": "2026-10-01",
     "type": "Planned",
     "mw_lost": 285.0
-   },
-   {
-    "start": "2026-11-26",
-    "end": "2026-12-02",
-    "type": "Planned",
-    "mw_lost": 285.0
-   },
-   {
-    "start": "2026-12-07",
-    "end": "2026-12-11",
-    "type": "Unplanned",
-    "mw_lost": 285.0
    }
   ]
  },
  "tiles": {
-  "generation_mwh": 3842293.8260000004,
-  "rate_gbp_per_mwh": 87.84516840852348,
+  "generation_mwh": 3745073.2399999998,
+  "rate_gbp_per_mwh": 88.33549942804324,
   "rate_label": "payment per subsidised MWh"
  }
 }

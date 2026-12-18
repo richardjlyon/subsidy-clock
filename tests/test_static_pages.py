@@ -73,11 +73,11 @@ def test_named_ro_stations_say_ofgems_register_from_april_2016_and_turver_before
         assert "from David Turver’s ROC reconstruction" not in html, name
 
 
-def test_the_site_is_pinned_to_model_1_7_1_with_a_changelog_entry_for_the_ro_stations():
+def test_the_site_is_pinned_to_model_1_9_0_with_a_changelog_entry_for_the_ro_stations():
     import json
     import yaml
     root = SITE.parent
-    assert yaml.safe_load((root / "reference" / "results_pin.yaml").read_text())["version"] == "1.7.1"
+    assert yaml.safe_load((root / "reference" / "results_pin.yaml").read_text())["version"] == "1.9.0"
     entries = [json.loads(line) for line in (root / "changelog.jsonl").read_text().splitlines() if line.strip()]
     assert any(e["date"] == "2026-12-07" and e["figure"] == "ro-recipients" for e in entries)
 

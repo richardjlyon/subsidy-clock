@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Biomass Conversion",
- "hero_gbp": 1014476754.38,
+ "hero_gbp": 1007076945.98,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -19,8 +19,8 @@
   },
   {
    "q": "2018-Q4",
-   "payment_gbp": 34256510.6,
-   "generation_mwh": 631223.7130000002
+   "payment_gbp": 34256510.599999994,
+   "generation_mwh": 631223.713
   },
   {
    "q": "2019-Q1",
@@ -29,8 +29,8 @@
   },
   {
    "q": "2019-Q2",
-   "payment_gbp": 40417153.85000001,
-   "generation_mwh": 617055.7940000001
+   "payment_gbp": 40417153.849999994,
+   "generation_mwh": 617055.7939999999
   },
   {
    "q": "2019-Q3",
@@ -40,7 +40,7 @@
   {
    "q": "2019-Q4",
    "payment_gbp": 42565187.86,
-   "generation_mwh": 672329.624
+   "generation_mwh": 672329.6239999998
   },
   {
    "q": "2020-Q1",
@@ -49,13 +49,13 @@
   },
   {
    "q": "2020-Q2",
-   "payment_gbp": 57917359.52,
-   "generation_mwh": 699316.0989999998
+   "payment_gbp": 57917359.519999996,
+   "generation_mwh": 699316.0990000002
   },
   {
    "q": "2020-Q3",
    "payment_gbp": 58182751.38000001,
-   "generation_mwh": 702520.5250000001
+   "generation_mwh": 702520.525
   },
   {
    "q": "2020-Q4",
@@ -69,8 +69,8 @@
   },
   {
    "q": "2021-Q2",
-   "payment_gbp": 55850282.460000046,
-   "generation_mwh": 736034.303
+   "payment_gbp": 55850282.46000002,
+   "generation_mwh": 736034.3030000001
   },
   {
    "q": "2021-Q3",
@@ -124,7 +124,7 @@
   },
   {
    "q": "2024-Q1",
-   "payment_gbp": 4946719.709999999,
+   "payment_gbp": 4946719.710000001,
    "generation_mwh": 481666.937
   },
   {
@@ -134,18 +134,18 @@
   },
   {
    "q": "2024-Q3",
-   "payment_gbp": 27271737.600000005,
-   "generation_mwh": 422817.6309999999
+   "payment_gbp": 27271737.57999999,
+   "generation_mwh": 422817.6299999999
   },
   {
    "q": "2024-Q4",
-   "payment_gbp": 29966853.03,
-   "generation_mwh": 507912.747
+   "payment_gbp": 29966853.03000001,
+   "generation_mwh": 507912.7470000001
   },
   {
    "q": "2025-Q1",
    "payment_gbp": 41580574.58,
-   "generation_mwh": 704755.4849999998
+   "generation_mwh": 704755.485
   },
   {
    "q": "2025-Q2",
@@ -159,8 +159,8 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 45200476.92000002,
-   "generation_mwh": 700565.3670000001
+   "payment_gbp": 45200271.82000002,
+   "generation_mwh": 700562.1909999999
   },
   {
    "q": "2026-Q1",
@@ -169,18 +169,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 56158149.73999998,
-   "generation_mwh": 716120.2839999998
+   "payment_gbp": 56400503.87,
+   "generation_mwh": 719210.7439999998
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 57033686.67000003,
-   "generation_mwh": 727284.9550000002
+   "payment_gbp": 57050514.12000002,
+   "generation_mwh": 727499.5140000003
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": 19570108.99999999,
-   "generation_mwh": 498982.8960000001
+   "payment_gbp": 11911324.139999999,
+   "generation_mwh": 303705.3819999999
   }
  ],
  "contracts": [
@@ -189,7 +189,7 @@
    "unit_name": "Lynemouth Power Station",
    "technology": "Biomass Conversion",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 1014476754.38,
+   "cumulative_gbp": 1007076945.98,
    "first_settlement": "2018-06-23",
    "latest_strike_gbp_mwh": 153.72
   }
@@ -200,7 +200,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-07"
+  "data_to": "2026-11-11"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -5376,54 +5376,12 @@
     "end": "2026-11-13",
     "type": "Unplanned",
     "mw_lost": 133.0
-   },
-   {
-    "start": "2026-11-26",
-    "end": "2026-12-01",
-    "type": "Unplanned",
-    "mw_lost": 133.0
-   },
-   {
-    "start": "2026-12-01",
-    "end": "2026-12-04",
-    "type": "Unplanned",
-    "mw_lost": 133.0
-   },
-   {
-    "start": "2026-12-05",
-    "end": "2026-12-08",
-    "type": "Unplanned",
-    "mw_lost": 39.0
-   },
-   {
-    "start": "2026-12-10",
-    "end": "2026-12-16",
-    "type": "Unplanned",
-    "mw_lost": 133.0
-   },
-   {
-    "start": "2026-12-10",
-    "end": "2026-12-13",
-    "type": "Planned",
-    "mw_lost": 133.0
-   },
-   {
-    "start": "2026-12-10",
-    "end": "2026-12-14",
-    "type": "Unplanned",
-    "mw_lost": 133.0
-   },
-   {
-    "start": "2026-12-16",
-    "end": "2026-12-18",
-    "type": "Unplanned",
-    "mw_lost": 133.0
    }
   ]
  },
  "tiles": {
-  "generation_mwh": 17542428.931,
-  "rate_gbp_per_mwh": 57.82989108123296,
+  "generation_mwh": 17350453.259000003,
+  "rate_gbp_per_mwh": 58.0432644004623,
   "rate_label": "payment per subsidised MWh"
  }
 }

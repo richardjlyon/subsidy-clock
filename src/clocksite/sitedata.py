@@ -498,7 +498,7 @@ SCHEME_FIELDS = {
     "cfd_renewable": (_CFD + ("station_detail",), ()),
     "cfd_low_carbon": (_CFD, ()),
     "constraints": (("by_recipient", "curtailed_mwh", "history_source_url",
-                     "held_from", "held_to"), ()),
+                     "held_from", "held_to"), ("gross_annual", "so_share_by_year")),
     "capacity_market": (("source", "source_url", "raw_annual", "netzero_share", "range",
                          "share_provenance", "carry_forward_from"), ()),
     # named recipients only when the station list is loaded
@@ -513,7 +513,7 @@ SCHEME_FIELDS = {
     "tnuos": (_REF + ("raw_annual", "road_annual", "road_source"), ()),
     "bsuos": (_REF + ("raw_annual", "held_from", "held_to", "road_annual", "road_source"), ()),
     "constraint_turnup": (("by_fuel_while_wind_constrained", "cross_check_cumulative",
-                           "measured_from", "measured_annual", "source", "source_url"), ()),
+                           "measured_from", "measured_annual", "source", "source_url"), ("gross_annual",)),
     # model 1.7.0: the generators' share of grid and balancing charges not paid out of subsidy
     "generators_share": (("method",), ()),
 }
