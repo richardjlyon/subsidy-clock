@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 9890778.47,
+ "hero_gbp": 9326312.13,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -40,7 +40,7 @@
   {
    "q": "2020-Q3",
    "payment_gbp": 1139492.48,
-   "generation_mwh": 20227.024
+   "generation_mwh": 20227.024000000005
   },
   {
    "q": "2020-Q4",
@@ -54,8 +54,8 @@
   },
   {
    "q": "2021-Q2",
-   "payment_gbp": 442024.6499999999,
-   "generation_mwh": 18686.590999999997
+   "payment_gbp": 442024.64999999997,
+   "generation_mwh": 18686.591
   },
   {
    "q": "2021-Q3",
@@ -64,12 +64,12 @@
   },
   {
    "q": "2021-Q4",
-   "payment_gbp": -2752877.3600000003,
+   "payment_gbp": -2752877.36,
    "generation_mwh": 30130.777
   },
   {
    "q": "2022-Q1",
-   "payment_gbp": -3326232.53,
+   "payment_gbp": -3326232.5299999993,
    "generation_mwh": 33695.804000000004
   },
   {
@@ -94,18 +94,18 @@
   },
   {
    "q": "2023-Q2",
-   "payment_gbp": 376690.62999999995,
-   "generation_mwh": 18889.832999999995
+   "payment_gbp": 376690.6299999999,
+   "generation_mwh": 18889.833
   },
   {
    "q": "2023-Q3",
-   "payment_gbp": 712931.9999999999,
-   "generation_mwh": 18649.463999999993
+   "payment_gbp": 712932.0000000001,
+   "generation_mwh": 18649.463999999996
   },
   {
    "q": "2023-Q4",
    "payment_gbp": 1155114.7600000002,
-   "generation_mwh": 35616.55999999999
+   "generation_mwh": 35616.55999999998
   },
   {
    "q": "2024-Q1",
@@ -115,21 +115,21 @@
   {
    "q": "2024-Q2",
    "payment_gbp": 1185869.2900000003,
-   "generation_mwh": 21649.247000000003
+   "generation_mwh": 21649.247
   },
   {
    "q": "2024-Q3",
    "payment_gbp": 1176976.0200000005,
-   "generation_mwh": 23501.285000000003
+   "generation_mwh": 23501.284
   },
   {
    "q": "2024-Q4",
-   "payment_gbp": 909094.0499999999,
+   "payment_gbp": 909094.05,
    "generation_mwh": 26784.770000000004
   },
   {
    "q": "2025-Q1",
-   "payment_gbp": 371208.78,
+   "payment_gbp": 371208.77999999997,
    "generation_mwh": 25694.706
   },
   {
@@ -139,13 +139,13 @@
   },
   {
    "q": "2025-Q3",
-   "payment_gbp": 873069.3099999999,
-   "generation_mwh": 15631.347999999996
+   "payment_gbp": 873069.31,
+   "generation_mwh": 15631.347999999998
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 1697703.3500000003,
-   "generation_mwh": 35955.202
+   "payment_gbp": 1698298.0200000005,
+   "generation_mwh": 35963.034
   },
   {
    "q": "2026-Q1",
@@ -154,18 +154,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 892547.5799999998,
-   "generation_mwh": 27471.36199999999
+   "payment_gbp": 892346.0399999999,
+   "generation_mwh": 27466.54599999999
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 47839.110000000015,
-   "generation_mwh": 16602.969
+   "payment_gbp": 47764.41000000002,
+   "generation_mwh": 16607.032
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -529384.0599999999,
-   "generation_mwh": 15381.942999999996
+   "payment_gbp": -1094168.8300000003,
+   "generation_mwh": 22545.028000000002
   }
  ],
  "contracts": [
@@ -174,7 +174,7 @@
    "unit_name": "Mynydd Y Gwair Wind Farm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 9890778.47,
+   "cumulative_gbp": 9326312.13,
    "first_settlement": "2019-03-20",
    "latest_strike_gbp_mwh": 118.08
   }
@@ -185,11 +185,11 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-11-11"
+  "data_to": "2026-12-07"
  },
  "tiles": {
-  "generation_mwh": 751781.3430000001,
-  "rate_gbp_per_mwh": 13.156456411289259,
+  "generation_mwh": 758951.5059999999,
+  "rate_gbp_per_mwh": 12.288416395869174,
   "rate_label": "payment per subsidised MWh"
  }
 }

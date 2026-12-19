@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T23:55:50.778411+00:00",
+ "generated_at": "2026-12-19T14:14:51.149329+00:00",
  "corrections": [
   {
    "date": "2026-06-24",
@@ -189,7 +189,7 @@
    "credit": "Richard Lyon"
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "kind": "correction",
    "figure": "hero-subtitle-indirect-scope",
    "figure_label": "Home page subtitle \u2014 what the combined counter includes",
@@ -201,26 +201,26 @@
    "credit": "Richard Lyon"
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "kind": "correction",
    "figure": "calendar-years-and-2024-base",
-   "figure_label": "RO and FiT calendar years and 2024 inflation base",
-   "was": "In fixed-period report totals, Renewables Obligation and Feed-in Tariff scheme years (April to March) were summed directly beside calendar-year lines, creating a \u00a32.35bn first-quarter 2026 overlap with the forward model and a \u2212\u00a387m mismatch between 2024 cash and 2024 real prices.",
-   "now": "RO and FiT are time-weighted onto true calendar years (0.25 of the previous scheme year plus 0.75 of the current one) through 31 December 2025, and all calendar-year lines are deflated on calendar CPIH so 2024 real equals 2024 cash to the penny (\u00a321,054,567,155.11).",
+   "figure_label": "RO and FiT calendar years, Sizewell C boundary, and 2024 inflation base",
+   "was": "In fixed-period report totals, Renewables Obligation and Feed-in Tariff scheme years (April to March) were summed directly beside calendar-year lines (creating a \u00a32.35bn first-quarter 2026 overlap with the forward model and a \u2212\u00a387m mismatch between 2024 cash and 2024 real prices), and 2025 Sizewell C counted December cash receipts only (\u00a385.4m).",
+   "now": "RO and FiT are time-weighted onto true calendar years (0.25 of the previous scheme year plus 0.75 of the current one) through 31 December 2025, Sizewell C 2025 carries the exact 58-day First Charging Year statutory allocation (4 November to 31 December 2025: \u00a3198.2m nominal, \u00a3190.9m in 2024 prices) reconciling 100% with the forward model from 1 January 2026, and all calendar-year lines are deflated on calendar CPIH so 2024 real equals 2024 cash to the penny (\u00a321,048,586,177.45).",
    "cause": [
-    "Found during an independent pre-publication audit of Report No. 2 and its seam with the forward obligations model (which begins on 1 January 2026). Obligation-year totals remain published as separate reconciliation memos against Ofgem's annual reports. Model version 1.9.0."
+    "Found during an independent pre-publication audit of Report No. 2 and its seam with the forward obligations model (which begins on 1 January 2026). Obligation-year totals remain published as separate reconciliation memos against Ofgem's annual reports. Model version 1.9.1."
    ],
    "credit": "Richard Lyon"
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "kind": "correction",
    "figure": "share-of-bill-vat-and-gb-ro",
    "figure_label": "Share of the electricity bill (VAT basis) and Great Britain RO per household",
    "was": "The policy share of the UK electricity bill divided an inclusive-of-VAT policy total by DESNZ's ex-VAT electricity spend (30.8% in 2024, 36.1% in 2025 provisional), and Great Britain per-household Renewables Obligation totals included Northern Ireland's share.",
-   "now": "The policy share is computed like-for-like ex-VAT over ex-VAT DESNZ Table 1.3 spend (23.6% over 2002 to 2024, 31.3% in 2024, 36.7% in 2025 provisional), and per-household figures isolate Great Britain's RO share using Ofgem's published GB/NI ROC split and ONS annual GB household counts.",
+   "now": "The policy share is computed like-for-like ex-VAT over ex-VAT DESNZ Table 1.3 spend (23.5% over 2002 to 2024, 31.3% in 2024, 36.8% in 2025 provisional), and per-household figures isolate Great Britain's RO share using Ofgem's published GB/NI ROC split and ONS annual GB household counts.",
    "cause": [
-    "Found during the independent audit of Report No. 2. Aligning numerator and denominator on the same VAT basis moves the headline share up slightly by 0.5 percentage points in 2024 and 0.6 percentage points in 2025 provisional. Model version 1.9.0."
+    "Found during the independent audit of Report No. 2. Aligning numerator and denominator on the same VAT basis moves the headline share up slightly by 0.5 percentage points in 2024 and 0.7 percentage points in 2025 provisional. Model version 1.9.1."
    ],
    "credit": "Richard Lyon"
   }

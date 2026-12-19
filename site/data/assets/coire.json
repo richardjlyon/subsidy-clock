@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 7919592.69,
+ "hero_gbp": 7920742.05,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -19,7 +19,7 @@
   },
   {
    "q": "2019-Q4",
-   "payment_gbp": 1081167.55,
+   "payment_gbp": 1081167.5500000003,
    "generation_mwh": 19690.576999999997
   },
   {
@@ -29,13 +29,13 @@
   },
   {
    "q": "2020-Q2",
-   "payment_gbp": 979041.6000000001,
-   "generation_mwh": 13448.498000000001
+   "payment_gbp": 979041.5999999999,
+   "generation_mwh": 13448.497999999998
   },
   {
    "q": "2020-Q3",
-   "payment_gbp": 772240.6400000001,
-   "generation_mwh": 13333.248000000003
+   "payment_gbp": 772240.6400000002,
+   "generation_mwh": 13333.248000000005
   },
   {
    "q": "2020-Q4",
@@ -44,8 +44,8 @@
   },
   {
    "q": "2021-Q1",
-   "payment_gbp": 812212.5199999999,
-   "generation_mwh": 21888.590000000004
+   "payment_gbp": 812212.52,
+   "generation_mwh": 21888.59
   },
   {
    "q": "2021-Q2",
@@ -59,8 +59,8 @@
   },
   {
    "q": "2021-Q4",
-   "payment_gbp": -1912088.9500000002,
-   "generation_mwh": 20147.905000000002
+   "payment_gbp": -1912088.9500000004,
+   "generation_mwh": 20147.905
   },
   {
    "q": "2022-Q1",
@@ -94,8 +94,8 @@
   },
   {
    "q": "2023-Q3",
-   "payment_gbp": 448089.92,
-   "generation_mwh": 12352.539
+   "payment_gbp": 448089.9199999999,
+   "generation_mwh": 12352.538999999999
   },
   {
    "q": "2023-Q4",
@@ -105,62 +105,62 @@
   {
    "q": "2024-Q1",
    "payment_gbp": 1018582.6599999995,
-   "generation_mwh": 19908.944000000007
+   "generation_mwh": 19908.944
   },
   {
    "q": "2024-Q2",
-   "payment_gbp": 970926.5599999996,
-   "generation_mwh": 16113.963
+   "payment_gbp": 970926.5599999995,
+   "generation_mwh": 16113.963000000003
   },
   {
    "q": "2024-Q3",
-   "payment_gbp": 758517.7099999994,
+   "payment_gbp": 758517.6999999994,
    "generation_mwh": 13641.813999999997
   },
   {
    "q": "2024-Q4",
-   "payment_gbp": 756630.9699999999,
-   "generation_mwh": 20866.778000000006
+   "payment_gbp": 756630.97,
+   "generation_mwh": 20866.778
   },
   {
    "q": "2025-Q1",
    "payment_gbp": 450903.07000000007,
-   "generation_mwh": 21079.678000000007
+   "generation_mwh": 21079.678000000004
   },
   {
    "q": "2025-Q2",
-   "payment_gbp": 642195.19,
-   "generation_mwh": 11523.010000000006
+   "payment_gbp": 642195.1899999998,
+   "generation_mwh": 11523.010000000002
   },
   {
    "q": "2025-Q3",
-   "payment_gbp": 846820.7400000001,
-   "generation_mwh": 14540.859000000002
+   "payment_gbp": 846820.7400000002,
+   "generation_mwh": 14540.859000000004
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 800785.4900000001,
-   "generation_mwh": 16009.845000000003
+   "payment_gbp": 800799.2700000001,
+   "generation_mwh": 16009.967000000006
   },
   {
    "q": "2026-Q1",
-   "payment_gbp": 794469.2699999999,
+   "payment_gbp": 794469.27,
    "generation_mwh": 23409.792999999998
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 416195.71999999986,
-   "generation_mwh": 12013.028999999999
+   "payment_gbp": 416215.48999999993,
+   "generation_mwh": 12014.199999999995
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 120270.33999999997,
-   "generation_mwh": 12069.349999999995
+   "payment_gbp": 122014.31,
+   "generation_mwh": 13021.893999999997
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": 9633.36999999999,
-   "generation_mwh": 2617.748
+   "payment_gbp": 9005.220000000001,
+   "generation_mwh": 2600.259
   }
  ],
  "contracts": [
@@ -169,7 +169,7 @@
    "unit_name": "Coire Na Cloiche Windfarm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 7919592.69,
+   "cumulative_gbp": 7920742.05,
    "first_settlement": "2019-06-25",
    "latest_strike_gbp_mwh": 121.79
   }
@@ -180,15 +180,15 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-11-11"
+  "data_to": "2026-12-07"
  },
  "outages": {
   "coverage_from": "2016-01-01",
   "windows": []
  },
  "tiles": {
-  "generation_mwh": 485934.962,
-  "rate_gbp_per_mwh": 16.29763920958624,
+  "generation_mwh": 486871.31,
+  "rate_gbp_per_mwh": 16.26865639300044,
   "rate_label": "payment per subsidised MWh"
  }
 }

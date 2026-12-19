@@ -1,35 +1,35 @@
 {
- "generated_at": "2026-12-18T23:55:50.778411+00:00",
+ "generated_at": "2026-12-19T14:14:51.149329+00:00",
  "freshness": {
   "cfd": {
-   "retrieved_at": "2026-11-22T06:24:21.311140+00:00",
+   "retrieved_at": "2026-12-17T11:52:14.153457+00:00",
    "source_date": null,
    "source_url": "https://dp.lowcarboncontracts.uk/dataset/actual-cfd-generation-and-avoided-ghg-emissions",
-   "row_count": 121732
+   "row_count": 124132
   },
   "constraints": {
-   "retrieved_at": "2026-11-22T06:24:41.456544+00:00",
-   "source_date": "2026-11-21",
+   "retrieved_at": "2026-12-17T11:52:33.826064+00:00",
+   "source_date": "2026-12-16",
    "source_url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/stack/all/bid",
-   "row_count": 20
+   "row_count": 17
   },
   "capacity_market": {
-   "retrieved_at": "2026-11-22T06:24:46.897197+00:00",
+   "retrieved_at": "2026-12-17T11:52:39.348848+00:00",
    "source_date": null,
    "source_url": "https://dp.lowcarboncontracts.uk/dataset/capacity-obligation-by-auction",
-   "row_count": 818
+   "row_count": 834
   },
   "bsuos": {
-   "retrieved_at": "2026-11-22T06:25:12.290112+00:00",
+   "retrieved_at": "2026-12-17T11:53:05.238231+00:00",
    "source_date": "2026-2027",
    "source_url": "https://www.neso.energy/data-portal/current-balancing-services-use-of-system-bsuos-data",
-   "row_count": 226
+   "row_count": 252
   },
   "constraint_turnup": {
-   "retrieved_at": "2026-11-22T06:24:46.078768+00:00",
-   "source_date": "2026-11-21",
+   "retrieved_at": "2026-12-17T11:52:38.523345+00:00",
+   "source_date": "2026-12-16",
    "source_url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/stack/all/offer",
-   "row_count": 6
+   "row_count": 10
   }
  },
  "context": {
@@ -76,18 +76,18 @@
   "verified": true
  },
  "headline": {
-  "combined_real": 261863567392.79495,
-  "combined_real_running": 291405306326.33136,
-  "running_at": "2026-12-18T23:55:50.778411+00:00"
+  "combined_real": 262262964820.7886,
+  "combined_real_running": 291456750429.08105,
+  "running_at": "2026-12-19T14:14:51.149329+00:00"
  },
  "factoids": [
   {
    "slug": "nurses",
-   "figure": "284,000",
+   "figure": "275,000",
    "basis": "runrate",
    "figure_label": "NHS nurses",
    "frame": "a year of this subsidy pays",
-   "sentence": "A year of direct UK renewable subsidy pays the salaries of 284,000 NHS nurses, in today's money.",
+   "sentence": "A year of direct UK renewable subsidy pays the salaries of 275,000 NHS nurses, in today's money.",
    "label": "NHS nurses' annual salaries paid by one year of direct renewable subsidy, in today's money",
    "source_name": "NHS Employers, Agenda for Change pay scales 2026/27",
    "source_url": "https://www.nhsemployers.org/articles/pay-scales-202627"
@@ -171,33 +171,33 @@
   },
   {
    "slug": "teachers",
-   "figure": "217,000",
+   "figure": "210,000",
    "basis": "runrate",
    "figure_label": "schoolteachers",
    "frame": "a year of this subsidy pays",
-   "sentence": "A year of UK renewable subsidy pays the salaries of 217,000 experienced schoolteachers, in today's money.",
+   "sentence": "A year of UK renewable subsidy pays the salaries of 210,000 experienced schoolteachers, in today's money.",
    "label": "experienced schoolteachers' annual salaries paid by one year of UK renewable subsidy, in today's money",
    "source_name": "STPCD 2025, Upper Pay Range UPS3, England excluding London (2025-26)",
    "source_url": "https://www.gov.uk/government/publications/school-teachers-pay-and-conditions"
   },
   {
    "slug": "police",
-   "figure": "220,000",
+   "figure": "214,000",
    "basis": "runrate",
    "figure_label": "police officers",
    "frame": "a year of this subsidy pays",
-   "sentence": "A year of UK renewable subsidy pays the salaries of 220,000 police officers, in today's money.",
+   "sentence": "A year of UK renewable subsidy pays the salaries of 214,000 police officers, in today's money.",
    "label": "police officers' annual salaries paid by one year of UK renewable subsidy, in today's money",
    "source_name": "Police Federation of England & Wales, constable pay scales (top of scale, from 1 September 2025)",
    "source_url": "https://polfed.org/resources/pay-scales/constable-pay-scales/"
   },
   {
    "slug": "free-school-meals",
-   "figure": "2",
+   "figure": "1",
    "basis": "runrate",
    "figure_label": "years of free school meals for every UK schoolchild",
    "frame": "a year of this subsidy could fund",
-   "sentence": "A year of UK renewable subsidy could fund free school meals for every UK schoolchild for more than 2 years, in today's money.",
+   "sentence": "A year of UK renewable subsidy could fund free school meals for every UK schoolchild for more than 1 years, in today's money.",
    "label": "years of free school meals for every UK schoolchild, funded by one year of UK renewable subsidy, in today's money",
    "source_name": "DfE free school meals funding (\u00a3505/pupil/year); UK pupil population ~10.67m (DfE, StatsWales, Scottish Government, DENI 2024-25)",
    "source_url": "https://www.gov.uk/government/publications/free-school-meals-expansion-grant-2026-to-2027/free-school-meals-expansion-grant-methodology"
