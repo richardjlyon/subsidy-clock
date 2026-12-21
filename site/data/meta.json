@@ -1,35 +1,35 @@
 {
- "generated_at": "2026-12-20T11:12:39.721923+00:00",
+ "generated_at": "2026-12-21T13:36:09.326880+00:00",
  "freshness": {
   "cfd": {
-   "retrieved_at": "2026-12-20T11:02:58.946413+00:00",
+   "retrieved_at": "2026-12-21T13:26:30.557041+00:00",
    "source_date": null,
    "source_url": "https://dp.lowcarboncontracts.uk/dataset/actual-cfd-generation-and-avoided-ghg-emissions",
    "row_count": 124321
   },
   "constraints": {
-   "retrieved_at": "2026-12-20T11:03:58.135047+00:00",
-   "source_date": "2026-12-19",
+   "retrieved_at": "2026-12-21T13:26:49.526053+00:00",
+   "source_date": "2026-12-20",
    "source_url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/stack/all/bid",
-   "row_count": 28
+   "row_count": 39
   },
   "capacity_market": {
-   "retrieved_at": "2026-12-20T11:04:14.943173+00:00",
+   "retrieved_at": "2026-12-21T13:26:54.631119+00:00",
    "source_date": null,
    "source_url": "https://dp.lowcarboncontracts.uk/dataset/capacity-obligation-by-auction",
    "row_count": 834
   },
   "bsuos": {
-   "retrieved_at": "2026-12-20T11:04:53.119904+00:00",
+   "retrieved_at": "2026-12-21T13:27:23.139153+00:00",
    "source_date": "2026-2027",
    "source_url": "https://www.neso.energy/data-portal/current-balancing-services-use-of-system-bsuos-data",
-   "row_count": 254
+   "row_count": 257
   },
   "constraint_turnup": {
-   "retrieved_at": "2026-12-20T11:04:13.771661+00:00",
-   "source_date": "2026-12-19",
+   "retrieved_at": "2026-12-21T13:26:53.832137+00:00",
+   "source_date": "2026-12-20",
    "source_url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/stack/all/offer",
-   "row_count": 10
+   "row_count": 6
   }
  },
  "context": {
@@ -76,9 +76,9 @@
   "verified": true
  },
  "headline": {
-  "combined_real": 262275929333.4725,
-  "combined_real_running": 291489363884.618,
-  "running_at": "2026-12-20T11:12:39.721923+00:00"
+  "combined_real": 262306571180.93796,
+  "combined_real_running": 291555766347.47906,
+  "running_at": "2026-12-21T13:36:09.326880+00:00"
  },
  "factoids": [
   {
