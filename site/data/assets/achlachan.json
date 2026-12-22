@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 3478834.38,
+ "hero_gbp": 3465013.26,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -85,7 +85,7 @@
   {
    "q": "2023-Q1",
    "payment_gbp": -210493.78999999998,
-   "generation_mwh": 7829.821999999999
+   "generation_mwh": 7829.822
   },
   {
    "q": "2023-Q2",
@@ -124,7 +124,7 @@
   },
   {
    "q": "2025-Q1",
-   "payment_gbp": 172690.43000000005,
+   "payment_gbp": 172690.43000000002,
    "generation_mwh": 8326.101000000002
   },
   {
@@ -139,8 +139,8 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 343674.5899999999,
-   "generation_mwh": 7139.879999999998
+   "payment_gbp": 343677.3499999999,
+   "generation_mwh": 7139.9749999999985
   },
   {
    "q": "2026-Q1",
@@ -149,18 +149,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 225249.46000000002,
-   "generation_mwh": 5972.281000000003
+   "payment_gbp": 225247.85000000003,
+   "generation_mwh": 5972.1910000000025
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 73691.63,
-   "generation_mwh": 6726.622999999999
+   "payment_gbp": 73683.75,
+   "generation_mwh": 6726.958999999998
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -118310.98,
-   "generation_mwh": 3934.955
+   "payment_gbp": -132125.37,
+   "generation_mwh": 4158.92
   }
  ],
  "contracts": [
@@ -169,7 +169,7 @@
    "unit_name": "Achlachan Wind Farm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 3478834.38,
+   "cumulative_gbp": 3465013.26,
    "first_settlement": "2019-04-08",
    "latest_strike_gbp_mwh": 121.79
   }
@@ -180,11 +180,11 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-09"
+  "data_to": "2026-12-10"
  },
  "tiles": {
-  "generation_mwh": 211983.279,
-  "rate_gbp_per_mwh": 16.410890502358914,
+  "generation_mwh": 212207.585,
+  "rate_gbp_per_mwh": 16.32841380292792,
   "rate_label": "payment per subsidised MWh"
  }
 }
