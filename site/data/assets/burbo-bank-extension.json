@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Offshore Wind",
- "hero_gbp": 913223986.95,
+ "hero_gbp": 913773222.26,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -104,7 +104,7 @@
   },
   {
    "q": "2022-Q1",
-   "payment_gbp": -2281148.120000001,
+   "payment_gbp": -2281148.12,
    "generation_mwh": 265434.202
   },
   {
@@ -154,8 +154,8 @@
   },
   {
    "q": "2024-Q3",
-   "payment_gbp": 27978967.850000005,
-   "generation_mwh": 186165.35600000006
+   "payment_gbp": 27978967.810000006,
+   "generation_mwh": 186165.355
   },
   {
    "q": "2024-Q4",
@@ -179,8 +179,8 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 38022328.380000025,
-   "generation_mwh": 256447.449
+   "payment_gbp": 38022328.39000002,
+   "generation_mwh": 256447.45000000004
   },
   {
    "q": "2026-Q1",
@@ -189,18 +189,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 25686505.429999992,
-   "generation_mwh": 188011.3899999999
+   "payment_gbp": 25686342.339999992,
+   "generation_mwh": 188009.9859999999
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 19528491.51,
-   "generation_mwh": 175171.58500000005
+   "payment_gbp": 19528266.55,
+   "generation_mwh": 175169.05300000004
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": 11159443.230000006,
-   "generation_mwh": 177259.87599999996
+   "payment_gbp": 11709066.620000005,
+   "generation_mwh": 183933.497
   }
  ],
  "contracts": [
@@ -209,7 +209,7 @@
    "unit_name": "Burbo Bank Extension Offshore Wind Farm",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 913223986.95,
+   "cumulative_gbp": 913773222.26,
    "first_settlement": "2017-04-11",
    "latest_strike_gbp_mwh": 220.95
   }
@@ -220,7 +220,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-10"
+  "data_to": "2026-12-13"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -318,8 +318,8 @@
   ]
  },
  "tiles": {
-  "generation_mwh": 8428405.625,
-  "rate_gbp_per_mwh": 108.35074005470638,
+  "generation_mwh": 8435075.31,
+  "rate_gbp_per_mwh": 108.33017948004544,
   "rate_label": "payment per subsidised MWh"
  }
 }

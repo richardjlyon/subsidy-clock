@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Biomass Conversion",
- "hero_gbp": 1015812235.46,
+ "hero_gbp": 1016382700.19,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -134,8 +134,8 @@
   },
   {
    "q": "2024-Q3",
-   "payment_gbp": 27271737.540000003,
-   "generation_mwh": 422817.6299999999
+   "payment_gbp": 27271737.570000004,
+   "generation_mwh": 422817.6309999999
   },
   {
    "q": "2024-Q4",
@@ -159,7 +159,7 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 45200476.93000002,
+   "payment_gbp": 45200476.92000002,
    "generation_mwh": 700565.3670000001
   },
   {
@@ -169,18 +169,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 56157628.29999998,
-   "generation_mwh": 716113.6339999996
+   "payment_gbp": 56157416.709999986,
+   "generation_mwh": 716110.9309999996
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 57029359.21000003,
-   "generation_mwh": 727229.7700000003
+   "payment_gbp": 57027385.12000003,
+   "generation_mwh": 727204.5960000003
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": 20910439.02999999,
-   "generation_mwh": 533157.562
+   "payment_gbp": 21483089.42000001,
+   "generation_mwh": 547758.5109999999
   }
  ],
  "contracts": [
@@ -189,7 +189,7 @@
    "unit_name": "Lynemouth Power Station",
    "technology": "Biomass Conversion",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 1015812235.46,
+   "cumulative_gbp": 1016382700.19,
    "first_settlement": "2018-06-23",
    "latest_strike_gbp_mwh": 153.72
   }
@@ -200,7 +200,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-10"
+  "data_to": "2026-12-13"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -5424,12 +5424,18 @@
     "end": "2026-12-20",
     "type": "Unplanned",
     "mw_lost": 133.0
+   },
+   {
+    "start": "2026-12-22",
+    "end": "2026-12-23",
+    "type": "Unplanned",
+    "mw_lost": 133.0
    }
   ]
  },
  "tiles": {
-  "generation_mwh": 17576541.761,
-  "rate_gbp_per_mwh": 57.793634793048525,
+  "generation_mwh": 17591114.834,
+  "rate_gbp_per_mwh": 57.77818573644587,
   "rate_label": "payment per subsidised MWh"
  }
 }

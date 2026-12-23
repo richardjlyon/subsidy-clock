@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Dedicated Biomass",
- "hero_gbp": 337494978.52,
+ "hero_gbp": 338227376.54,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -29,8 +29,8 @@
   },
   {
    "q": "2024-Q3",
-   "payment_gbp": 34385679.589999996,
-   "generation_mwh": 371576.42199999985
+   "payment_gbp": 34385679.58,
+   "generation_mwh": 371576.4219999999
   },
   {
    "q": "2024-Q4",
@@ -45,7 +45,7 @@
   {
    "q": "2025-Q2",
    "payment_gbp": 39168625.089999996,
-   "generation_mwh": 413913.39900000003
+   "generation_mwh": 413913.399
   },
   {
    "q": "2025-Q3",
@@ -59,8 +59,8 @@
   },
   {
    "q": "2026-Q1",
-   "payment_gbp": 39311080.98,
-   "generation_mwh": 420979.65400000004
+   "payment_gbp": 39311080.980000004,
+   "generation_mwh": 420979.6540000001
   },
   {
    "q": "2026-Q2",
@@ -69,13 +69,13 @@
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 47639749.79999999,
-   "generation_mwh": 440497.008
+   "payment_gbp": 47637877.60999999,
+   "generation_mwh": 440479.69299999997
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": 23391486.82,
-   "generation_mwh": 339252.887
+   "payment_gbp": 24125757.04,
+   "generation_mwh": 349902.196
   }
  ],
  "contracts": [
@@ -84,7 +84,7 @@
    "unit_name": "Teesside Renewable Energy Project",
    "technology": "Dedicated Biomass",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 337494978.52,
+   "cumulative_gbp": 338227376.54,
    "first_settlement": "2023-09-30",
    "latest_strike_gbp_mwh": 183.45
   }
@@ -95,7 +95,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-10"
+  "data_to": "2026-12-13"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -859,8 +859,8 @@
   ]
  },
  "tiles": {
-  "generation_mwh": 3841851.943,
-  "rate_gbp_per_mwh": 87.84695077459418,
+  "generation_mwh": 3852483.937,
+  "rate_gbp_per_mwh": 87.79462343544095,
   "rate_label": "payment per subsidised MWh"
  }
 }

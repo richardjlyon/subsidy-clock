@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Offshore Wind",
- "hero_gbp": 2361505126.48,
+ "hero_gbp": 2363200514.38,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -104,8 +104,8 @@
   },
   {
    "q": "2022-Q3",
-   "payment_gbp": -35789833.15999998,
-   "generation_mwh": 461637.1329999999
+   "payment_gbp": -35789833.15999999,
+   "generation_mwh": 461637.13299999974
   },
   {
    "q": "2022-Q4",
@@ -144,7 +144,7 @@
   },
   {
    "q": "2024-Q3",
-   "payment_gbp": 79461049.52,
+   "payment_gbp": 79461049.53999996,
    "generation_mwh": 549614.7869999998
   },
   {
@@ -179,18 +179,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 76790351.70000005,
-   "generation_mwh": 598438.2520000001
+   "payment_gbp": 76789576.84000005,
+   "generation_mwh": 598431.542
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 56428265.22,
-   "generation_mwh": 537676.9629999999
+   "payment_gbp": 56426799.46,
+   "generation_mwh": 537660.1639999999
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": 29701058.650000013,
-   "generation_mwh": 509998.80700000026
+   "payment_gbp": 31398687.15000001,
+   "generation_mwh": 532169.6740000003
   }
  ],
  "contracts": [
@@ -199,7 +199,7 @@
    "unit_name": "Walney Extension Offshore Wind Farm Phase 1",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 1185853249.71,
+   "cumulative_gbp": 1186679230.98,
    "first_settlement": "2017-12-19",
    "latest_strike_gbp_mwh": 220.95
   },
@@ -208,7 +208,7 @@
    "unit_name": "Walney Extension Offshore Wind Farm Phase 2",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 1175651876.77,
+   "cumulative_gbp": 1176521283.4,
    "first_settlement": "2018-04-13",
    "latest_strike_gbp_mwh": 220.95
   }
@@ -219,7 +219,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-10"
+  "data_to": "2026-12-13"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -437,8 +437,8 @@
   ]
  },
  "tiles": {
-  "generation_mwh": 22447811.57,
-  "rate_gbp_per_mwh": 105.1997928223878,
+  "generation_mwh": 22469958.928000003,
+  "rate_gbp_per_mwh": 105.17155469453023,
   "rate_label": "payment per subsidised MWh"
  }
 }

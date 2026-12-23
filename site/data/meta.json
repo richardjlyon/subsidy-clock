@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-22T13:04:47.488971+00:00",
+ "generated_at": "2026-12-23T12:56:07.633426+00:00",
  "freshness": {
   "cfd": {
-   "retrieved_at": "2026-12-22T12:55:08.644864+00:00",
+   "retrieved_at": "2026-12-23T12:36:23.719868+00:00",
    "source_date": null,
    "source_url": "https://dp.lowcarboncontracts.uk/dataset/actual-cfd-generation-and-avoided-ghg-emissions",
-   "row_count": 124414
+   "row_count": 124693
   },
   "constraints": {
-   "retrieved_at": "2026-12-22T12:55:35.319075+00:00",
-   "source_date": "2026-12-21",
+   "retrieved_at": "2026-12-23T12:36:56.498802+00:00",
+   "source_date": "2026-12-22",
    "source_url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/stack/all/bid",
-   "row_count": 18
+   "row_count": 66
   },
   "capacity_market": {
-   "retrieved_at": "2026-12-22T12:55:42.501765+00:00",
+   "retrieved_at": "2026-12-23T12:37:05.479654+00:00",
    "source_date": null,
    "source_url": "https://dp.lowcarboncontracts.uk/dataset/capacity-obligation-by-auction",
    "row_count": 834
@@ -26,10 +26,10 @@
    "row_count": 258
   },
   "constraint_turnup": {
-   "retrieved_at": "2026-12-22T12:55:41.593264+00:00",
-   "source_date": "2026-12-21",
+   "retrieved_at": "2026-12-23T12:37:04.403489+00:00",
+   "source_date": "2026-12-22",
    "source_url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/stack/all/offer",
-   "row_count": 5
+   "row_count": 6
   }
  },
  "context": {
@@ -76,18 +76,18 @@
   "verified": true
  },
  "headline": {
-  "combined_real": 262333731704.65646,
-  "combined_real_running": 291624929688.0556,
-  "running_at": "2026-12-22T13:04:47.488971+00:00"
+  "combined_real": 262335492598.74277,
+  "combined_real_running": 291668706071.0306,
+  "running_at": "2026-12-23T12:56:07.633426+00:00"
  },
  "factoids": [
   {
    "slug": "nurses",
-   "figure": "274,000",
+   "figure": "273,000",
    "basis": "runrate",
    "figure_label": "NHS nurses",
    "frame": "a year of this subsidy pays",
-   "sentence": "A year of direct UK renewable subsidy pays the salaries of 274,000 NHS nurses, in today's money.",
+   "sentence": "A year of direct UK renewable subsidy pays the salaries of 273,000 NHS nurses, in today's money.",
    "label": "NHS nurses' annual salaries paid by one year of direct renewable subsidy, in today's money",
    "source_name": "NHS Employers, Agenda for Change pay scales 2026/27",
    "source_url": "https://www.nhsemployers.org/articles/pay-scales-202627"
@@ -182,11 +182,11 @@
   },
   {
    "slug": "police",
-   "figure": "213,000",
+   "figure": "212,000",
    "basis": "runrate",
    "figure_label": "police officers",
    "frame": "a year of this subsidy pays",
-   "sentence": "A year of UK renewable subsidy pays the salaries of 213,000 police officers, in today's money.",
+   "sentence": "A year of UK renewable subsidy pays the salaries of 212,000 police officers, in today's money.",
    "label": "police officers' annual salaries paid by one year of UK renewable subsidy, in today's money",
    "source_name": "Police Federation of England & Wales, constable pay scales (top of scale, from 1 September 2025)",
    "source_url": "https://polfed.org/resources/pay-scales/constable-pay-scales/"

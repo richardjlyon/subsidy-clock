@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 9228567.92,
+ "hero_gbp": 9219276.35,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -90,7 +90,7 @@
   {
    "q": "2023-Q1",
    "payment_gbp": -576974.1700000002,
-   "generation_mwh": 32368.403000000006
+   "generation_mwh": 32368.403000000002
   },
   {
    "q": "2023-Q2",
@@ -130,7 +130,7 @@
   {
    "q": "2025-Q1",
    "payment_gbp": 371208.77999999997,
-   "generation_mwh": 25694.706000000006
+   "generation_mwh": 25694.705999999995
   },
   {
    "q": "2025-Q2",
@@ -144,8 +144,8 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 1698396.3000000005,
-   "generation_mwh": 35964.413
+   "payment_gbp": 1698413.0200000005,
+   "generation_mwh": 35964.786
   },
   {
    "q": "2026-Q1",
@@ -154,18 +154,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 892346.5899999999,
-   "generation_mwh": 27466.937999999995
+   "payment_gbp": 892348.6099999998,
+   "generation_mwh": 27467.154999999995
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 47731.47000000006,
-   "generation_mwh": 16609.548
+   "payment_gbp": 47710.55000000006,
+   "generation_mwh": 16610.905
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -1191978.9300000002,
-   "generation_mwh": 24090.844000000005
+   "payment_gbp": -1201268.32,
+   "generation_mwh": 24294.459
   }
  ],
  "contracts": [
@@ -174,7 +174,7 @@
    "unit_name": "Mynydd Y Gwair Wind Farm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 9228567.92,
+   "cumulative_gbp": 9219276.35,
    "first_settlement": "2019-03-20",
    "latest_strike_gbp_mwh": 118.08
   }
@@ -185,11 +185,11 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-10"
+  "data_to": "2026-12-13"
  },
  "tiles": {
-  "generation_mwh": 760501.609,
-  "rate_gbp_per_mwh": 12.13484338597895,
+  "generation_mwh": 760707.171,
+  "rate_gbp_per_mwh": 12.119349864785224,
   "rate_label": "payment per subsidised MWh"
  }
 }
