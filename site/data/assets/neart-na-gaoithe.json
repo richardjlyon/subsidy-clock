@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Offshore Wind",
- "hero_gbp": 200376606.2,
+ "hero_gbp": 200477173.84,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -19,7 +19,7 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 48828320.53,
+   "payment_gbp": 48828320.51,
    "generation_mwh": 517852.652
   },
   {
@@ -29,18 +29,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 26625704.6,
-   "generation_mwh": 338255.718
+   "payment_gbp": 26625637.78,
+   "generation_mwh": 338254.312
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 13892308.68,
-   "generation_mwh": 266263.41599999997
+   "payment_gbp": 13890834.64,
+   "generation_mwh": 266237.82899999997
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -625863.9400000002,
-   "generation_mwh": 223345.99599999998
+   "payment_gbp": -523755.4200000001,
+   "generation_mwh": 231376.975
   }
  ],
  "contracts": [
@@ -49,7 +49,7 @@
    "unit_name": "Neart na Gaoithe",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 200376606.2,
+   "cumulative_gbp": 200477173.84,
    "first_settlement": "2025-04-16",
    "latest_strike_gbp_mwh": 167.68
   }
@@ -60,7 +60,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-13"
+  "data_to": "2026-12-14"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -170,8 +170,8 @@
   ]
  },
  "tiles": {
-  "generation_mwh": 2589412.16,
-  "rate_gbp_per_mwh": 77.38304828227885,
+  "generation_mwh": 2597416.1459999997,
+  "rate_gbp_per_mwh": 77.18330932405009,
   "rate_label": "payment per subsidised MWh"
  }
 }

@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Biomass Conversion",
- "hero_gbp": 2059096447.92,
+ "hero_gbp": 2059542559.64,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -189,7 +189,7 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 75596417.69999997,
+   "payment_gbp": 75596417.71999997,
    "generation_mwh": 1314949.012
   },
   {
@@ -204,13 +204,13 @@
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 49510426.14,
-   "generation_mwh": 695273.525
+   "payment_gbp": 49493769.04000001,
+   "generation_mwh": 695039.597
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": 32237081.080000006,
-   "generation_mwh": 1007094.0570000004
+   "payment_gbp": 32699849.88000001,
+   "generation_mwh": 1021551.0580000002
   }
  ],
  "contracts": [
@@ -219,7 +219,7 @@
    "unit_name": "Drax 3rd conversion unit (unit 1)",
    "technology": "Biomass Conversion",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 2059096447.92,
+   "cumulative_gbp": 2059542559.64,
    "first_settlement": "2016-12-21",
    "latest_strike_gbp_mwh": 146.51
   }
@@ -230,7 +230,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-13"
+  "data_to": "2026-12-14"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -1410,12 +1410,18 @@
     "end": "2026-09-20",
     "type": "Unplanned",
     "mw_lost": 660.0
+   },
+   {
+    "start": "2026-12-23",
+    "end": "2026-12-24",
+    "type": "Unplanned",
+    "mw_lost": 445.0
    }
   ]
  },
  "tiles": {
-  "generation_mwh": 38347254.302,
-  "rate_gbp_per_mwh": 53.69605948065512,
+  "generation_mwh": 38361477.375,
+  "rate_gbp_per_mwh": 53.68778004838246,
   "rate_label": "payment per subsidised MWh"
  }
 }

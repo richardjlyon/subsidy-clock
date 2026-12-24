@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 18496929.56,
+ "hero_gbp": 18481325.72,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -85,7 +85,7 @@
   {
    "q": "2022-Q4",
    "payment_gbp": -800324.7499999998,
-   "generation_mwh": 28644.341
+   "generation_mwh": 28644.341000000004
   },
   {
    "q": "2023-Q1",
@@ -124,8 +124,8 @@
   },
   {
    "q": "2024-Q4",
-   "payment_gbp": 1185182.3200000003,
-   "generation_mwh": 31032.778000000013
+   "payment_gbp": 1185182.3200000005,
+   "generation_mwh": 31032.778000000017
   },
   {
    "q": "2025-Q1",
@@ -154,18 +154,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 981294.4800000001,
-   "generation_mwh": 24897.34
+   "payment_gbp": 981295.3900000001,
+   "generation_mwh": 24897.236
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 378996.58,
-   "generation_mwh": 20998.627999999993
+   "payment_gbp": 378950.86999999994,
+   "generation_mwh": 20996.916999999998
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -574035.4400000001,
-   "generation_mwh": 16255.342
+   "payment_gbp": -589594.48,
+   "generation_mwh": 16665.369000000002
   }
  ],
  "contracts": [
@@ -174,7 +174,7 @@
    "unit_name": "Middle Muir Wind Farm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 18496929.56,
+   "cumulative_gbp": 18481325.72,
    "first_settlement": "2019-01-09",
    "latest_strike_gbp_mwh": 120.28
   }
@@ -185,15 +185,15 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-13"
+  "data_to": "2026-12-14"
  },
  "outages": {
   "coverage_from": "2016-01-01",
   "windows": []
  },
  "tiles": {
-  "generation_mwh": 804031.74,
-  "rate_gbp_per_mwh": 23.005223102262107,
+  "generation_mwh": 804439.9519999999,
+  "rate_gbp_per_mwh": 22.974151984932742,
   "rate_label": "payment per subsidised MWh"
  }
 }

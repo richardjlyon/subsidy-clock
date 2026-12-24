@@ -1,35 +1,35 @@
 {
- "generated_at": "2026-12-23T12:56:07.633426+00:00",
+ "generated_at": "2026-12-24T12:53:46.296806+00:00",
  "freshness": {
   "cfd": {
-   "retrieved_at": "2026-12-23T12:36:23.719868+00:00",
+   "retrieved_at": "2026-12-24T12:44:18.588355+00:00",
    "source_date": null,
    "source_url": "https://dp.lowcarboncontracts.uk/dataset/actual-cfd-generation-and-avoided-ghg-emissions",
-   "row_count": 124693
+   "row_count": 124786
   },
   "constraints": {
-   "retrieved_at": "2026-12-23T12:36:56.498802+00:00",
-   "source_date": "2026-12-22",
+   "retrieved_at": "2026-12-24T12:44:41.057907+00:00",
+   "source_date": "2026-12-23",
    "source_url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/stack/all/bid",
-   "row_count": 66
+   "row_count": 77
   },
   "capacity_market": {
-   "retrieved_at": "2026-12-23T12:37:05.479654+00:00",
+   "retrieved_at": "2026-12-24T12:44:47.428939+00:00",
    "source_date": null,
    "source_url": "https://dp.lowcarboncontracts.uk/dataset/capacity-obligation-by-auction",
    "row_count": 834
   },
   "bsuos": {
-   "retrieved_at": "2026-12-22T12:56:09.585400+00:00",
+   "retrieved_at": "2026-12-24T12:45:26.770848+00:00",
    "source_date": "2026-2027",
    "source_url": "https://www.neso.energy/data-portal/current-balancing-services-use-of-system-bsuos-data",
-   "row_count": 258
+   "row_count": 260
   },
   "constraint_turnup": {
-   "retrieved_at": "2026-12-23T12:37:04.403489+00:00",
-   "source_date": "2026-12-22",
+   "retrieved_at": "2026-12-24T12:44:46.581591+00:00",
+   "source_date": "2026-12-23",
    "source_url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/stack/all/offer",
-   "row_count": 6
+   "row_count": 12
   }
  },
  "context": {
@@ -76,9 +76,9 @@
   "verified": true
  },
  "headline": {
-  "combined_real": 262335492598.74277,
-  "combined_real_running": 291668706071.0306,
-  "running_at": "2026-12-23T12:56:07.633426+00:00"
+  "combined_real": 262364676142.5412,
+  "combined_real_running": 291732032456.3869,
+  "running_at": "2026-12-24T12:53:46.296806+00:00"
  },
  "factoids": [
   {

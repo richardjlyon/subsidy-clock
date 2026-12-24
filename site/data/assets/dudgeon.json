@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Offshore Wind",
- "hero_gbp": 1605448217.83,
+ "hero_gbp": 1605776743.7800002,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -109,8 +109,8 @@
   },
   {
    "q": "2022-Q2",
-   "payment_gbp": 12836153.200000003,
-   "generation_mwh": 297223.3290000001
+   "payment_gbp": 12836153.200000005,
+   "generation_mwh": 297223.32900000014
   },
   {
    "q": "2022-Q3",
@@ -189,18 +189,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 47511892.01000001,
-   "generation_mwh": 352454.0330000002
+   "payment_gbp": 47511987.530000016,
+   "generation_mwh": 352454.7140000002
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 31898967.58000001,
-   "generation_mwh": 291267.28500000003
+   "payment_gbp": 31894096.850000016,
+   "generation_mwh": 291220.69800000003
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": 16633212.81999999,
-   "generation_mwh": 272965.3940000001
+   "payment_gbp": 16966513.97999999,
+   "generation_mwh": 277967.62500000006
   }
  ],
  "contracts": [
@@ -209,7 +209,7 @@
    "unit_name": "Dudgeon Phase 2",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 831245550.14,
+   "cumulative_gbp": 831417368.08,
    "first_settlement": "2017-08-02",
    "latest_strike_gbp_mwh": 220.95
   },
@@ -218,7 +218,7 @@
    "unit_name": "Dudgeon Phase 3",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 403305635.83,
+   "cumulative_gbp": 403388951.29,
    "first_settlement": "2017-10-01",
    "latest_strike_gbp_mwh": 220.95
   },
@@ -227,7 +227,7 @@
    "unit_name": "Dudgeon Phase 1",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 370897031.86,
+   "cumulative_gbp": 370970424.41,
    "first_settlement": "2017-04-27",
    "latest_strike_gbp_mwh": 220.95
   }
@@ -238,7 +238,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-13"
+  "data_to": "2026-12-14"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -600,8 +600,8 @@
   ]
  },
  "tiles": {
-  "generation_mwh": 15057873.287,
-  "rate_gbp_per_mwh": 106.61852356109549,
+  "generation_mwh": 15062829.612,
+  "rate_gbp_per_mwh": 106.60525181143502,
   "rate_label": "payment per subsidised MWh"
  }
 }

@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 7920684.01,
+ "hero_gbp": 7896695.93,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -149,18 +149,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 416208.95999999996,
-   "generation_mwh": 12013.933999999994
+   "payment_gbp": 416204.04,
+   "generation_mwh": 12013.556999999995
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 121962.79999999999,
-   "generation_mwh": 13023.956999999997
+   "payment_gbp": 121960.85999999999,
+   "generation_mwh": 13024.542999999996
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": 9005.220000000001,
-   "generation_mwh": 2600.259
+   "payment_gbp": -14975.999999999998,
+   "generation_mwh": 2964.988
   }
  ],
  "contracts": [
@@ -169,7 +169,7 @@
    "unit_name": "Coire Na Cloiche Windfarm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 7920684.01,
+   "cumulative_gbp": 7896695.93,
    "first_settlement": "2019-06-25",
    "latest_strike_gbp_mwh": 121.79
   }
@@ -180,15 +180,15 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-13"
+  "data_to": "2026-12-14"
  },
  "outages": {
   "coverage_from": "2016-01-01",
   "windows": []
  },
  "tiles": {
-  "generation_mwh": 486873.10699999996,
-  "rate_gbp_per_mwh": 16.2684771373088,
+  "generation_mwh": 487238.045,
+  "rate_gbp_per_mwh": 16.20705938511021,
   "rate_label": "payment per subsidised MWh"
  }
 }
