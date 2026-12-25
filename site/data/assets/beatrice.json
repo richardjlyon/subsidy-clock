@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Offshore Wind",
- "hero_gbp": 1455198778.9,
+ "hero_gbp": 1455470726.82,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -149,8 +149,8 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 79179631.9,
-   "generation_mwh": 610423.0650000001
+   "payment_gbp": 79179631.94,
+   "generation_mwh": 610423.066
   },
   {
    "q": "2026-Q1",
@@ -159,18 +159,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 54159099.07000003,
-   "generation_mwh": 459806.5730000001
+   "payment_gbp": 54156603.47000003,
+   "generation_mwh": 459784.83
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 36139805.480000004,
-   "generation_mwh": 385077.98000000004
+   "payment_gbp": 36129453.879999995,
+   "generation_mwh": 384945.19800000003
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": 12073219.85000001,
-   "generation_mwh": 216159.69500000007
+   "payment_gbp": 12358014.93000001,
+   "generation_mwh": 225100.42900000012
   }
  ],
  "contracts": [
@@ -179,7 +179,7 @@
    "unit_name": "Beatrice Offshore Wind Farm Limited (Phase 2)",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 805313660.38,
+   "cumulative_gbp": 805458332.4,
    "first_settlement": "2019-04-28",
    "latest_strike_gbp_mwh": 205.7
   },
@@ -188,7 +188,7 @@
    "unit_name": "Beatrice Offshore Wind Farm Limited (Phase 1)",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 649885118.52,
+   "cumulative_gbp": 650012394.42,
    "first_settlement": "2018-11-06",
    "latest_strike_gbp_mwh": 205.7
   }
@@ -199,7 +199,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-14"
+  "data_to": "2026-12-15"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -621,8 +621,8 @@
   ]
  },
  "tiles": {
-  "generation_mwh": 15438699.378,
-  "rate_gbp_per_mwh": 94.25656548333627,
+  "generation_mwh": 15447485.588,
+  "rate_gbp_per_mwh": 94.2205589724354,
   "rate_label": "payment per subsidised MWh"
  }
 }

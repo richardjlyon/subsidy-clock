@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Offshore Wind",
- "hero_gbp": 2364113893.3599997,
+ "hero_gbp": 2364488243.41,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -60,7 +60,7 @@
   {
    "q": "2020-Q2",
    "payment_gbp": 75577333.35,
-   "generation_mwh": 496354.3079999999
+   "generation_mwh": 496354.30799999984
   },
   {
    "q": "2020-Q3",
@@ -104,8 +104,8 @@
   },
   {
    "q": "2022-Q3",
-   "payment_gbp": -35789833.15999999,
-   "generation_mwh": 461637.13299999974
+   "payment_gbp": -35789833.15999998,
+   "generation_mwh": 461637.1329999998
   },
   {
    "q": "2022-Q4",
@@ -145,12 +145,12 @@
   {
    "q": "2024-Q3",
    "payment_gbp": 79461049.53999996,
-   "generation_mwh": 549614.7869999998
+   "generation_mwh": 549614.7869999997
   },
   {
    "q": "2024-Q4",
    "payment_gbp": 92786102.35999992,
-   "generation_mwh": 723080.5420000001
+   "generation_mwh": 723080.542
   },
   {
    "q": "2025-Q1",
@@ -170,7 +170,7 @@
   {
    "q": "2025-Q4",
    "payment_gbp": 109885970.63999999,
-   "generation_mwh": 767045.9569999999
+   "generation_mwh": 767045.9559999999
   },
   {
    "q": "2026-Q1",
@@ -179,18 +179,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 76789468.96000005,
-   "generation_mwh": 598430.01
+   "payment_gbp": 76788751.40000007,
+   "generation_mwh": 598424.756
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 56421775.68000001,
-   "generation_mwh": 537621.646
+   "payment_gbp": 56406560.04000001,
+   "generation_mwh": 537457.994
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": 32317197.80000001,
-   "generation_mwh": 546326.2150000003
+   "payment_gbp": 32707481.05000001,
+   "generation_mwh": 551889.3010000002
   }
  ],
  "contracts": [
@@ -199,7 +199,7 @@
    "unit_name": "Walney Extension Offshore Wind Farm Phase 1",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 1187103585.83,
+   "cumulative_gbp": 1187330822.27,
    "first_settlement": "2017-12-19",
    "latest_strike_gbp_mwh": 220.95
   },
@@ -208,7 +208,7 @@
    "unit_name": "Walney Extension Offshore Wind Farm Phase 2",
    "technology": "Offshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 1177010307.53,
+   "cumulative_gbp": 1177157421.14,
    "first_settlement": "2018-04-13",
    "latest_strike_gbp_mwh": 220.95
   }
@@ -219,7 +219,7 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-14"
+  "data_to": "2026-12-15"
  },
  "outages": {
   "coverage_from": "2016-01-01",
@@ -437,8 +437,8 @@
   ]
  },
  "tiles": {
-  "generation_mwh": 22484075.419,
-  "rate_gbp_per_mwh": 105.14614674180567,
+  "generation_mwh": 22489469.597999997,
+  "rate_gbp_per_mwh": 105.1375726362295,
   "rate_label": "payment per subsidised MWh"
  }
 }

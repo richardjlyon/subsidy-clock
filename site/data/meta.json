@@ -1,35 +1,35 @@
 {
- "generated_at": "2026-12-24T12:53:46.296806+00:00",
+ "generated_at": "2026-12-25T12:41:02.743264+00:00",
  "freshness": {
   "cfd": {
-   "retrieved_at": "2026-12-24T12:44:18.588355+00:00",
+   "retrieved_at": "2026-12-25T12:31:31.545909+00:00",
    "source_date": null,
    "source_url": "https://dp.lowcarboncontracts.uk/dataset/actual-cfd-generation-and-avoided-ghg-emissions",
-   "row_count": 124786
+   "row_count": 124879
   },
   "constraints": {
-   "retrieved_at": "2026-12-24T12:44:41.057907+00:00",
-   "source_date": "2026-12-23",
+   "retrieved_at": "2026-12-25T12:32:09.224730+00:00",
+   "source_date": "2026-12-24",
    "source_url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/stack/all/bid",
-   "row_count": 77
+   "row_count": 82
   },
   "capacity_market": {
-   "retrieved_at": "2026-12-24T12:44:47.428939+00:00",
+   "retrieved_at": "2026-12-25T12:32:21.734811+00:00",
    "source_date": null,
    "source_url": "https://dp.lowcarboncontracts.uk/dataset/capacity-obligation-by-auction",
    "row_count": 834
   },
   "bsuos": {
-   "retrieved_at": "2026-12-24T12:45:26.770848+00:00",
+   "retrieved_at": "2026-12-25T12:32:49.005232+00:00",
    "source_date": "2026-2027",
    "source_url": "https://www.neso.energy/data-portal/current-balancing-services-use-of-system-bsuos-data",
    "row_count": 260
   },
   "constraint_turnup": {
-   "retrieved_at": "2026-12-24T12:44:46.581591+00:00",
-   "source_date": "2026-12-23",
+   "retrieved_at": "2026-12-25T12:32:20.909589+00:00",
+   "source_date": "2026-12-24",
    "source_url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/stack/all/offer",
-   "row_count": 12
+   "row_count": 10
   }
  },
  "context": {
@@ -76,9 +76,9 @@
   "verified": true
  },
  "headline": {
-  "combined_real": 262364676142.5412,
-  "combined_real_running": 291732032456.3869,
-  "running_at": "2026-12-24T12:53:46.296806+00:00"
+  "combined_real": 262368615454.05875,
+  "combined_real_running": 291788085157.48846,
+  "running_at": "2026-12-25T12:41:02.743264+00:00"
  },
  "factoids": [
   {
