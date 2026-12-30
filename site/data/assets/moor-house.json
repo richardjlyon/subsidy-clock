@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 6254421.07,
+ "hero_gbp": 6241054.03,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -159,8 +159,8 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 601476.9099999997,
-   "generation_mwh": 11224.933
+   "payment_gbp": 601487.8999999997,
+   "generation_mwh": 11225.093
   },
   {
    "q": "2026-Q1",
@@ -169,18 +169,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 329294.2899999999,
-   "generation_mwh": 7872.498000000001
+   "payment_gbp": 329294.7199999999,
+   "generation_mwh": 7872.523000000002
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 110630.51000000001,
-   "generation_mwh": 6846.669
+   "payment_gbp": 110603.93000000001,
+   "generation_mwh": 6847.375
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -204965.12000000002,
-   "generation_mwh": 6935.277
+   "payment_gbp": -218317.0,
+   "generation_mwh": 7232.584
   }
  ],
  "contracts": [
@@ -189,7 +189,7 @@
    "unit_name": "Moor House Wind Farm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 6254421.07,
+   "cumulative_gbp": 6241054.03,
    "first_settlement": "2018-04-03",
    "latest_strike_gbp_mwh": 121.79
   }
@@ -200,11 +200,11 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-15"
+  "data_to": "2026-12-16"
  },
  "tiles": {
-  "generation_mwh": 294043.1500000001,
-  "rate_gbp_per_mwh": 21.270419222484858,
+  "generation_mwh": 294341.348,
+  "rate_gbp_per_mwh": 21.203456709045174,
   "rate_label": "payment per subsidised MWh"
  }
 }

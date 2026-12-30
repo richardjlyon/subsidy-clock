@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 34036125.48,
+ "hero_gbp": 34014537.11,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -89,8 +89,8 @@
   },
   {
    "q": "2023-Q1",
-   "payment_gbp": -1420753.0799999998,
-   "generation_mwh": 60879.822000000015
+   "payment_gbp": -1420753.0799999996,
+   "generation_mwh": 60879.822
   },
   {
    "q": "2023-Q2",
@@ -154,18 +154,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 1839021.4699999997,
-   "generation_mwh": 45447.652999999984
+   "payment_gbp": 1839021.42,
+   "generation_mwh": 45447.641999999985
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 823023.9299999999,
-   "generation_mwh": 41365.67899999999
+   "payment_gbp": 823100.99,
+   "generation_mwh": 41363.64599999999
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -1060871.3299999998,
-   "generation_mwh": 34449.30300000001
+   "payment_gbp": -1082536.7099999997,
+   "generation_mwh": 35305.53200000001
   }
  ],
  "contracts": [
@@ -174,7 +174,7 @@
    "unit_name": "Kype Muir Wind Farm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 34036125.48,
+   "cumulative_gbp": 34014537.11,
    "first_settlement": "2019-03-28",
    "latest_strike_gbp_mwh": 120.28
   }
@@ -185,15 +185,15 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-15"
+  "data_to": "2026-12-16"
  },
  "outages": {
   "coverage_from": "2016-01-01",
   "windows": []
  },
  "tiles": {
-  "generation_mwh": 1517836.93,
-  "rate_gbp_per_mwh": 22.42409893136544,
+  "generation_mwh": 1518691.115,
+  "rate_gbp_per_mwh": 22.39727142276723,
   "rate_label": "payment per subsidised MWh"
  }
 }
