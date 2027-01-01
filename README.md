@@ -9,10 +9,10 @@
 
 **A live public audit measuring what climate policy costs Britain through its electricity bills since 2002.<br>Direct measured ledgers separated from estimated indirect costs. Updated every morning at 05:30 UTC.**
 
-[![Live Site](https://img.shields.io/badge/live-subsidyclock.co.uk-bf4520?style=flat-square)](https://subsidyclock.co.uk)
-[![Python](https://img.shields.io/badge/python-3.12%2B-2d3142?style=flat-square&logo=python&logoColor=white)](pyproject.toml)
-[![Licence](https://img.shields.io/badge/code-MIT-555555?style=flat-square)](LICENSE)
-[![Data](https://img.shields.io/badge/results-CC%20BY%204.0-555555?style=flat-square)](https://creativecommons.org/licenses/by/4.0/)
+[![Live Site](https://img.shields.io/badge/live-subsidyclock.co.uk-8F2427?style=flat-square)](https://subsidyclock.co.uk)
+[![Python](https://img.shields.io/badge/python-3.12%2B-141413?style=flat-square&logo=python&logoColor=white)](pyproject.toml)
+[![Licence](https://img.shields.io/badge/code-MIT-1C3554?style=flat-square)](LICENSE)
+[![Data](https://img.shields.io/badge/results-CC%20BY%204.0-1C3554?style=flat-square)](https://creativecommons.org/licenses/by/4.0/)
 
 **[Live Dashboard](https://subsidyclock.co.uk) · [Methodology](https://subsidyclock.co.uk/methodology) · [Open Data](https://subsidyclock.co.uk/data) · [Corrections](https://subsidyclock.co.uk/corrections)**
 
@@ -82,8 +82,8 @@ cd site && python3 -m http.server
 
 ## About
 
-Built by **Richard Lyon** — energy economist, former oil and gas operations manager, and author of [*The Energy Trap*](https://richardlyon.net/).
+Built by **Richard Lyon** — energy economist, former energy executive, and author of [*The Energy Trap*](https://richardlyon.net/).
 
 The Subsidy Clock is part of an open-model suite on the GB electricity system alongside **[GB Grid Margin](https://gridmargin.co.uk)** (live reliability), **[GridSim](https://gridsim.co.uk)** (40-year system simulator), and the **[Affordable Energy Report Series](https://richardlyon.net/programmes/affordable-energy/)**.
 
-For board briefings, independent plan reviews, or commissioned energy studies, see **[richardlyon.net/consulting](https://richardlyon.net/consulting/)**.
+Published research and essays live at **[richardlyon.net](https://richardlyon.net/)**. For speaking or independent advisory enquiries, see **[richardlyon.net/consulting](https://richardlyon.net/consulting/)**.
