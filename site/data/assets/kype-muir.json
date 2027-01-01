@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 34003881.77,
+ "hero_gbp": 34000081.75,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -50,7 +50,7 @@
   {
    "q": "2021-Q1",
    "payment_gbp": 2424567.58,
-   "generation_mwh": 59119.35300000002
+   "generation_mwh": 59119.353000000025
   },
   {
    "q": "2021-Q2",
@@ -89,7 +89,7 @@
   },
   {
    "q": "2023-Q1",
-   "payment_gbp": -1420753.0799999996,
+   "payment_gbp": -1420753.0799999998,
    "generation_mwh": 60879.822
   },
   {
@@ -119,8 +119,8 @@
   },
   {
    "q": "2024-Q3",
-   "payment_gbp": 1350535.9900000002,
-   "generation_mwh": 27369.165000000005
+   "payment_gbp": 1350535.9200000004,
+   "generation_mwh": 27369.163000000004
   },
   {
    "q": "2024-Q4",
@@ -129,7 +129,7 @@
   },
   {
    "q": "2025-Q1",
-   "payment_gbp": 1049250.85,
+   "payment_gbp": 1049250.8499999999,
    "generation_mwh": 49897.91199999998
   },
   {
@@ -154,18 +154,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 1839016.0599999998,
-   "generation_mwh": 45447.36399999998
+   "payment_gbp": 1839008.69,
+   "generation_mwh": 45446.43099999998
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 823057.3599999999,
-   "generation_mwh": 41362.522999999994
+   "payment_gbp": 822537.48,
+   "generation_mwh": 41353.492999999995
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -1093143.0599999998,
-   "generation_mwh": 36025.065
+   "payment_gbp": -1096415.7599999998,
+   "generation_mwh": 37849.637
   }
  ],
  "contracts": [
@@ -174,7 +174,7 @@
    "unit_name": "Kype Muir Wind Farm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 34003881.77,
+   "cumulative_gbp": 34000081.75,
    "first_settlement": "2019-03-28",
    "latest_strike_gbp_mwh": 120.28
   }
@@ -185,15 +185,15 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-17"
+  "data_to": "2026-12-20"
  },
  "outages": {
   "coverage_from": "2016-01-01",
   "windows": []
  },
  "tiles": {
-  "generation_mwh": 1519409.247,
-  "rate_gbp_per_mwh": 22.37967278212833,
+  "generation_mwh": 1521223.854,
+  "rate_gbp_per_mwh": 22.35047896507676,
   "rate_label": "payment per subsidised MWh"
  }
 }

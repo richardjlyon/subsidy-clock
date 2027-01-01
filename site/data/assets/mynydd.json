@@ -4,7 +4,7 @@
  "scheme": "cfd_renewable",
  "scheme_label": "CfD - renewables",
  "technology": "Onshore Wind",
- "hero_gbp": 9139283.38,
+ "hero_gbp": 9134073.48,
  "hero_label": "cumulative payments",
  "quarters": [
   {
@@ -119,7 +119,7 @@
   },
   {
    "q": "2024-Q3",
-   "payment_gbp": 1176976.0200000005,
+   "payment_gbp": 1176976.0300000005,
    "generation_mwh": 23501.284
   },
   {
@@ -130,7 +130,7 @@
   {
    "q": "2025-Q1",
    "payment_gbp": 371208.77999999997,
-   "generation_mwh": 25694.705999999995
+   "generation_mwh": 25694.70599999999
   },
   {
    "q": "2025-Q2",
@@ -144,8 +144,8 @@
   },
   {
    "q": "2025-Q4",
-   "payment_gbp": 1698705.1300000006,
-   "generation_mwh": 35968.943
+   "payment_gbp": 1698706.1300000006,
+   "generation_mwh": 35968.96
   },
   {
    "q": "2026-Q1",
@@ -154,18 +154,18 @@
   },
   {
    "q": "2026-Q2",
-   "payment_gbp": 892358.8699999995,
-   "generation_mwh": 27467.793000000005
+   "payment_gbp": 892367.9899999995,
+   "generation_mwh": 27468.329000000005
   },
   {
    "q": "2026-Q3",
-   "payment_gbp": 47504.14000000006,
-   "generation_mwh": 16628.756
+   "payment_gbp": 47645.78000000006,
+   "generation_mwh": 16632.634
   },
   {
    "q": "2026-Q4",
-   "payment_gbp": -1281357.2499999998,
-   "generation_mwh": 26001.297000000002
+   "payment_gbp": -1286718.9199999997,
+   "generation_mwh": 26518.506
   }
  ],
  "contracts": [
@@ -174,7 +174,7 @@
    "unit_name": "Mynydd Y Gwair Wind Farm",
    "technology": "Onshore Wind",
    "status": "Live (Post-FIC)",
-   "cumulative_gbp": 9139283.38,
+   "cumulative_gbp": 9134073.48,
    "first_settlement": "2019-03-20",
    "latest_strike_gbp_mwh": 118.08
   }
@@ -185,11 +185,11 @@
  },
  "provenance": {
   "source": "Source: LCCC actual CfD generation and payments, daily settlement.",
-  "data_to": "2026-12-17"
+  "data_to": "2026-12-20"
  },
  "tiles": {
-  "generation_mwh": 762436.655,
-  "rate_gbp_per_mwh": 11.986941236449342,
+  "generation_mwh": 762958.295,
+  "rate_gbp_per_mwh": 11.971917128183264,
   "rate_label": "payment per subsidised MWh"
  }
 }

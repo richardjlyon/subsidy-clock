@@ -1,35 +1,35 @@
 {
- "generated_at": "2026-12-31T13:33:37.181292+00:00",
+ "generated_at": "2027-01-01T14:03:21.726841+00:00",
  "freshness": {
   "cfd": {
-   "retrieved_at": "2026-12-31T13:24:20.668170+00:00",
+   "retrieved_at": "2027-01-01T13:53:46.151176+00:00",
    "source_date": null,
    "source_url": "https://dp.lowcarboncontracts.uk/dataset/actual-cfd-generation-and-avoided-ghg-emissions",
-   "row_count": 125068
+   "row_count": 125348
   },
   "constraints": {
-   "retrieved_at": "2026-12-31T13:24:39.306111+00:00",
-   "source_date": "2026-12-30",
+   "retrieved_at": "2027-01-01T13:54:07.841504+00:00",
+   "source_date": "2026-12-31",
    "source_url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/stack/all/bid",
-   "row_count": 49
+   "row_count": 30
   },
   "capacity_market": {
-   "retrieved_at": "2026-12-31T13:24:44.304478+00:00",
+   "retrieved_at": "2027-01-01T13:54:14.031553+00:00",
    "source_date": null,
    "source_url": "https://dp.lowcarboncontracts.uk/dataset/capacity-obligation-by-auction",
    "row_count": 834
   },
   "bsuos": {
-   "retrieved_at": "2026-12-31T13:25:03.309354+00:00",
+   "retrieved_at": "2027-01-01T13:54:38.114149+00:00",
    "source_date": "2026-2027",
    "source_url": "https://www.neso.energy/data-portal/current-balancing-services-use-of-system-bsuos-data",
    "row_count": 265
   },
   "constraint_turnup": {
-   "retrieved_at": "2026-12-31T13:24:43.593713+00:00",
-   "source_date": "2026-12-30",
+   "retrieved_at": "2027-01-01T13:54:13.106597+00:00",
+   "source_date": "2026-12-31",
    "source_url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/stack/all/offer",
-   "row_count": 10
+   "row_count": 5
   }
  },
  "context": {
@@ -76,18 +76,18 @@
   "verified": true
  },
  "headline": {
-  "combined_real": 262449320413.37177,
-  "combined_real_running": 292160205209.6467,
-  "running_at": "2026-12-31T13:33:37.181292+00:00"
+  "combined_real": 262459386231.02213,
+  "combined_real_running": 292214148616.20514,
+  "running_at": "2027-01-01T14:03:21.726841+00:00"
  },
  "factoids": [
   {
    "slug": "nurses",
-   "figure": "273,000",
+   "figure": "272,000",
    "basis": "runrate",
    "figure_label": "NHS nurses",
    "frame": "a year of this subsidy pays",
-   "sentence": "A year of direct UK renewable subsidy pays the salaries of 273,000 NHS nurses, in today's money.",
+   "sentence": "A year of direct UK renewable subsidy pays the salaries of 272,000 NHS nurses, in today's money.",
    "label": "NHS nurses' annual salaries paid by one year of direct renewable subsidy, in today's money",
    "source_name": "NHS Employers, Agenda for Change pay scales 2026/27",
    "source_url": "https://www.nhsemployers.org/articles/pay-scales-202627"
@@ -171,22 +171,22 @@
   },
   {
    "slug": "teachers",
-   "figure": "209,000",
+   "figure": "208,000",
    "basis": "runrate",
    "figure_label": "schoolteachers",
    "frame": "a year of this subsidy pays",
-   "sentence": "A year of UK renewable subsidy pays the salaries of 209,000 experienced schoolteachers, in today's money.",
+   "sentence": "A year of UK renewable subsidy pays the salaries of 208,000 experienced schoolteachers, in today's money.",
    "label": "experienced schoolteachers' annual salaries paid by one year of UK renewable subsidy, in today's money",
    "source_name": "STPCD 2025, Upper Pay Range UPS3, England excluding London (2025-26)",
    "source_url": "https://www.gov.uk/government/publications/school-teachers-pay-and-conditions"
   },
   {
    "slug": "police",
-   "figure": "212,000",
+   "figure": "211,000",
    "basis": "runrate",
    "figure_label": "police officers",
    "frame": "a year of this subsidy pays",
-   "sentence": "A year of UK renewable subsidy pays the salaries of 212,000 police officers, in today's money.",
+   "sentence": "A year of UK renewable subsidy pays the salaries of 211,000 police officers, in today's money.",
    "label": "police officers' annual salaries paid by one year of UK renewable subsidy, in today's money",
    "source_name": "Police Federation of England & Wales, constable pay scales (top of scale, from 1 September 2025)",
    "source_url": "https://polfed.org/resources/pay-scales/constable-pay-scales/"

@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-31T13:33:37.181292+00:00",
+ "generated_at": "2027-01-01T14:03:21.726841+00:00",
  "window": {
   "from": "2015-11-06",
-  "to": "2026-12-30"
+  "to": "2026-12-31"
  },
- "gb_cost": 2546130199.42,
- "scotland_cost": 2379329661.13,
- "scotland_share": 0.9345,
- "scotland_mwh": 51418563,
- "gb_mwh": 53024523,
- "scotland_last12_cost": 283095537.42,
- "gb_last12_cost": 289446486.34,
- "scotland_per_mwh": 46.27,
+ "gb_cost": 2545938115.01,
+ "scotland_cost": 2379029652.56,
+ "scotland_share": 0.9344,
+ "scotland_mwh": 51437016,
+ "gb_mwh": 53051255,
+ "scotland_last12_cost": 279975474.88,
+ "gb_last12_cost": 286419900.0,
+ "scotland_per_mwh": 46.25,
  "unplaced_cost": 0.0,
  "n_farms_paid": 111,
  "farms": [
   {
    "farm": "Moray East",
-   "cost": 286262632.44,
-   "mwh": 7453267,
+   "cost": 286088520.66,
+   "mwh": 7460647,
    "units": [
     "T_MOWEO-1",
     "T_MOWEO-2",
@@ -27,8 +27,8 @@
   },
   {
    "farm": "Seagreen",
-   "cost": 169290290.97,
-   "mwh": 10187392,
+   "cost": 169326264.81,
+   "mwh": 10190052,
    "units": [
     "T_SGRWO-1",
     "T_SGRWO-2",
@@ -49,8 +49,8 @@
   },
   {
    "farm": "Moray West",
-   "cost": 94358391.22,
-   "mwh": 3401205,
+   "cost": 94184754.73,
+   "mwh": 3408372,
    "units": [
     "T_MOWWO-1",
     "T_MOWWO-2",
@@ -823,22 +823,22 @@
   },
   {
    "month": "2026-12",
-   "scotland": 5077536,
-   "rest": 406695
+   "scotland": 4777527,
+   "rest": 514619
   }
  ],
  "who_pays": {
   "scotland_consumption_twh": 21.6573,
   "gb_consumption_twh": 249.2477,
   "scotland_consumption_share": 0.0869,
-  "paid_in_scotland": 206741551.76,
-  "paid_elsewhere": 2172588109.37,
+  "paid_in_scotland": 206715483.81,
+  "paid_elsewhere": 2172314168.75,
   "source": "DESNZ, Subnational electricity consumption statistics, Electricity consumption by Region, 2005 to 2024",
   "source_url": "https://www.gov.uk/government/statistics/regional-and-local-authority-electricity-consumption-statistics"
  },
  "turnup_same_window": {
-  "cost": 6301879103.6,
-  "to": "2026-12-30",
+  "cost": 6303874677.54,
+  "to": "2026-12-31",
   "basis": "replacement_estimate (GB-wide)"
  },
  "zone_source": "reference/bmu_zone.csv (Elexon BM unit register: grid zone per unit)"
