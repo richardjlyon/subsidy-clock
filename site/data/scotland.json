@@ -1,24 +1,24 @@
 {
- "generated_at": "2027-01-01T14:03:21.726841+00:00",
+ "generated_at": "2027-01-02T12:43:19.004007+00:00",
  "window": {
   "from": "2015-11-06",
-  "to": "2026-12-31"
+  "to": "2027-01-01"
  },
- "gb_cost": 2545938115.01,
- "scotland_cost": 2379029652.56,
+ "gb_cost": 2545851774.76,
+ "scotland_cost": 2378943312.31,
  "scotland_share": 0.9344,
- "scotland_mwh": 51437016,
- "gb_mwh": 53051255,
- "scotland_last12_cost": 279975474.88,
- "gb_last12_cost": 286419900.0,
+ "scotland_mwh": 51439796,
+ "gb_mwh": 53054034,
+ "scotland_last12_cost": 274819494.6,
+ "gb_last12_cost": 281238344.08,
  "scotland_per_mwh": 46.25,
  "unplaced_cost": 0.0,
  "n_farms_paid": 111,
  "farms": [
   {
    "farm": "Moray East",
-   "cost": 286088520.66,
-   "mwh": 7460647,
+   "cost": 286045277.45,
+   "mwh": 7462054,
    "units": [
     "T_MOWEO-1",
     "T_MOWEO-2",
@@ -49,8 +49,8 @@
   },
   {
    "farm": "Moray West",
-   "cost": 94184754.73,
-   "mwh": 3408372,
+   "cost": 94141657.69,
+   "mwh": 3409744,
    "units": [
     "T_MOWWO-1",
     "T_MOWWO-2",
@@ -154,7 +154,7 @@
    ]
   }
  ],
- "top_farms_share": 0.5871,
+ "top_farms_share": 0.587,
  "monthly": [
   {
    "month": "2015-11",
@@ -825,20 +825,25 @@
    "month": "2026-12",
    "scotland": 4777527,
    "rest": 514619
+  },
+  {
+   "month": "2027-01",
+   "scotland": -86340,
+   "rest": 0
   }
  ],
  "who_pays": {
   "scotland_consumption_twh": 21.6573,
   "gb_consumption_twh": 249.2477,
   "scotland_consumption_share": 0.0869,
-  "paid_in_scotland": 206715483.81,
-  "paid_elsewhere": 2172314168.75,
+  "paid_in_scotland": 206707981.65,
+  "paid_elsewhere": 2172235330.66,
   "source": "DESNZ, Subnational electricity consumption statistics, Electricity consumption by Region, 2005 to 2024",
   "source_url": "https://www.gov.uk/government/statistics/regional-and-local-authority-electricity-consumption-statistics"
  },
  "turnup_same_window": {
-  "cost": 6303874677.54,
-  "to": "2026-12-31",
+  "cost": 6304307698.59,
+  "to": "2027-01-01",
   "basis": "replacement_estimate (GB-wide)"
  },
  "zone_source": "reference/bmu_zone.csv (Elexon BM unit register: grid zone per unit)"

@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T14:03:21.726841+00:00",
+ "generated_at": "2027-01-02T12:43:19.004007+00:00",
  "elexon_first_year": 2024,
  "register": {
   "sha256": "e38ae577d255e3cb6e350d8b4c4483d58c7903766d65ad879c49b7b6c3adf5b8",
@@ -98,11 +98,11 @@
     "rate_per_year": 1818464695.7296443,
     "rate_per_sec": 57.623668964992405,
     "rate_per_year_real": 1678291375.4338176,
-    "estimated_since": 57681392.14087154,
-    "estimated_since_real": 53235118.16334603,
-    "running_total": 13959682853.30087,
+    "estimated_since": 62383326.62872986,
+    "estimated_since_real": 57574611.86776527,
+    "running_total": 13964384787.78873,
     "label": "estimated",
-    "at": "2027-01-01T14:03:21.726841+00:00"
+    "at": "2027-01-02T12:43:19.004007+00:00"
    },
    "gross": 15421915511.480001,
    "net": 13902001456.099998,
@@ -14107,21 +14107,21 @@
    "attribution_pct": 1.0,
    "attribution_note": "",
    "attribution_confidence": "",
-   "cumulative": 2039185402.8484886,
-   "runrate_per_year": 286616078.01024324,
-   "data_to": "2026-12-31",
+   "cumulative": 2039099062.5970638,
+   "runrate_per_year": 281430973.0779131,
+   "data_to": "2027-01-01",
    "carry_forward": {
-    "published_cumulative": 2039185402.8484886,
-    "data_to": "2026-12-31",
-    "from": "2027-01-01T00:00:00+00:00",
-    "rate_per_year": 286616078.01024324,
-    "rate_per_sec": 9.08231544890116,
-    "rate_per_year_real": 264522755.330287,
-    "estimated_since": 459580.8454290908,
-    "estimated_since_real": 424154.82192726503,
-    "running_total": 2039644983.6939178,
+    "published_cumulative": 2039099062.5970638,
+    "data_to": "2027-01-01",
+    "from": "2027-01-02T00:00:00+00:00",
+    "rate_per_year": 281430973.0779131,
+    "rate_per_sec": 8.918009388480527,
+    "rate_per_year_real": 259737335.56982398,
+    "estimated_since": 408435.94771748333,
+    "estimated_since_real": 376952.34341426066,
+    "running_total": 2039507498.5447812,
     "label": "estimated",
-    "at": "2027-01-01T14:03:21.726841+00:00"
+    "at": "2027-01-02T12:43:19.004007+00:00"
    },
    "by_recipient": [
     {
@@ -14176,8 +14176,8 @@
     },
     {
      "lead_party": "Moray Offshore Windfarm East L",
-     "cost": 81632688.6849241,
-     "volume_mwh": -2393529.7292477316
+     "cost": 81589445.47150798,
+     "volume_mwh": -2394937.170914398
     },
     {
      "lead_party": "Griffin Wind Farm Ltd",
@@ -14250,10 +14250,10 @@
      "volume_mwh": -237927.64157130028
     }
    ],
-   "curtailed_mwh": 53051254.778242044,
+   "curtailed_mwh": 53054034.094908714,
    "history_source_url": "https://www.neso.energy/document/60941/download",
    "held_from": "2015-11-06",
-   "held_to": "2026-12-31",
+   "held_to": "2027-01-01",
    "gross_annual": [
     {
      "year": 2010,
@@ -14322,6 +14322,10 @@
     {
      "year": 2026,
      "cost": 286419899.996547
+    },
+    {
+     "year": 2027,
+     "cost": -86340.25142502223
     }
    ],
    "so_share_by_year": {
@@ -14357,11 +14361,11 @@
     "rate_per_year": 4436510.46440239,
     "rate_per_sec": 0.1405845331838413,
     "rate_per_year_real": 4094529.449438039,
-    "estimated_since": 748050.5438383553,
-    "estimated_since_real": 690388.3144174821,
-    "running_total": 297445566.86340594,
+    "estimated_since": 759521.8589578099,
+    "estimated_since_real": 700975.382329812,
+    "running_total": 297457038.1785254,
     "label": "estimated",
-    "at": "2027-01-01T14:03:21.726841+00:00"
+    "at": "2027-01-02T12:43:19.004007+00:00"
    },
    "source": "LCCC data portal, capacity market payments",
    "source_url": "https://dp.lowcarboncontracts.uk/dataset/capacity-obligation-by-auction",
@@ -14530,11 +14534,11 @@
     "rate_per_year": 7706343000.0,
     "rate_per_sec": 244.1992737090273,
     "rate_per_year_real": 7112312393.75,
-    "estimated_since": 13515599943.957369,
-    "estimated_since_real": 12473772448.277323,
-    "running_total": 88725921138.56737,
+    "estimated_since": 13535525939.77794,
+    "estimated_since_real": 12492162481.92006,
+    "running_total": 88745847134.38794,
     "label": "estimated",
-    "at": "2027-01-01T14:03:21.726841+00:00"
+    "at": "2027-01-02T12:43:19.004007+00:00"
    },
    "source": "Ofgem Renewables Obligation Annual Reports. 2024 (SY23): Annual Report 2024-25 headline scheme value (PDF, RO_24-25_SY23_Annual_Report, Mar 2026). 2010-2023 (SY9-SY22): scheme value = total ROCs presented x notional worth of a ROC, Figure A4.1 of the SY22 Annual Report (2023-24, PDF, Mar 2025), cross-checked against headline values stated in the SY22/SY23 report text (SY1 GBP 0.25bn, SY18 GBP 6.31bn, SY19 GBP 5.73bn, SY22 GBP 6.75bn, SY23 GBP 7.70bn). 2002-2009 (SY1-SY8): ROCs presented x worth of a ROC from the compliance tables of Ofgem's second annual report (2003-04, Feb 2005), the RO Annual Report 2004-2005 (Feb 2006), the RO Annual Report 2008-09 (Feb 2010) and the RO Annual Report 2010-11 (Mar 2012).",
    "source_url": "https://www.ofgem.gov.uk/transparency-document/renewables-obligation-ro-annual-report-scheme-year-22-april-2023-march-2024",
@@ -14690,11 +14694,11 @@
     "rate_per_year": 1725741218.0,
     "rate_per_sec": 54.68543926027328,
     "rate_per_year_real": 1592715332.4458334,
-    "estimated_since": 3026653226.9956994,
-    "estimated_since_real": 2793348707.414781,
-    "running_total": 19787517997.5277,
+    "estimated_since": 3031115409.9399643,
+    "estimated_since_real": 2797466930.423759,
+    "running_total": 19791980180.471962,
     "label": "estimated",
-    "at": "2027-01-01T14:03:21.726841+00:00"
+    "at": "2027-01-02T12:43:19.004007+00:00"
    },
    "source": "The shared cost register (reference/register_pin.yaml), line FIT: the levelisation fund cost, what licensed suppliers paid in, by scheme year (April-March, keyed by start year), GB (no FiT scheme in Northern Ireland), from Ofgem's FiT annual reports (SY1-5, SY14-15) and annual levelisation notices (2015-16 to 2022-23); includes correction C-008. Valued as the levelisation fund, as Reliable Britain does (0084; Richard, 1 Nov 2026; aios-harness#45), not Ofgem's scheme value.",
    "source_url": "https://www.ofgem.gov.uk/transparency-document/feed-tariffs-annual-report-scheme-year-15-april-2024-march-2025",
@@ -14719,11 +14723,11 @@
     "rate_per_year": 806774929.67,
     "rate_per_sec": 25.565154817539987,
     "rate_per_year_real": 744586028.8412708,
-    "estimated_since": 1613739085.6326072,
-    "estimated_since_real": 1489346697.7817605,
-    "running_total": 15297113665.982603,
+    "estimated_since": 1615825132.6560457,
+    "estimated_since_real": 1491271945.3471422,
+    "running_total": 15299199713.006042,
     "label": "estimated",
-    "at": "2027-01-01T14:03:21.726841+00:00"
+    "at": "2027-01-02T12:43:19.004007+00:00"
    },
    "source": "HMRC Environmental Taxes Bulletin (formerly Climate Change Levy and Carbon Price Floor Bulletin), March 2026 edition, tables ODS (2026_March_env_tabs_test.ods), Table 1b \"CCL and CPF receipts and clearances data by calendar year\": electricity main-rate declared liabilities (the only commodity split HMRC publishes), rounded down to the nearest GBP 0.1m, as read by the shared cost register (line CCL_ELEC). Carbon Price Support is not in this line: it is part of the carbon line's tax collected (aios-harness#44).",
    "source_url": "https://www.gov.uk/government/statistics/environmental-taxes-bulletin",
@@ -14748,11 +14752,11 @@
     "rate_per_year": 5579855189.031232,
     "rate_per_sec": 176.81494121958679,
     "rate_per_year_real": 5149741351.543408,
-    "estimated_since": 11161019113.958778,
-    "estimated_since_real": 10300690557.25779,
-    "running_total": 77821863516.48781,
+    "estimated_since": 11175446731.724562,
+    "estimated_since_real": 10314006046.154127,
+    "running_total": 77836291134.25359,
     "label": "estimated",
-    "at": "2027-01-01T14:03:21.726841+00:00"
+    "at": "2027-01-02T12:43:19.004007+00:00"
    },
    "parts": [
     {
@@ -14923,11 +14927,11 @@
     "rate_per_year": 1104493012.5886555,
     "rate_per_sec": 34.9992715728907,
     "rate_per_year_real": 1019355009.5349467,
-    "estimated_since": 2209245080.2251277,
-    "estimated_since_real": 2038949105.2911077,
-    "running_total": 12071895192.428827,
+    "estimated_since": 2212100925.4882684,
+    "estimated_since_real": 2041584812.4818811,
+    "running_total": 12074751037.691967,
     "label": "estimated",
-    "at": "2027-01-01T14:03:21.726841+00:00"
+    "at": "2027-01-02T12:43:19.004007+00:00"
    },
    "source": "The shared cost register (reference/register_pin.yaml), line TNUOS, its primary-source series of the whole charge (demand and generators' parts), calendar years: 2006-24 from Ofgem's TPCR4 final proposals and Transmission Annual Reports and NESO's TNUoS tariff statements, charging years weighted to calendar years (1/4 previous + 3/4 own); 2002-05 the gas-counterfactual engine's assembled transmission owners' allowances (NGC, SP Transmission, SHETL; no GB charge before BETTA). Richard's rulings of 1 Nov 2026 (primary sources; calendar years; aios-harness#43).",
    "source_url": "https://www.neso.energy/industry-information/charging/tnuos-charges",
@@ -15164,11 +15168,11 @@
     "rate_per_year": 2075972914.0499558,
     "rate_per_sec": 65.78361199996057,
     "rate_per_year_real": 1915950001.9252717,
-    "estimated_since": 60165805.133002274,
-    "estimated_since_real": 55528024.320666686,
-    "running_total": 5375956916.301761,
+    "estimated_since": 65533568.75434366,
+    "estimated_since_real": 60482022.82952967,
+    "running_total": 5381324679.923102,
     "label": "estimated",
-    "at": "2027-01-01T14:03:21.726841+00:00"
+    "at": "2027-01-02T12:43:19.004007+00:00"
    },
    "by_fuel_while_wind_constrained": [
     {
@@ -15360,20 +15364,20 @@
    "attribution_note": "Raw totals stored; attribution happens in the money model. Only each year's cost above what the same year would have cost without net-zero policy (the gas-counterfactual engine's balancing road, GO4, reference/model_pin.yaml) is attributed, NET of wind constraint payments already counted in the direct layer; a year below it counts as negative (signed years, as Reliable Britain). The estimated cost of replacing switched-off wind (constraint turn-up) is then shown as its own line and taken out of this one.",
    "attribution_confidence": "low",
    "cumulative": 5452810758.065556,
-   "runrate_per_year": 1553549396.6903987,
+   "runrate_per_year": 1558734501.6227288,
    "data_to": "2026-12-21",
    "carry_forward": {
     "published_cumulative": 5452810758.065556,
     "data_to": "2026-12-21",
     "from": "2026-12-22T00:00:00+00:00",
-    "rate_per_year": 1553549396.6903987,
-    "rate_per_sec": 49.22900970575705,
-    "rate_per_year_real": 1433796630.695514,
-    "estimated_since": 45024937.28755775,
-    "estimated_since_real": 41554265.03830851,
-    "running_total": 5497835695.353113,
+    "rate_per_year": 1558734501.6227288,
+    "rate_per_sec": 49.39331576617768,
+    "rate_per_year_real": 1438582050.455977,
+    "estimated_since": 49205571.97086946,
+    "estimated_since_real": 45412642.464781605,
+    "running_total": 5502016330.036425,
     "label": "estimated",
-    "at": "2027-01-01T14:03:21.726841+00:00"
+    "at": "2027-01-02T12:43:19.004007+00:00"
    },
    "raw_annual": [
     {
@@ -15620,19 +15624,19 @@
    "attribution_pct": 1.0,
    "attribution_note": "5% VAT on households' share of the costs counted above (the Climate Change Levy apart, which households do not pay), as Reliable Britain counts it. Households' share is the engine's domestic share of electricity each year.",
    "attribution_confidence": "medium",
-   "cumulative": 3696456689.115867,
+   "cumulative": 3696455111.428347,
    "runrate_per_year": 399363041.8511903,
-   "data_to": "2026-12-31",
+   "data_to": "2027-01-01",
    "carry_forward": {
-    "published_cumulative": 3696456689.115867,
-    "data_to": "2026-12-31",
+    "published_cumulative": 3696455111.428347,
+    "data_to": "2027-01-01",
     "from": null,
     "rate_per_year": 399363041.8511903,
     "rate_per_sec": 12.655051139858237,
     "rate_per_year_real": 368578807.3751611,
-    "estimated_since": 549586909.4384991,
-    "estimated_since_real": 507222918.5026148,
-    "running_total": 4246043598.554366,
+    "estimated_since": 550608041.6153562,
+    "estimated_since_real": 508165338.40750587,
+    "running_total": 4247063153.043703,
     "label": "estimated",
     "with_lines": [
      {
@@ -15643,9 +15647,9 @@
      },
      {
       "id": "vat:constraints",
-      "data_to": "2026-12-31",
-      "from": "2027-01-01T00:00:00+00:00",
-      "rate_per_sec": 0.16596031979123035
+      "data_to": "2027-01-01",
+      "from": "2027-01-02T00:00:00+00:00",
+      "rate_per_sec": 0.1629579701718561
      },
      {
       "id": "vat:capacity_market",
@@ -15687,7 +15691,7 @@
       "id": "vat:bsuos",
       "data_to": "2026-12-21",
       "from": "2026-12-22T00:00:00+00:00",
-      "rate_per_sec": 0.8995571932883581
+      "rate_per_sec": 0.9025595429077324
      },
      {
       "id": "vat:generators_share",
@@ -15696,7 +15700,7 @@
       "rate_per_sec": -6.567916902109649e-13
      }
     ],
-    "at": "2027-01-01T14:03:21.726841+00:00"
+    "at": "2027-01-02T12:43:19.004007+00:00"
    },
    "base_lines": [
     "cfd_renewable",
@@ -15836,6 +15840,11 @@
      "year": 2026,
      "share": 0.3654581713770123,
      "basis": "carried forward from 2025"
+    },
+    {
+     "year": 2027,
+     "share": 0.3654581713770123,
+     "basis": "carried forward from 2025"
     }
    ],
    "source": "gas-counterfactual engine v4-s49: reference/engine/v4-s49-run.json (sha256 1a97654c08fb...), bills[y].netzero_on_household_bill_per_household.domestic_share",
@@ -15861,11 +15870,11 @@
     "rate_per_year": -0.001134289561232412,
     "rate_per_sec": -3.594346722286904e-11,
     "rate_per_year_real": -0.0010468547408874138,
-    "estimated_since": -0.001135331983850528,
-    "estimated_since_real": -0.0010478168100953832,
-    "running_total": 2502576630.208561,
+    "estimated_since": -0.0011382648729078195,
+    "estimated_since_real": -0.0010505236222878417,
+    "running_total": 2502576630.208558,
     "label": "estimated",
-    "at": "2027-01-01T14:03:21.726841+00:00"
+    "at": "2027-01-02T12:43:19.004007+00:00"
    },
    "method": "billpaid.generators_share; docs/figures.md, Version 1.9.0"
   }
